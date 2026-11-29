@@ -1,20 +1,23 @@
-/* MrJobs — clean stylesheet
-   Brand: teal (#2a7d94). One palette, no stray greens. */
+/* MrJobs — poster stylesheet (2026-11-30)
+   Deewar-poster andaaz: deep blue masthead, ink outlines, mini-poster
+   job panels, yellow star badge, red ONLY on Apply + the NEW stamp.
+   Copy, structure and functionality unchanged. */
 
 :root {
-  --teal: #2a7d94;
-  --teal-dark: #20697c;
-  --teal-deep: #10333c;
-  --teal-soft: #e9f3f6;
-  --ink: #22383f;
-  --muted: #5c7076;
-  --bg: #f5f8f9;
+  --teal: #1e4fa3;
+  --teal-dark: #173f7c;
+  --teal-deep: #0d2450;
+  --teal-soft: #e8eefb;
+  --ink: #1c2430;
+  --muted: #5a6572;
+  --bg: #f4efe4;
   --card: #ffffff;
-  --line: #e2eaed;
-  --amber: #ffc107;
+  --line: #ddd5c2;
+  --amber: #ffc61a;
+  --red: #d92323;
   --green: #25d366;
   --green-dark: #1a854a;
-  --radius: 12px;
+  --radius: 6px;
 }
 
 * { box-sizing: border-box; }
@@ -137,7 +140,7 @@ img { max-width: 100%; }
 
 /* ---------- hero / page header ---------- */
 .hero {
-  background: linear-gradient(135deg, #1f7d95 0%, var(--teal) 60%, #3aa3bd 100%);
+  background: var(--teal-deep);
   color: #fff;
   text-align: center;
   padding: 56px 20px 64px;
@@ -156,7 +159,7 @@ img { max-width: 100%; }
 .hero p { margin: 0 auto; max-width: 680px; opacity: .93; }
 
 .page-header {
-  background: linear-gradient(135deg, #1f7d95 0%, var(--teal) 100%);
+  background: var(--teal-deep);
   color: #fff;
   text-align: center;
   padding: 38px 20px;
@@ -190,7 +193,7 @@ img { max-width: 100%; }
   border: 1px solid #cfd9dd;
   font-size: 1rem;
   appearance: none;
-  background: #fff url("data:image/svg+xml;charset=UTF-8,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='%232a7d94' stroke-width='2' stroke-linecap='round' stroke-linejoin='round'%3E%3Cpolyline points='6 9 12 15 18 9'/%3E%3C/polyline%3E%3C/svg%3E") no-repeat right 16px center / 16px;
+  background: #fff url("data:image/svg+xml;charset=UTF-8,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='%231e4fa3' stroke-width='2' stroke-linecap='round' stroke-linejoin='round'%3E%3Cpolyline points='6 9 12 15 18 9'/%3E%3C/polyline%3E%3C/svg%3E") no-repeat right 16px center / 16px;
   cursor: pointer;
 }
 #jobCount {
@@ -475,7 +478,7 @@ html[lang="ur"] .lang-toggle, html[lang="ur"] .cta-box .apply-btn { line-height:
   margin: 24px 0 28px;
   padding: 28px 30px;
   border-radius: var(--radius);
-  background: linear-gradient(120deg, var(--teal-deep) 0%, var(--teal) 55%, #2f9e6e 100%);
+  background: var(--teal-deep);
   color: #fff;
   box-shadow: 0 8px 24px rgba(20, 80, 90, .28);
   overflow: hidden;
@@ -586,17 +589,17 @@ html[lang="ur"] .lang-toggle, html[lang="ur"] .cta-box .apply-btn { line-height:
 
 /* ---- Are You Hiring? employer CTA ---- */
 .hiring-cta { margin: 44px 0; }
-.hiring-card { display: flex; align-items: center; gap: 34px; background: linear-gradient(135deg, #eef7f9, #d5e9ee); border-radius: 18px; padding: 34px 36px; box-shadow: 0 10px 30px rgba(6,20,23,.12); }
+.hiring-card { display: flex; align-items: center; gap: 34px; background: var(--teal-soft); border-radius: 8px; padding: 34px 36px; box-shadow: 0 10px 30px rgba(6,20,23,.12); }
 .hiring-art { width: 290px; max-width: 38%; height: auto; flex-shrink: 0; }
-.hiring-text h2 { color: #1d6a80; margin: 0 0 10px; font-size: 1.75rem; }
+.hiring-text h2 { color: var(--teal-dark); margin: 0 0 10px; font-size: 1.75rem; }
 .hiring-text p { color: #33565c; margin: 0 0 18px; line-height: 1.55; }
 .hiring-btn { display: inline-block; }
 .hiring-note { font-size: .85rem; color: #4f615c; margin: 14px 0 0 !important; }
 .hiring-urdu { background: #fff7e0; border: 1.5px solid #e3a008; border-radius: 10px; padding: 12px 16px; font-size: 1.12rem !important; line-height: 2 !important; color: #6b4e00 !important; text-align: right; }
 .vacancy-form { display: grid; grid-template-columns: 1fr 1fr; gap: 12px; margin: 0 0 6px; text-align: left; }
-.vacancy-form label { display: flex; flex-direction: column; gap: 5px; font-size: .85rem; font-weight: 600; color: #1d6a80; }
+.vacancy-form label { display: flex; flex-direction: column; gap: 5px; font-size: .85rem; font-weight: 600; color: var(--teal-dark); }
 .vacancy-form input[type="text"], .vacancy-form textarea { font: inherit; font-weight: 400; padding: 10px 12px; border: 1.5px solid #b8d2da; border-radius: 9px; background: #fff; color: #20302f; }
-.vacancy-form input[type="text"]:focus, .vacancy-form textarea:focus { outline: none; border-color: #2a7d94; box-shadow: 0 0 0 3px rgba(45,132,158,.18); }
+.vacancy-form input[type="text"]:focus, .vacancy-form textarea:focus { outline: none; border-color: var(--teal); box-shadow: 0 0 0 3px rgba(45,132,158,.18); }
 .vacancy-wide { grid-column: 1 / -1; }
 .vacancy-check { grid-column: 1 / -1; flex-direction: row !important; align-items: flex-start; gap: 8px !important; font-weight: 500 !important; color: #33565c !important; line-height: 1.5; }
 .vacancy-check input { margin-top: 3px; width: 17px; height: 17px; flex-shrink: 0; }
@@ -607,12 +610,12 @@ html[lang="ur"] .lang-toggle, html[lang="ur"] .cta-box .apply-btn { line-height:
 .search-sticky { position: sticky; top: 64px; z-index: 90; background: var(--bg); padding: 14px 0 2px; }
 .search-sticky .filters { margin-bottom: 8px; }
 .home-pills { display: flex; gap: 10px; margin: 12px 0 2px; }
-.home-pill { flex: 1; display: flex; flex-direction: column; align-items: center; gap: 2px; padding: 12px 10px; border-radius: 999px; border: 1.5px solid #b8d2da; background: #fff; color: #1d6a80; font: inherit; font-weight: 700; font-size: .95rem; cursor: pointer; line-height: 1.3; }
+.home-pill { flex: 1; display: flex; flex-direction: column; align-items: center; gap: 2px; padding: 12px 10px; border-radius: 999px; border: 1.5px solid #b8d2da; background: #fff; color: var(--teal-dark); font: inherit; font-weight: 700; font-size: .95rem; cursor: pointer; line-height: 1.3; }
 .home-pill small { font-size: .7rem; font-weight: 600; color: #577079; }
 .home-pill .fas { font-size: 1.05rem; margin-bottom: 2px; }
-.home-pill.hiring { background: linear-gradient(135deg, #eef7f9, #cfe7ee); border-color: #2a7d94; color: #14586c; box-shadow: 0 4px 12px rgba(29,106,128,.18); }
+.home-pill.hiring { background: var(--teal-soft); border-color: var(--ink); color: var(--teal-deep); box-shadow: 0 4px 12px rgba(29,106,128,.18); }
 .home-pill.hiring small { color: var(--teal-dark); }
-.home-pill.active { background: #1d6a80 !important; border-color: #1d6a80 !important; color: #fff !important; }
+.home-pill.active { background: var(--teal-dark) !important; border-color: var(--teal-dark) !important; color: #fff !important; }
 .home-pill.active small { color: #d6eef7 !important; }
 .home-panel[hidden] { display: none !important; }
 .home-panel.hiring-cta { margin: 14px 0 8px; }
@@ -630,8 +633,8 @@ html[lang="ur"] .lang-toggle, html[lang="ur"] .cta-box .apply-btn { line-height:
 }
 /* ---- Top-20 companies ranked list (guide page) ---- */
 .top20-list { list-style: none; margin: 6px 0 0; padding: 0; display: grid; grid-template-columns: repeat(auto-fill, minmax(250px, 1fr)); gap: 10px; }
-.top20-list li { background: #fff; border: 1px solid #cfe4ea; border-radius: 12px; padding: 12px 14px; display: flex; align-items: center; gap: 10px; font-weight: 600; color: #1d6a80; box-shadow: 0 3px 10px rgba(6,20,23,.06); }
-.top20-num { flex-shrink: 0; width: 30px; height: 30px; border-radius: 50%; background: #2a7d94; color: #fff; font-size: .85rem; display: inline-flex; align-items: center; justify-content: center; }
+.top20-list li { background: #fff; border: 1px solid #cfe4ea; border-radius: 12px; padding: 12px 14px; display: flex; align-items: center; gap: 10px; font-weight: 600; color: var(--teal-dark); box-shadow: 0 3px 10px rgba(6,20,23,.06); }
+.top20-num { flex-shrink: 0; width: 30px; height: 30px; border-radius: 50%; background: var(--teal); color: #fff; font-size: .85rem; display: inline-flex; align-items: center; justify-content: center; }
 .top20-list .fa-award { color: #f5a623; }
 
 /* ---- Share button + city landing pages ---- */
@@ -651,3 +654,128 @@ html[lang="ur"] .lang-toggle, html[lang="ur"] .cta-box .apply-btn { line-height:
 .city-job h2 a { color: var(--teal-dark); text-decoration: none; }
 .city-job h3 a:hover { text-decoration: underline; }
 .city-more { margin: 26px 0 40px; color: var(--muted); }
+
+/* ================= POSTER ANDAAZ (2026-11-30) =================
+   Visual layer only: rang, outlines, type. No copy/structure change. */
+
+/* Display type — poster headlines */
+.hero h1, .page-header h1, .job-card h2, .job-detail h1,
+.guide-promo h2, .hiring-text h2, .rec-head h2, .newsletter h2 {
+  font-family: 'Archivo Black', 'Segoe UI', Tahoma, sans-serif;
+  letter-spacing: .01em;
+}
+.hero h1 { text-transform: uppercase; text-shadow: 3px 3px 0 rgba(0, 0, 0, .35); }
+.page-header h1 { text-transform: uppercase; text-shadow: 2px 2px 0 rgba(0, 0, 0, .3); }
+.job-card h2 { text-transform: uppercase; font-size: 1.18rem; line-height: 1.3; }
+
+/* Masthead — deep blue poster band, yellow rule, corner starburst */
+.hero { border-bottom: 6px solid var(--amber); }
+.hero-bg { opacity: .16; }
+.hero::after {
+  content: "";
+  position: absolute;
+  top: -34px;
+  right: -34px;
+  width: 128px;
+  height: 128px;
+  background: var(--amber);
+  clip-path: polygon(100% 50%, 84.06% 59.77%, 90.45% 75%, 76.39% 78.62%, 75% 90.45%, 63.36% 85.36%, 55.28% 97.55%, 46.19% 87.08%, 35.36% 93.3%, 32.8% 80.9%, 19.1% 82.58%, 22.24% 70%, 8.58% 66.14%, 17.16% 56.07%, 6.7% 50%, 17.16% 43.93%, 8.58% 33.86%, 22.24% 30%, 19.1% 17.42%, 32.8% 19.1%, 35.36% 6.7%, 46.19% 12.92%, 55.28% 2.45%, 63.36% 14.64%, 75% 9.55%, 76.39% 21.38%, 90.45% 25%, 84.06% 40.23%);
+  transform: rotate(-12deg);
+  pointer-events: none;
+}
+.page-header { border-bottom: 6px solid var(--amber); }
+
+/* Chrome rules */
+.ticker { border-bottom: 3px solid var(--amber); font-weight: 600; }
+.navbar { border-bottom: 3px solid var(--ink); }
+footer { border-top: 6px solid var(--amber); }
+.nav-dropdown-menu { border: 2px solid var(--ink); border-radius: 6px; box-shadow: 6px 6px 0 rgba(13, 36, 80, .18); }
+.nav-links a.nav-subscribe-btn {
+  background: var(--amber);
+  color: var(--ink);
+  border: 2px solid var(--ink);
+  border-radius: 6px;
+  font-weight: 800;
+}
+.nav-links a.nav-subscribe-btn:hover { background: var(--teal); color: #fff; }
+
+/* Job cards — mini-poster panels */
+.job-card {
+  border: 3px solid var(--ink);
+  border-radius: 8px;
+  box-shadow: 7px 7px 0 rgba(13, 36, 80, .16);
+}
+.job-card:hover { box-shadow: 10px 10px 0 rgba(13, 36, 80, .2); }
+.job-card .job-meta:has(> i.fa-map-marker-alt) {
+  order: -1;
+  background: var(--teal);
+  color: #fff;
+  font-weight: 700;
+  letter-spacing: .04em;
+  margin: -24px -24px 14px;
+  padding: 8px 24px;
+  border-bottom: 3px solid var(--ink);
+  border-radius: 5px 5px 0 0;
+}
+.job-card .job-meta:has(> i.fa-map-marker-alt) i { color: #fff; }
+
+/* NEW = laal mohar (stamp); Featured = peela sitara badge */
+.badge { box-shadow: none; }
+.badge.new {
+  background: #fff;
+  color: var(--red);
+  border: 3px solid var(--red);
+  border-radius: 4px;
+  left: 14px;
+  right: auto;
+  top: -15px;
+  transform: rotate(-8deg);
+  letter-spacing: .14em;
+  font-weight: 800;
+  padding: 4px 12px;
+  opacity: .94;
+}
+.badge.featured {
+  background: var(--amber);
+  color: var(--ink);
+  border: 2.5px solid var(--ink);
+  transform: rotate(-3deg);
+  font-weight: 800;
+}
+.badge.expired { background: #e8e4da; color: var(--muted); border: 2px solid #b9b2a2; }
+
+/* Apply — the one red button */
+.apply-btn {
+  background: var(--red);
+  border: 2.5px solid var(--ink);
+  border-radius: 8px;
+  font-weight: 800;
+  box-shadow: 4px 4px 0 rgba(13, 36, 80, .25);
+}
+.apply-btn:hover { background: #b71c1c; }
+.share-btn { border: 2px solid var(--ink); color: var(--ink); border-radius: 8px; }
+.share-btn:hover { background: var(--ink); color: #fff; }
+.ghost-btn { border-color: var(--ink); color: var(--ink); border-radius: 8px; }
+.ghost-btn:hover { background: var(--ink); color: #fff; }
+
+/* Panels across the site take the same ink outline */
+.job-detail, .article, .guide-card, .city-job {
+  border: 2.5px solid var(--ink);
+  border-radius: 8px;
+  box-shadow: 6px 6px 0 rgba(13, 36, 80, .12);
+}
+.newsletter { border: 3px solid var(--ink); border-radius: 8px; box-shadow: 7px 7px 0 rgba(13, 36, 80, .16); }
+.guide-promo { border: 3px solid var(--ink); border-radius: 8px; box-shadow: 7px 7px 0 rgba(13, 36, 80, .2); }
+.guide-promo-badge { border: 2px solid var(--ink); }
+.partner-promo a { border: 3px solid var(--ink); border-radius: 8px; box-shadow: 7px 7px 0 rgba(13, 36, 80, .16); }
+.wa-follow { border: 2.5px solid var(--ink); border-radius: 8px; }
+.hiring-card { border: 3px solid var(--ink); border-radius: 8px; box-shadow: 7px 7px 0 rgba(13, 36, 80, .16); }
+.recommended-section { border: 2.5px solid var(--ink); border-radius: 8px; box-shadow: 6px 6px 0 rgba(13, 36, 80, .1); }
+.top20-list li { border: 2px solid var(--ink); border-radius: 8px; box-shadow: 4px 4px 0 rgba(13, 36, 80, .1); }
+
+/* Search + form fields — poster squares */
+#searchInput, #locationFilter { border: 2px solid var(--ink); border-radius: 10px; }
+.newsletter input, .newsletter select { border: 1.5px solid var(--ink); border-radius: 6px; }
+.home-pill { border: 2px solid var(--ink); border-radius: 10px; }
+.guide-links a, .lang-toggle { border-color: var(--ink); color: var(--ink); border-radius: 8px; }
+.guide-links a:hover, .lang-toggle:hover { background: var(--ink); color: #fff; }
