@@ -572,7 +572,7 @@ html[lang="ur"] .lang-toggle, html[lang="ur"] .cta-box .apply-btn { line-height:
 .partner-promo img { display: block; width: 100%; height: auto; }
 
 /* ---- Partner promo: PakToolkit tools (text card) ---- */
-.partner-promo a.partner-text { background: linear-gradient(135deg, #0a7a42, #065e32); color: #fff; padding: 24px 20px; text-decoration: none; text-align: center; }
+.partner-promo a.partner-text { background: var(--teal-deep); color: #fff; padding: 24px 20px; text-decoration: none; text-align: center; }
 .partner-promo a.partner-text strong { display: block; font-size: 1.3rem; margin-bottom: 6px; }
 .partner-promo a.partner-text span { font-size: .95rem; opacity: .93; }
 @media (max-width: 640px) { .partner-promo { margin: 30px 0 4px; } }
@@ -829,3 +829,15 @@ footer { border-top: 6px solid var(--amber); }
   text-align: center;
   margin: 18px 0 0;
 }
+
+/* Partner projects — aik heading ke neeche dono cards, poster panel */
+.partner-heading {
+  font-family: 'Noto Nastaliq Urdu', serif;
+  font-size: 1.7rem;
+  line-height: 2.2;
+  text-align: center;
+  color: var(--ink);
+  margin: 46px 0 2px;
+}
+.partner-section .partner-promo { margin: 16px 0 8px; }
+.partner-promo a.partner-text strong { font-family: 'Archivo Black', 'Segoe UI', Tahoma, sans-serif; letter-spacing: .01em; }
