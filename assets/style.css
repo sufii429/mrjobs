@@ -779,3 +779,34 @@ footer { border-top: 6px solid var(--amber); }
 .home-pill { border: 2px solid var(--ink); border-radius: 10px; }
 .guide-links a, .lang-toggle { border-color: var(--ink); color: var(--ink); border-radius: 8px; }
 .guide-links a:hover, .lang-toggle:hover { background: var(--ink); color: #fff; }
+
+/* Urdu poster touch (Mazeen ki wazahat, 2026-11-30) — sajawati Urdu
+   script jumlay sirf masthead par; asal copy English hi hai. */
+.hero h1::before {
+  content: "آسامی خالی ہے";
+  display: block;
+  font-family: 'Noto Nastaliq Urdu', serif;
+  font-size: 1.9rem;
+  font-weight: 700;
+  line-height: 2.1;
+  color: var(--amber);
+  text-transform: none;
+  letter-spacing: 0;
+  text-shadow: 2px 2px 0 rgba(0, 0, 0, .3);
+  margin-bottom: 6px;
+}
+.page-header h1::before {
+  content: "آسامی خالی ہے";
+  display: block;
+  font-family: 'Noto Nastaliq Urdu', serif;
+  font-size: 1.3rem;
+  font-weight: 700;
+  line-height: 2.1;
+  color: var(--amber);
+  text-transform: none;
+  letter-spacing: 0;
+  margin-bottom: 2px;
+}
+@media (max-width: 768px) {
+  .hero h1::before { font-size: 1.5rem; }
+}
