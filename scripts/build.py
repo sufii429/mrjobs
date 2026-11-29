@@ -206,12 +206,12 @@ PAGE_TMPL = """<!DOCTYPE html>
   <meta name="twitter:title" content="{og_title}" />
   <meta name="twitter:description" content="{meta_desc}" />
   <meta name="twitter:image" content="https://mrjobs.top/og-image.webp" />
-  <meta name="theme-color" content="#2d849e" />
+  <meta name="theme-color" content="#0d2450" />
   <link rel="icon" href="../assets/logo-icon.svg" type="image/svg+xml" />
   <link rel="preconnect" href="https://cdnjs.cloudflare.com" />
   <link rel="preconnect" href="https://www.googletagmanager.com" />
   <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css" integrity="sha384-iw3OoTErCYJJB9mCa8LNS2hbsQ7M3C0EpIsO/H5+EGAkPGc6rk+V8i04oW/K5xq0" crossorigin="anonymous" referrerpolicy="no-referrer" />
-  <link rel="stylesheet" href="../assets/style.css?v=20" />
+  <link rel="stylesheet" href="../assets/style.css?v=21" />
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
   <link href="https://fonts.googleapis.com/css2?family=Archivo+Black&family=Noto+Nastaliq+Urdu:wght@500;700&display=swap" rel="stylesheet" />
@@ -223,7 +223,7 @@ PAGE_TMPL = """<!DOCTYPE html>
 <body>
   <nav class="navbar">
     <div class="nav-container">
-      <a class="nav-logo" href="../"><img src="../assets/logo.svg" alt="MrJobs logo" width="248" height="64" /></a>
+      <a class="nav-logo" href="../"><img src="../assets/logo.svg?v=2" alt="MrJobs logo" width="248" height="64" /></a>
       <button class="nav-toggle" id="navToggle" aria-label="Open menu">&#9776;</button>
       <ul class="nav-links" id="navLinks">
         <li><a href="../">Home</a></li>
@@ -585,7 +585,7 @@ GUIDE_DIR = os.path.join(ROOT, "guide")
 GUIDE_NAV = """
   <nav class="navbar">
     <div class="nav-container">
-      <a class="nav-logo" href="../"><img src="../assets/logo.svg" alt="MrJobs logo" width="248" height="64" /></a>
+      <a class="nav-logo" href="../"><img src="../assets/logo.svg?v=2" alt="MrJobs logo" width="248" height="64" /></a>
       <button class="nav-toggle" id="navToggle" aria-label="Open menu">&#9776;</button>
       <ul class="nav-links" id="navLinks">
         <li><a href="../">Home</a></li>
@@ -656,12 +656,12 @@ ARTICLE_TMPL = """<!DOCTYPE html>
   <meta property="og:description" content="{meta_desc}" />
   <meta property="og:url" content="{canonical}" />
   <meta property="og:site_name" content="MrJobs" />
-  <meta name="theme-color" content="#2d849e" />
+  <meta name="theme-color" content="#0d2450" />
   <link rel="icon" href="../assets/logo-icon.svg" type="image/svg+xml" />
   <link rel="preconnect" href="https://cdnjs.cloudflare.com" />
   <link rel="preconnect" href="https://www.googletagmanager.com" />
 {font_link}  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css" integrity="sha384-iw3OoTErCYJJB9mCa8LNS2hbsQ7M3C0EpIsO/H5+EGAkPGc6rk+V8i04oW/K5xq0" crossorigin="anonymous" referrerpolicy="no-referrer" />
-  <link rel="stylesheet" href="../assets/style.css?v=20" />
+  <link rel="stylesheet" href="../assets/style.css?v=21" />
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
   <link href="https://fonts.googleapis.com/css2?family=Archivo+Black&family=Noto+Nastaliq+Urdu:wght@500;700&display=swap" rel="stylesheet" />
@@ -706,13 +706,13 @@ GUIDE_INDEX_TMPL = """<!DOCTYPE html>
   <meta property="og:description" content="How to become an MR in Pakistan, interview tips, salary guide and CV advice — in English and Urdu." />
   <meta property="og:url" content="{site}/guide/" />
   <meta property="og:site_name" content="MrJobs" />
-  <meta name="theme-color" content="#2d849e" />
+  <meta name="theme-color" content="#0d2450" />
   <link rel="icon" href="../assets/logo-icon.svg" type="image/svg+xml" />
   <link href="https://fonts.googleapis.com/css2?family=Noto+Nastaliq+Urdu:wght@400;600;700&display=swap" rel="stylesheet" />
   <link rel="preconnect" href="https://cdnjs.cloudflare.com" />
   <link rel="preconnect" href="https://www.googletagmanager.com" />
   <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css" integrity="sha384-iw3OoTErCYJJB9mCa8LNS2hbsQ7M3C0EpIsO/H5+EGAkPGc6rk+V8i04oW/K5xq0" crossorigin="anonymous" referrerpolicy="no-referrer" />
-  <link rel="stylesheet" href="../assets/style.css?v=20" />
+  <link rel="stylesheet" href="../assets/style.css?v=21" />
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
   <link href="https://fonts.googleapis.com/css2?family=Archivo+Black&family=Noto+Nastaliq+Urdu:wght@500;700&display=swap" rel="stylesheet" />
@@ -914,7 +914,7 @@ CITIES = [("Faisalabad", "faisalabad"), ("Jhang", "jhang"),
 CITY_NAV = """
   <nav class="navbar">
     <div class="nav-container">
-      <a class="nav-logo" href="../"><img src="../assets/logo.svg" alt="MrJobs logo" width="248" height="64" /></a>
+      <a class="nav-logo" href="../"><img src="../assets/logo.svg?v=2" alt="MrJobs logo" width="248" height="64" /></a>
       <button class="nav-toggle" id="navToggle" aria-label="Open menu">&#9776;</button>
       <ul class="nav-links" id="navLinks">
         <li><a href="../">Home</a></li>
@@ -984,12 +984,12 @@ CITY_PAGE_TMPL = """<!DOCTYPE html>
   <meta name="twitter:title" content="{og_title}" />
   <meta name="twitter:description" content="{meta_desc}" />
   <meta name="twitter:image" content="https://mrjobs.top/og-image.webp" />
-  <meta name="theme-color" content="#2d849e" />
+  <meta name="theme-color" content="#0d2450" />
   <link rel="icon" href="../assets/logo-icon.svg" type="image/svg+xml" />
   <link rel="preconnect" href="https://cdnjs.cloudflare.com" />
   <link rel="preconnect" href="https://www.googletagmanager.com" />
   <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css" integrity="sha384-iw3OoTErCYJJB9mCa8LNS2hbsQ7M3C0EpIsO/H5+EGAkPGc6rk+V8i04oW/K5xq0" crossorigin="anonymous" referrerpolicy="no-referrer" />
-  <link rel="stylesheet" href="../assets/style.css?v=20" />
+  <link rel="stylesheet" href="../assets/style.css?v=21" />
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
   <link href="https://fonts.googleapis.com/css2?family=Archivo+Black&family=Noto+Nastaliq+Urdu:wght@500;700&display=swap" rel="stylesheet" />

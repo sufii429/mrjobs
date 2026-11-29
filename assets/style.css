@@ -841,3 +841,6 @@ footer { border-top: 6px solid var(--amber); }
 }
 .partner-section .partner-promo { margin: 16px 0 8px; }
 .partner-promo a.partner-text strong { font-family: 'Archivo Black', 'Segoe UI', Tahoma, sans-serif; letter-spacing: .01em; }
+
+/* Masthead ke andar ke links — neele par peela, saaf parha jaye */
+.hero a, .page-header a { color: var(--amber); font-weight: 700; }
