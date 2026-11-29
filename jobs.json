@@ -3376,7 +3376,7 @@
   },
   {
     "id": "job-307",
-    "timestamp": "2026-11-28T16:02:46+05:00",
+    "timestamp": "2026-11-29T16:02:08+05:00",
     "company": "Pharmatec Pakistan",
     "title": "Product Specialist",
     "location": "FAISALABAD",
@@ -3417,5 +3417,16 @@
     "contact": "adnanali.maliik@hoechst.com.pk",
     "featured": false,
     "applyLink": "mailto:adnanali.maliik@hoechst.com.pk"
+  },
+  {
+    "id": "job-311",
+    "timestamp": "2026-11-29T16:02:08+05:00",
+    "company": "Platinum Pharma",
+    "title": "SPO / SSPO / AFM",
+    "location": "JHANG",
+    "description": "Platinum Pharma is hiring a SPO / SSPO / AFM in Jhang (General Group).\n\nRequirements: Graduate (must); experienced candidates can apply.\n\nOffers: Attractive Salary Package; Monthly Incentive; Learning and Growing environment; Career Growth; Internal Promotion; Yearly Bonus.\n\nSend your CV on WhatsApp to ASM Usman Moin at 0301 7141300 to apply.",
+    "contact": 923017141300,
+    "featured": false,
+    "applyLink": "https://wa.me/923017141300"
   }
 ]
