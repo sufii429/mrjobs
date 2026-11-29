@@ -176,7 +176,7 @@ PAGE_TMPL = """<!DOCTYPE html>
   <link rel="preconnect" href="https://cdnjs.cloudflare.com" />
   <link rel="preconnect" href="https://www.googletagmanager.com" />
   <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css" integrity="sha384-iw3OoTErCYJJB9mCa8LNS2hbsQ7M3C0EpIsO/H5+EGAkPGc6rk+V8i04oW/K5xq0" crossorigin="anonymous" referrerpolicy="no-referrer" />
-  <link rel="stylesheet" href="../assets/style.css?v=15" />
+  <link rel="stylesheet" href="../assets/style.css?v=16" />
   <script type="application/ld+json">
 {json_ld}
   </script>
@@ -191,7 +191,7 @@ PAGE_TMPL = """<!DOCTYPE html>
         <li><a href="../">Home</a></li>
         <li><a href="../all-jobs.html">All Jobs</a></li>
           <li class="nav-dropdown">
-          <button type="button" class="nav-dropdown-toggle" aria-haspopup="true">Jobs by City &#9662;</button>
+          <button type="button" class="nav-dropdown-toggle" aria-haspopup="true" aria-expanded="false">Jobs by City &#9662;</button>
           <ul class="nav-dropdown-menu">
             <li><a href="../cities/faisalabad.html">Pharma Jobs in Faisalabad</a></li>
             <li><a href="../cities/jhang.html">Pharma Jobs in Jhang</a></li>
@@ -202,7 +202,7 @@ PAGE_TMPL = """<!DOCTYPE html>
         </li>
         <li><a href="../guide/">Guide</a></li>
         <li><a href="../blog/">Blog</a></li>
-        <li><a class="nav-subscribe-btn" href="../#newsletter">Subscribe</a></li>
+        <li><a class="nav-subscribe-btn" href="../#newsletter">Newsletter</a></li>
       </ul>
     </div>
   </nav>
@@ -255,6 +255,7 @@ PAGE_TMPL = """<!DOCTYPE html>
   </footer>
   <script src="../assets/share-card.js?v=1"></script>
   <script src="../assets/cookie-consent.js?v=1"></script>
+<script src="../assets/nav-dropdown.js?v=1"></script>
   <script>
     (function () {{
       var navToggle = document.getElementById('navToggle');
@@ -549,7 +550,7 @@ GUIDE_NAV = """
         <li><a href="../">Home</a></li>
         <li><a href="../all-jobs.html">All Jobs</a></li>
           <li class="nav-dropdown">
-          <button type="button" class="nav-dropdown-toggle" aria-haspopup="true">Jobs by City &#9662;</button>
+          <button type="button" class="nav-dropdown-toggle" aria-haspopup="true" aria-expanded="false">Jobs by City &#9662;</button>
           <ul class="nav-dropdown-menu">
             <li><a href="../cities/faisalabad.html">Pharma Jobs in Faisalabad</a></li>
             <li><a href="../cities/jhang.html">Pharma Jobs in Jhang</a></li>
@@ -560,7 +561,7 @@ GUIDE_NAV = """
         </li>
         <li><a href="../guide/" aria-current="page">Guide</a></li>
         <li><a href="../blog/">Blog</a></li>
-        <li><a class="nav-subscribe-btn" href="../#newsletter">Subscribe</a></li>
+        <li><a class="nav-subscribe-btn" href="../#newsletter">Newsletter</a></li>
       </ul>
     </div>
   </nav>
@@ -618,7 +619,7 @@ ARTICLE_TMPL = """<!DOCTYPE html>
   <link rel="preconnect" href="https://cdnjs.cloudflare.com" />
   <link rel="preconnect" href="https://www.googletagmanager.com" />
 {font_link}  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css" integrity="sha384-iw3OoTErCYJJB9mCa8LNS2hbsQ7M3C0EpIsO/H5+EGAkPGc6rk+V8i04oW/K5xq0" crossorigin="anonymous" referrerpolicy="no-referrer" />
-  <link rel="stylesheet" href="../assets/style.css?v=15" />
+  <link rel="stylesheet" href="../assets/style.css?v=16" />
   <script type="application/ld+json">
 {json_ld}
   </script>
@@ -642,6 +643,7 @@ ARTICLE_TMPL = """<!DOCTYPE html>
   </main>
 {g_footer}
   <script src="../assets/cookie-consent.js?v=1"></script>
+<script src="../assets/nav-dropdown.js?v=1"></script>
 </body>
 </html>
 """
@@ -665,7 +667,7 @@ GUIDE_INDEX_TMPL = """<!DOCTYPE html>
   <link rel="preconnect" href="https://cdnjs.cloudflare.com" />
   <link rel="preconnect" href="https://www.googletagmanager.com" />
   <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css" integrity="sha384-iw3OoTErCYJJB9mCa8LNS2hbsQ7M3C0EpIsO/H5+EGAkPGc6rk+V8i04oW/K5xq0" crossorigin="anonymous" referrerpolicy="no-referrer" />
-  <link rel="stylesheet" href="../assets/style.css?v=15" />
+  <link rel="stylesheet" href="../assets/style.css?v=16" />
 {ga_snippet}
 </head>
 <body>
@@ -682,6 +684,7 @@ GUIDE_INDEX_TMPL = """<!DOCTYPE html>
 {recommended}  </main>
 {g_footer}
   <script src="../assets/cookie-consent.js?v=1"></script>
+<script src="../assets/nav-dropdown.js?v=1"></script>
 </body>
 </html>
 """
@@ -869,7 +872,7 @@ CITY_NAV = """
         <li><a href="../">Home</a></li>
         <li><a href="../all-jobs.html">All Jobs</a></li>
         <li class="nav-dropdown">
-          <button type="button" class="nav-dropdown-toggle" aria-haspopup="true">Jobs by City &#9662;</button>
+          <button type="button" class="nav-dropdown-toggle" aria-haspopup="true" aria-expanded="false">Jobs by City &#9662;</button>
           <ul class="nav-dropdown-menu">
             <li><a href="../cities/faisalabad.html">Pharma Jobs in Faisalabad</a></li>
             <li><a href="../cities/jhang.html">Pharma Jobs in Jhang</a></li>
@@ -880,7 +883,7 @@ CITY_NAV = """
         </li>
         <li><a href="../guide/">Guide</a></li>
         <li><a href="../blog/">Blog</a></li>
-        <li><a class="nav-subscribe-btn" href="../#newsletter">Subscribe</a></li>
+        <li><a class="nav-subscribe-btn" href="../#newsletter">Newsletter</a></li>
       </ul>
     </div>
   </nav>
@@ -937,7 +940,7 @@ CITY_PAGE_TMPL = """<!DOCTYPE html>
   <link rel="preconnect" href="https://cdnjs.cloudflare.com" />
   <link rel="preconnect" href="https://www.googletagmanager.com" />
   <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css" integrity="sha384-iw3OoTErCYJJB9mCa8LNS2hbsQ7M3C0EpIsO/H5+EGAkPGc6rk+V8i04oW/K5xq0" crossorigin="anonymous" referrerpolicy="no-referrer" />
-  <link rel="stylesheet" href="../assets/style.css?v=15" />
+  <link rel="stylesheet" href="../assets/style.css?v=16" />
   <script type="application/ld+json">
 {json_ld}
   </script>
@@ -956,6 +959,7 @@ CITY_PAGE_TMPL = """<!DOCTYPE html>
   </main>
 {c_footer}
   <script src="../assets/cookie-consent.js?v=1"></script>
+<script src="../assets/nav-dropdown.js?v=1"></script>
 </body>
 </html>
 """

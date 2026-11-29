@@ -113,8 +113,10 @@ img { max-width: 100%; }
   box-shadow: 0 10px 28px rgba(16, 51, 60, .14);
   z-index: 101;
 }
-.nav-dropdown:hover .nav-dropdown-menu,
-.nav-dropdown:focus-within .nav-dropdown-menu { display: block; }
+.nav-dropdown.open .nav-dropdown-menu { display: block; }
+@media (hover: hover) and (pointer: fine) {
+  .nav-dropdown:hover .nav-dropdown-menu { display: block; }
+}
 .nav-dropdown-menu a { display: block; padding: 8px 18px; white-space: nowrap; }
 .nav-links a.nav-subscribe-btn {
   background: var(--teal);
@@ -214,8 +216,6 @@ img { max-width: 100%; }
   display: flex;
   flex-direction: column;
   transition: transform .25s ease, box-shadow .25s ease;
-  content-visibility: auto;
-  contain-intrinsic-size: auto 300px;
 }
 .job-card:hover {
   transform: translateY(-4px);
@@ -394,13 +394,14 @@ footer p { margin: 0; font-size: .92rem; }
   .nav-links.open { display: flex; }
   .nav-dropdown-menu {
     position: static;
-    display: block;
+    display: none;
     border: 0;
     box-shadow: none;
     padding: 4px 0 0 16px;
     min-width: 0;
   }
   .nav-dropdown-menu a { padding: 6px 0; }
+  .nav-dropdown.open .nav-dropdown-menu { display: block; }
   .nav-links a.nav-subscribe-btn { display: inline-block; }
   .footer-inner { grid-template-columns: 1fr; }
   .newsletter { margin: 40px 20px; padding: 24px 20px; }
