@@ -133,6 +133,41 @@ def title_case_city(s):
     return " ".join(w.capitalize() for w in str(s).split())
 
 
+# Urdu city names for the poster touch (2026-11-30): asal deewar posters
+# par sheher ka naam Urdu script mein bhi hota hai — pehchan ke liye.
+CITY_URDU = {
+    "FAISALABAD": "فیصل آباد",
+    "LAHORE": "لاہور",
+    "KARACHI": "کراچی",
+    "JHANG": "جھنگ",
+    "SARGODHA": "سرگودھا",
+    "MULTAN": "ملتان",
+    "TOBA TEK SINGH": "ٹوبہ ٹیک سنگھ",
+    "SAHIWAL": "ساہیوال",
+    "KASUR": "قصور",
+    "D G KHAN": "ڈیرہ غازی خان",
+    "DG KHAN": "ڈیرہ غازی خان",
+    "CHINIOT": "چنیوٹ",
+    "SHEIKHUPURA": "شیخوپورہ",
+    "SUKKUR": "سکھر",
+    "ISLAMABAD": "اسلام آباد",
+    "RAWALPINDI": "راولپنڈی",
+    "GUJRANWALA": "گوجرانوالہ",
+    "PESHAWAR": "پشاور",
+    "QUETTA": "کوئٹہ",
+    "HYDERABAD": "حیدرآباد",
+    "BAHAWALPUR": "بہاولپور",
+    "OKARA": "اوکاڑہ",
+}
+
+
+def urdu_city_span(location):
+    ur = CITY_URDU.get(str(location).strip().upper())
+    if not ur:
+        return ""
+    return '<span class="city-ur">%s</span>' % ur
+
+
 # Google Analytics 4 (owner property, added 2026-10-21)
 GA_SNIPPET = (
     '  <script async src="https://www.googletagmanager.com/gtag/js?id=G-QPQCFWE9EP"></script>\n'
@@ -176,7 +211,7 @@ PAGE_TMPL = """<!DOCTYPE html>
   <link rel="preconnect" href="https://cdnjs.cloudflare.com" />
   <link rel="preconnect" href="https://www.googletagmanager.com" />
   <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css" integrity="sha384-iw3OoTErCYJJB9mCa8LNS2hbsQ7M3C0EpIsO/H5+EGAkPGc6rk+V8i04oW/K5xq0" crossorigin="anonymous" referrerpolicy="no-referrer" />
-  <link rel="stylesheet" href="../assets/style.css?v=18" />
+  <link rel="stylesheet" href="../assets/style.css?v=19" />
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
   <link href="https://fonts.googleapis.com/css2?family=Archivo+Black&family=Noto+Nastaliq+Urdu:wght@500;700&display=swap" rel="stylesheet" />
@@ -218,12 +253,13 @@ PAGE_TMPL = """<!DOCTYPE html>
       {poster_img}
       <h1>{h1}</h1>
       <div class="job-meta"><i class="fas fa-building"></i><span>{company}</span></div>
-      <div class="job-meta"><i class="fas fa-map-marker-alt"></i><span>{location}</span></div>
+      <div class="job-meta"><i class="fas fa-map-marker-alt"></i><span>{location}</span>{location_ur}</div>
       <div class="job-meta"><i class="far fa-calendar-alt"></i><span>Posted {posted}</span></div>
       <div class="job-desc-full">
 {desc_paras}
       </div>
 {editorial}
+      <p class="rabta-ur">درخواست کے لیے رابطہ کریں</p>
       <div class="job-cta">
         <a class="apply-btn" href="{apply}" target="_blank" rel="noopener"><i class="fab fa-whatsapp"></i> Apply Now on WhatsApp</a>
         <button class="share-btn" id="shareBtn" data-id="{job_id}" data-title="{title_attr}" data-company="{company_attr}" data-location="{location_attr}" data-top20="{top20_attr}" data-isnew="{isnew_attr}"><i class="fas fa-share-alt"></i> Share</button>
@@ -495,6 +531,7 @@ def build_job_page(job):
         h1=esc(title),
         company=esc(company),
         location=esc(location),
+        location_ur=urdu_city_span(location),
         posted=esc(posted.strftime("%d %b %Y") if posted else "recently"),
         desc_paras=paras,
         editorial=editorial_block(job),
@@ -624,7 +661,7 @@ ARTICLE_TMPL = """<!DOCTYPE html>
   <link rel="preconnect" href="https://cdnjs.cloudflare.com" />
   <link rel="preconnect" href="https://www.googletagmanager.com" />
 {font_link}  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css" integrity="sha384-iw3OoTErCYJJB9mCa8LNS2hbsQ7M3C0EpIsO/H5+EGAkPGc6rk+V8i04oW/K5xq0" crossorigin="anonymous" referrerpolicy="no-referrer" />
-  <link rel="stylesheet" href="../assets/style.css?v=18" />
+  <link rel="stylesheet" href="../assets/style.css?v=19" />
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
   <link href="https://fonts.googleapis.com/css2?family=Archivo+Black&family=Noto+Nastaliq+Urdu:wght@500;700&display=swap" rel="stylesheet" />
@@ -675,7 +712,7 @@ GUIDE_INDEX_TMPL = """<!DOCTYPE html>
   <link rel="preconnect" href="https://cdnjs.cloudflare.com" />
   <link rel="preconnect" href="https://www.googletagmanager.com" />
   <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css" integrity="sha384-iw3OoTErCYJJB9mCa8LNS2hbsQ7M3C0EpIsO/H5+EGAkPGc6rk+V8i04oW/K5xq0" crossorigin="anonymous" referrerpolicy="no-referrer" />
-  <link rel="stylesheet" href="../assets/style.css?v=18" />
+  <link rel="stylesheet" href="../assets/style.css?v=19" />
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
   <link href="https://fonts.googleapis.com/css2?family=Archivo+Black&family=Noto+Nastaliq+Urdu:wght@500;700&display=swap" rel="stylesheet" />
@@ -952,7 +989,7 @@ CITY_PAGE_TMPL = """<!DOCTYPE html>
   <link rel="preconnect" href="https://cdnjs.cloudflare.com" />
   <link rel="preconnect" href="https://www.googletagmanager.com" />
   <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css" integrity="sha384-iw3OoTErCYJJB9mCa8LNS2hbsQ7M3C0EpIsO/H5+EGAkPGc6rk+V8i04oW/K5xq0" crossorigin="anonymous" referrerpolicy="no-referrer" />
-  <link rel="stylesheet" href="../assets/style.css?v=18" />
+  <link rel="stylesheet" href="../assets/style.css?v=19" />
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
   <link href="https://fonts.googleapis.com/css2?family=Archivo+Black&family=Noto+Nastaliq+Urdu:wght@500;700&display=swap" rel="stylesheet" />
@@ -1063,8 +1100,9 @@ def build_city_page(city, slug, city_jobs_list):
                                                   esc(job.get("title", "")))
             + '<div class="job-meta"><i class="fas fa-building"></i><span>%s</span></div>'
               % esc(job.get("company", ""))
-            + '<div class="job-meta"><i class="fas fa-map-marker-alt"></i><span>%s</span></div>'
-              % esc(title_case_city(job.get("location", "")))
+            + '<div class=\"job-meta\"><i class=\"fas fa-map-marker-alt\"></i><span>%s</span>%s</div>'
+              % (esc(title_case_city(job.get("location", ""))),
+                 urdu_city_span(job.get("location", "")))
             + ('<div class="job-meta"><i class="far fa-calendar-alt"></i><span>Posted %s</span></div>'
                % esc(posted.strftime("%d %b %Y")) if posted else "")
             + "</div>")
@@ -1201,7 +1239,8 @@ def board_card_html(job, idx):
                      "<span>Top 20 Pharma Company</span></div>")
     parts.append('<div class="job-meta">'
                  '<i class="fas fa-map-marker-alt"></i>'
-                 "<span>%s</span></div>" % esc(job.get("location", "")))
+                 "<span>%s</span>%s</div>" % (esc(job.get("location", "")),
+                 urdu_city_span(job.get("location", ""))))
     parts.append('<div class="job-meta">'
                  '<i class="fas fa-money-bill-wave"></i>'
                  "<span>%s</span></div>"

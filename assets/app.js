@@ -183,6 +183,21 @@
     return "jobs/" + job.id + "-" + slug + ".html";
   }
 
+  var CITY_URDU = {
+    "FAISALABAD": "فیصل آباد", "LAHORE": "لاہور", "KARACHI": "کراچی",
+    "JHANG": "جھنگ", "SARGODHA": "سرگودھا", "MULTAN": "ملتان",
+    "TOBA TEK SINGH": "ٹوبہ ٹیک سنگھ", "SAHIWAL": "ساہیوال",
+    "KASUR": "قصور", "D G KHAN": "ڈیرہ غازی خان", "DG KHAN": "ڈیرہ غازی خان",
+    "CHINIOT": "چنیوٹ", "SHEIKHUPURA": "شیخوپورہ", "SUKKUR": "سکھر",
+    "ISLAMABAD": "اسلام آباد", "RAWALPINDI": "راولپنڈی",
+    "GUJRANWALA": "گوجرانوالہ", "PESHAWAR": "پشاور", "QUETTA": "کوئٹہ",
+    "HYDERABAD": "حیدرآباد", "BAHAWALPUR": "بہاولپور", "OKARA": "اوکاڑہ"
+  };
+  function cityUrduSpan(loc) {
+    var u = CITY_URDU[(loc || "").toString().trim().toUpperCase()];
+    return u ? '<span class="city-ur">' + u + '</span>' : '';
+  }
+
   function titleCaseCity(s) {
     return String(s || "").split(/\s+/).map(function (w) {
       return w ? w.charAt(0).toUpperCase() + w.slice(1).toLowerCase() : w;
@@ -221,7 +236,7 @@
       '<h2>' + escapeHtml(job.title) + '</h2>' +
       '<div class="job-meta"><i class="fas fa-building"></i><span>' + escapeHtml(job.company) + '</span></div>' +
       (job._top20 ? '<div class="job-meta topco"><i class="fas fa-award"></i><span>Top 20 Pharma Company</span></div>' : '') +
-      '<div class="job-meta"><i class="fas fa-map-marker-alt"></i><span>' + escapeHtml(job.location) + '</span></div>' +
+      '<div class="job-meta"><i class="fas fa-map-marker-alt"></i><span>' + escapeHtml(job.location) + '</span>' + cityUrduSpan(job.location) + '</div>' +
       '<div class="job-meta"><i class="fas fa-money-bill-wave"></i><span>' +
         escapeHtml(job.salary || "Competitive Salary + Incentives") + '</span></div>' +
       (posted

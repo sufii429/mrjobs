@@ -810,3 +810,22 @@ footer { border-top: 6px solid var(--amber); }
 @media (max-width: 768px) {
   .hero h1::before { font-size: 1.5rem; }
 }
+
+/* Sheher ka Urdu naam (poster pehchan) + detail page ki rabta line */
+.city-ur {
+  margin-left: auto;
+  padding-left: 10px;
+  font-family: 'Noto Nastaliq Urdu', serif;
+  font-size: 1.02rem;
+  line-height: 1.9;
+  color: var(--teal-dark);
+}
+.job-card .job-meta:has(> i.fa-map-marker-alt) .city-ur { color: #fff; }
+.rabta-ur {
+  font-family: 'Noto Nastaliq Urdu', serif;
+  font-size: 1.25rem;
+  line-height: 2.1;
+  color: var(--teal-dark);
+  text-align: center;
+  margin: 18px 0 0;
+}
