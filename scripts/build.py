@@ -201,11 +201,11 @@ PAGE_TMPL = """<!DOCTYPE html>
   <meta property="og:description" content="{meta_desc}" />
   <meta property="og:url" content="{canonical}" />
   <meta property="og:site_name" content="MrJobs" />
-  <meta property="og:image" content="https://mrjobs.top/og-image.webp" />
+  <meta property="og:image" content="https://mrjobs.top/og-image-poster.webp" />
   <meta name="twitter:card" content="summary_large_image" />
   <meta name="twitter:title" content="{og_title}" />
   <meta name="twitter:description" content="{meta_desc}" />
-  <meta name="twitter:image" content="https://mrjobs.top/og-image.webp" />
+  <meta name="twitter:image" content="https://mrjobs.top/og-image-poster.webp" />
   <meta name="theme-color" content="#0d2450" />
   <link rel="icon" href="../assets/logo-icon.svg" type="image/svg+xml" />
   <link rel="preconnect" href="https://cdnjs.cloudflare.com" />
@@ -291,7 +291,7 @@ PAGE_TMPL = """<!DOCTYPE html>
         </ul>
       </div>
     </div>
-    <div class="footer-bottom">&copy; {year} MrJobs &ndash; Connecting Job Seekers with Pakistan&rsquo;s Pharma Industry<br />Built with ❤️ by <a href="https://sufyanaura.netlify.app/" target="_blank" rel="noopener">Sufyan Aura</a> &middot; <a href="../privacy.html">Privacy</a> &middot; <a href="../cookie-policy.html">Cookie Policy</a> &middot; <a href="../contact.html">Contact</a></div>
+    <div class="footer-bottom">&copy; {year} MrJobs &ndash; Connecting Job Seekers with Pakistan&rsquo;s Pharma Industry<br />Built with ❤️ by <a href="https://sufyanaura.netlify.app/" target="_blank" rel="noopener">Sufyan Aura</a> &middot; <a href="../privacy.html">Privacy</a> &middot; <a href="../cookie-policy.html">Cookie Policy</a> &middot; <a href="../terms.html">Terms &amp; Conditions</a> &middot; <a href="../contact.html">Contact</a></div>
   </footer>
   <script src="../assets/share-card.js?v=1"></script>
   <script src="../assets/cookie-consent.js?v=1"></script>
@@ -574,6 +574,7 @@ def minimal_sitemap():
         (SITE_URL + "/about.html", None, "monthly", "0.5"),
         (SITE_URL + "/privacy.html", None, "monthly", "0.3"),
         (SITE_URL + "/cookie-policy.html", None, "monthly", "0.3"),
+        (SITE_URL + "/terms.html", None, "monthly", "0.3"),
         (SITE_URL + "/contact.html", None, "monthly", "0.3"),
     ])
 
@@ -633,7 +634,7 @@ GUIDE_FOOTER = """
         </ul>
       </div>
     </div>
-    <div class="footer-bottom">&copy; {year} MrJobs &ndash; Connecting Job Seekers with Pakistan&rsquo;s Pharma Industry<br />Built with ❤️ by <a href="https://sufyanaura.netlify.app/" target="_blank" rel="noopener">Sufyan Aura</a> &middot; <a href="../privacy.html">Privacy</a> &middot; <a href="../cookie-policy.html">Cookie Policy</a> &middot; <a href="../contact.html">Contact</a></div>
+    <div class="footer-bottom">&copy; {year} MrJobs &ndash; Connecting Job Seekers with Pakistan&rsquo;s Pharma Industry<br />Built with ❤️ by <a href="https://sufyanaura.netlify.app/" target="_blank" rel="noopener">Sufyan Aura</a> &middot; <a href="../privacy.html">Privacy</a> &middot; <a href="../cookie-policy.html">Cookie Policy</a> &middot; <a href="../terms.html">Terms &amp; Conditions</a> &middot; <a href="../contact.html">Contact</a></div>
   </footer>
   <script>
     document.getElementById('navToggle').addEventListener('click', function () {{
@@ -957,7 +958,7 @@ CITY_FOOTER = """
         </ul>
       </div>
     </div>
-    <div class="footer-bottom">&copy; {year} MrJobs &ndash; Connecting Job Seekers with Pakistan&rsquo;s Pharma Industry<br />Built with ❤️ by <a href="https://sufyanaura.netlify.app/" target="_blank" rel="noopener">Sufyan Aura</a> &middot; <a href="../privacy.html">Privacy</a> &middot; <a href="../cookie-policy.html">Cookie Policy</a> &middot; <a href="../contact.html">Contact</a></div>
+    <div class="footer-bottom">&copy; {year} MrJobs &ndash; Connecting Job Seekers with Pakistan&rsquo;s Pharma Industry<br />Built with ❤️ by <a href="https://sufyanaura.netlify.app/" target="_blank" rel="noopener">Sufyan Aura</a> &middot; <a href="../privacy.html">Privacy</a> &middot; <a href="../cookie-policy.html">Cookie Policy</a> &middot; <a href="../terms.html">Terms &amp; Conditions</a> &middot; <a href="../contact.html">Contact</a></div>
   </footer>
   <script>
     document.getElementById('navToggle').addEventListener('click', function () {{
@@ -979,11 +980,11 @@ CITY_PAGE_TMPL = """<!DOCTYPE html>
   <meta property="og:description" content="{meta_desc}" />
   <meta property="og:url" content="{canonical}" />
   <meta property="og:site_name" content="MrJobs" />
-  <meta property="og:image" content="https://mrjobs.top/og-image.webp" />
+  <meta property="og:image" content="https://mrjobs.top/og-image-poster.webp" />
   <meta name="twitter:card" content="summary_large_image" />
   <meta name="twitter:title" content="{og_title}" />
   <meta name="twitter:description" content="{meta_desc}" />
-  <meta name="twitter:image" content="https://mrjobs.top/og-image.webp" />
+  <meta name="twitter:image" content="https://mrjobs.top/og-image-poster.webp" />
   <meta name="theme-color" content="#0d2450" />
   <link rel="icon" href="../assets/logo-icon.svg" type="image/svg+xml" />
   <link rel="preconnect" href="https://cdnjs.cloudflare.com" />
@@ -1363,6 +1364,7 @@ def main():
         (SITE_URL + "/about.html", today_iso, "monthly", "0.5"),
         (SITE_URL + "/privacy.html", today_iso, "monthly", "0.3"),
         (SITE_URL + "/cookie-policy.html", today_iso, "monthly", "0.3"),
+        (SITE_URL + "/terms.html", today_iso, "monthly", "0.3"),
         (SITE_URL + "/contact.html", today_iso, "monthly", "0.3"),
         (SITE_URL + "/blog/", today_iso, "weekly", "0.6"),
     ]
