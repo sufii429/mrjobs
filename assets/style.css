@@ -661,7 +661,7 @@ html[lang="ur"] .lang-toggle, html[lang="ur"] .cta-box .apply-btn { line-height:
 /* Display type — poster headlines */
 .hero h1, .page-header h1, .job-card h2, .job-detail h1,
 .guide-promo h2, .hiring-text h2, .rec-head h2, .newsletter h2 {
-  font-family: 'Archivo Black', 'Segoe UI', Tahoma, sans-serif;
+  font-family: 'Archivo Black', 'Archivo Fallback', 'Segoe UI', Tahoma, sans-serif;
   letter-spacing: .01em;
 }
 .hero h1 { text-transform: uppercase; text-shadow: 3px 3px 0 rgba(0, 0, 0, .35); }
@@ -840,7 +840,19 @@ footer { border-top: 6px solid var(--amber); }
   margin: 46px 0 2px;
 }
 .partner-section .partner-promo { margin: 16px 0 8px; }
-.partner-promo a.partner-text strong { font-family: 'Archivo Black', 'Segoe UI', Tahoma, sans-serif; letter-spacing: .01em; }
+.partner-promo a.partner-text strong { font-family: 'Archivo Black', 'Archivo Fallback', 'Segoe UI', Tahoma, sans-serif; letter-spacing: .01em; }
 
 /* Masthead ke andar ke links — neele par peela, saaf parha jaye */
 .hero a, .page-header a { color: var(--amber); font-weight: 700; }
+
+/* ---------- performance: font-swap + icon layout stability ---------- */
+@font-face {
+  font-family: 'Archivo Fallback';
+  src: local('Segoe UI'), local('Roboto'), local('Arial'), local('Tahoma');
+  size-adjust: 115%;
+}
+.job-meta i, .apply-btn i, .details-link i, .share-btn i, .badge i {
+  display: inline-block;
+  width: 1.25em;
+  text-align: center;
+}
