@@ -266,7 +266,7 @@
   },
   {
     "id": "job-24",
-    "timestamp": "2026-11-28T16:02:46+05:00",
+    "timestamp": "2026-11-30T16:00:11+05:00",
     "company": "Mass Pharma",
     "title": "PRODUCT SPECIALIST — DIABETES SPECIALTY GROUP",
     "location": "FAISALABAD",
@@ -2089,7 +2089,7 @@
   },
   {
     "id": "job-189",
-    "timestamp": "2026-11-27T16:05:42+05:00",
+    "timestamp": "2026-11-30T16:00:11+05:00",
     "company": "Global Pharmaceutical (Pvt.) Ltd.",
     "title": "SPO",
     "location": "FAISALABAD",
@@ -3409,7 +3409,7 @@
   },
   {
     "id": "job-309",
-    "timestamp": "2026-11-28T16:02:46+05:00",
+    "timestamp": "2026-11-30T16:00:11+05:00",
     "company": "Genetics Pharmaceuticals",
     "title": "SPO / SSPO / SE",
     "location": "FAISALABAD",
@@ -3439,5 +3439,49 @@
     "contact": 923017141300,
     "featured": false,
     "applyLink": "https://wa.me/923017141300"
+  },
+  {
+    "id": "job-313",
+    "timestamp": "2026-11-30T16:00:11+05:00",
+    "company": "Qasvita Healthcare",
+    "title": "Sales Officers (SO)",
+    "location": "FAISALABAD",
+    "description": "Qasvita Healthcare is hiring Sales Officers (SO) based at Faisalabad.\n\nEligibility: Minimum qualification Matric / Intermediate; minimum 6 months experience; pharmaceutical sales experience preferred; good communication skills; hardworking and target-oriented candidates.\n\nOffers: Attractive Salary Package and Incentive.\n\nSend your CV on WhatsApp to 0302 6772330 to apply.",
+    "contact": 923026772330,
+    "featured": false,
+    "applyLink": "https://wa.me/923026772330"
+  },
+  {
+    "id": "job-314",
+    "timestamp": "2026-11-30T16:00:11+05:00",
+    "company": "Qasvita Healthcare",
+    "title": "Sales Officers (SO)",
+    "location": "CHINIOT",
+    "description": "Qasvita Healthcare is hiring Sales Officers (SO) based at Chiniot.\n\nEligibility: Minimum qualification Matric / Intermediate; minimum 6 months experience; pharmaceutical sales experience preferred; good communication skills; hardworking and target-oriented candidates.\n\nOffers: Attractive Salary Package and Incentive.\n\nSend your CV on WhatsApp to 0302 6772330 to apply.",
+    "contact": 923026772330,
+    "featured": false,
+    "applyLink": "https://wa.me/923026772330"
+  },
+  {
+    "id": "job-315",
+    "timestamp": "2026-11-30T16:00:11+05:00",
+    "company": "ZARs Pharmaceutical Pvt Ltd",
+    "title": "TSO (Order Booker)",
+    "location": "JHANG",
+    "description": "ZARs Pharmaceutical Pvt Ltd is hiring a TSO (Order Booker) in Jhang.\n\nRequirements: Minimum 6 months experience; young, energetic & self-motivated candidates.\n\nOffers: Attractive Salary Package; Handsome Gross; Monthly Value Wise Incentives; Career Growth; Internal Promotion; Learning Environment.\n\nSend your CV on WhatsApp to 0321 8818749 to apply.",
+    "contact": 923218818749,
+    "featured": false,
+    "applyLink": "https://wa.me/923218818749"
+  },
+  {
+    "id": "job-316",
+    "timestamp": "2026-11-30T16:00:11+05:00",
+    "company": "Searle Pakistan Ltd",
+    "title": "Medical Information Executive",
+    "location": "FAISALABAD",
+    "description": "Searle Pakistan Ltd is hiring a Medical Information Executive based at Faisalabad — Allied Hospital Belt: Gulistan Colony, Mansoorabad, Sargodha Road, Samanabad.\n\nProducts: MORCET, LAMNET, VALMERA.\n\nRequirements: 6 months to 1 year experience preferred; fresh candidates with good communication skills can also apply. Qualification: B.A, B.Com, BSc, B.S.\n\nOffers: Attractive Salary Package; Attractive Allowances; Family Health Insurance; Friendly & Learning Environment; Internal Promotion; Annual abroad tour.\n\nSend your CV on WhatsApp to 0301 2756760 to apply.",
+    "contact": 923012756760,
+    "featured": false,
+    "applyLink": "https://wa.me/923012756760"
   }
 ]
