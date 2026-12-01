@@ -36,64 +36,53 @@
   from = "/blog/getz-pharma-hiring-2025"
   to = "/blog/getz-pharma-hiring.html"
   status = 301
-
-[[redirects]]
-  from = "/jobs/:slug"
-  to = "/jobs/:slug.html"
-  status = 301
-
-[[redirects]]
-  from = "/cities/:slug"
-  to = "/cities/:slug.html"
-  status = 301
-
-[[redirects]]
-  from = "/guide/:slug"
-  to = "/guide/:slug.html"
-  status = 301
-
-[[redirects]]
-  from = "/blog/:slug"
-  to = "/blog/:slug.html"
-  status = 301
+  force = true
 
 [[redirects]]
   from = "/about"
   to = "/about.html"
   status = 301
+  force = true
 
 [[redirects]]
   from = "/all-jobs"
   to = "/all-jobs.html"
   status = 301
+  force = true
 
 [[redirects]]
   from = "/contact"
   to = "/contact.html"
   status = 301
+  force = true
 
 [[redirects]]
   from = "/privacy"
   to = "/privacy.html"
   status = 301
+  force = true
 
 [[redirects]]
   from = "/cookie-policy"
   to = "/cookie-policy.html"
   status = 301
+  force = true
 
 [[redirects]]
   from = "/terms"
   to = "/terms.html"
   status = 301
+  force = true
 
 [[redirects]]
   from = "/expired-jobs"
   to = "/expired-jobs.html"
   status = 301
+  force = true
 
 [[redirects]]
   from = "/handbooks"
   to = "/handbooks.html"
   status = 301
+  force = true
 
