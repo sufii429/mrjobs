@@ -1,3 +1,17 @@
 https://mrjobs.netlify.app/* https://mrjobs.top/:splat 301!
 /favicon.ico /assets/logo-icon.svg 200
-/blog/getz-pharma-hiring-2025 /blog/getz-pharma-hiring 301
+/blog/getz-pharma-hiring-2025 /blog/getz-pharma-hiring.html 301
+
+# Canonical form is .html (2026-12-01): extensionless URLs 301 to it
+/jobs/:slug /jobs/:slug.html 301
+/cities/:slug /cities/:slug.html 301
+/guide/:slug /guide/:slug.html 301
+/blog/:slug /blog/:slug.html 301
+/about /about.html 301
+/all-jobs /all-jobs.html 301
+/contact /contact.html 301
+/privacy /privacy.html 301
+/cookie-policy /cookie-policy.html 301
+/terms /terms.html 301
+/expired-jobs /expired-jobs.html 301
+/handbooks /handbooks.html 301

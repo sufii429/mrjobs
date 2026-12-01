@@ -792,7 +792,7 @@ def build_article_page(art, lang):
         g_nav=GUIDE_NAV,
         crumb_guide=esc("Career Guide" if lang == "en" else "کیریئر گائیڈ"),
         crumb=esc(c["title"]),
-        alt_page=esc(guide_url(slug, other)),
+        alt_page=esc("/" + guide_url(slug, other)),
         toggle_label=esc("اردو میں پڑھیں" if lang == "en" else "Read in English"),
         h1=esc(c["title"]),
         meta_line=esc("MrJobs Career Guide" if lang == "en" else "MrJobs کیریئر گائیڈ"),
@@ -1377,7 +1377,7 @@ def main():
     if os.path.isdir(blog_dir):
         for fn in sorted(os.listdir(blog_dir)):
             if fn.endswith(".html") and fn != "index.html":
-                pages.append((SITE_URL + "/blog/" + fn[:-5],
+                pages.append((SITE_URL + "/blog/" + fn,
                               today_iso, "monthly", "0.6"))
     for job in active:
         rel = job_url_path(job)
