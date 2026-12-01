@@ -267,7 +267,7 @@ PAGE_TMPL = """<!DOCTYPE html>
         <button class="share-btn" id="shareBtn" data-id="{job_id}" data-title="{title_attr}" data-company="{company_attr}" data-location="{location_attr}" data-top20="{top20_attr}" data-isnew="{isnew_attr}"><i class="fas fa-share-alt"></i> Share</button>
         <a class="ghost-btn" href="../all-jobs.html"><i class="fas fa-arrow-left"></i> Back to all jobs</a>
       </div>
-      <p class="job-note">This listing expires automatically {expiry_note}. Always verify details with the employer before applying.</p>
+      <p class="job-note">This listing ends on its own {expiry_note}. Please check all details with the employer before you apply.</p>
     </article>
   </main>
 
@@ -275,7 +275,7 @@ PAGE_TMPL = """<!DOCTYPE html>
     <div class="footer-inner">
       <div>
         <h2>MrJobs</h2>
-        <p>Connecting job seekers with employers across Pakistan &mdash; a free job board, all jobs welcome, with priority for pharmaceutical sales: Medical Representative, TM &amp; AM openings.</p>
+        <p>MrJobs is a free job board. We connect job seekers with employers all over Pakistan. All jobs are welcome. Pharma sales jobs come first: Medical Representative, TM and AM openings.</p>
       </div>
       <div>
         <h2>Explore</h2>
@@ -617,7 +617,7 @@ GUIDE_FOOTER = """
     <div class="footer-inner">
       <div>
         <h2>MrJobs</h2>
-        <p>Connecting job seekers with employers across Pakistan &mdash; a free job board, all jobs welcome, with priority for pharmaceutical sales: Medical Representative, TM &amp; AM openings.</p>
+        <p>MrJobs is a free job board. We connect job seekers with employers all over Pakistan. All jobs are welcome. Pharma sales jobs come first: Medical Representative, TM and AM openings.</p>
       </div>
       <div>
         <h2>Explore</h2>
@@ -729,7 +729,7 @@ GUIDE_INDEX_TMPL = """<!DOCTYPE html>
     <p class="crumbs"><a href="../">Home</a> &rsaquo; Career Guide</p>
     <div class="guide-hero">
       <h1>Career Guide for Medical Representatives</h1>
-      <p>To-the-point guides for fresh candidates entering pharma sales in Pakistan — in English and اردو.</p>
+      <p>Short, clear guides for new candidates who want to start in pharma sales in Pakistan. In English and اردو.</p>
     </div>
     <div class="guide-grid">
 {cards}
@@ -948,7 +948,7 @@ CITY_FOOTER = """
     <div class="footer-inner">
       <div>
         <h2>MrJobs</h2>
-        <p>Connecting job seekers with employers across Pakistan &mdash; a free job board, all jobs welcome, with priority for pharmaceutical sales: Medical Representative, TM &amp; AM openings.</p>
+        <p>MrJobs is a free job board. We connect job seekers with employers all over Pakistan. All jobs are welcome. Pharma sales jobs come first: Medical Representative, TM and AM openings.</p>
       </div>
       <div>
         <h2>Explore</h2>
@@ -1027,29 +1027,29 @@ CITY_PAGE_TMPL = """<!DOCTYPE html>
 # 150-250 words of editorial context per city page, plus a guide link.
 CITY_INTROS = {
     "lahore": [
-        "Lahore is Punjab's largest pharmaceutical market and the headquarters city for many national companies and distribution networks. Teaching hospitals such as Mayo Hospital, Services Hospital, Jinnah Hospital and Shaikh Zayed Hospital anchor large territories, and most specialty segments — cardiology, gynae, neuro, diabetes — run dedicated teams here.",
-        "Territories in Lahore are usually drawn by zones rather than the whole city: a rep may cover the Gulberg–Model Town belt, the old city and its hospital clusters, or the fast-growing housing-society belts on the outskirts. Because head offices sit here, Lahore also sees the most management-level openings and the quickest interview cycles.",
-        "Competition for good Lahore territories is real, and companies hiring here can choose experienced candidates. Fresh candidates do get in — usually through trainee openings and smaller territories first.",
+        "Lahore is the largest pharma market in Punjab. Many national companies and distribution networks have their head offices here. Big teaching hospitals, such as Mayo Hospital, Services Hospital, Jinnah Hospital and Shaikh Zayed Hospital, anchor large territories. Most specialty segments, like cardiology, gynae, neuro and diabetes, run their own teams here.",
+        "Territories in Lahore are drawn by zones, not by the whole city. A rep may cover the Gulberg–Model Town belt, the old city and its hospital clusters, or the fast-growing housing societies on the edge of the city. Head offices sit here, so Lahore also sees the most senior-level openings and the fastest interview cycles.",
+        "Competition for good Lahore territories is real. Companies hiring here can pick from experienced candidates. Fresh candidates do get in, mostly through trainee openings and smaller territories first.",
     ],
     "karachi": [
-        "Karachi is Pakistan's largest city and its commercial capital, and many pharmaceutical companies keep their head offices and main distribution here. Aga Khan University Hospital, Jinnah Postgraduate Medical Centre, Civil Hospital and a dense private sector give the city some of the country's biggest prescription volumes.",
-        "Karachi territories are drawn by district and corridor — a rep might cover the Saddar–Clifton belt, the Gulshan and North Nazimabad corridors, or the industrial Korangi side. Travel time is a real factor in this city, and managers value reps who plan routes tightly and know their areas street by street.",
-        "Because so many companies are headquartered here, Karachi offers openings at every level, from trainee MR to national roles — and specialty and hospital portfolios are stronger here than in most cities.",
+        "Karachi is the largest city of Pakistan and its business capital. Many pharma companies keep their head offices and main distribution here. Aga Khan University Hospital, Jinnah Postgraduate Medical Centre, Civil Hospital and a large private sector give the city some of the biggest prescription volumes in the country.",
+        "Karachi territories are drawn by district and corridor. A rep might cover the Saddar–Clifton belt, the Gulshan and North Nazimabad corridors, or the industrial Korangi side. Travel time is a real factor in this city. Managers value reps who plan their routes well and know their areas street by street.",
+        "Many companies have their head offices here, so Karachi has openings at every level, from trainee MR to national roles. Specialty and hospital portfolios are stronger here than in most cities.",
     ],
     "faisalabad": [
-        "Faisalabad, Pakistan's textile hub, is one of the strongest pharma territories in Punjab. Allied Hospital, DHQ Hospital and the Punjab Medical College belt anchor the city's prescription base, while Satiana Road, Madina Town and the main bazaar clusters carry dense networks of private clinics and chemists.",
-        "Most national companies run full teams here across general, gynae and specialty segments, and territories are usually compact — a rep covers defined clinic belts rather than the whole city, which makes call quality, not travel, the deciding factor.",
-        "Faisalabad is also where MrJobs began, and it remains the board's busiest city: new listings here appear in almost every daily batch. Candidates based in Faisalabad benefit from that depth — when one territory closes, another usually opens within days, and experienced local reps are rarely out of options for long.",
+        "Faisalabad is Pakistan's textile hub and one of the strongest pharma territories in Punjab. Allied Hospital, DHQ Hospital and the Punjab Medical College belt anchor the city's prescription base. Satiana Road, Madina Town and the main bazaar clusters carry dense networks of private clinics and chemists.",
+        "Most national companies run full teams here across general, gynae and specialty segments. Territories are usually compact. A rep covers set clinic belts, not the whole city, so call quality matters more than travel.",
+        "Faisalabad is also where MrJobs began. It is still the busiest city on this board, and new listings appear here in almost every daily batch. If one territory closes, another usually opens within days. Experienced local reps are rarely out of options for long.",
     ],
     "jhang": [
-        "Jhang is a compact but active pharma territory in central Punjab, anchored by DHQ Hospital and a busy private-practice sector spread across the city and its satellite towns. Most companies cover Jhang either with a dedicated rep or as part of a combined belt with nearby areas such as Shorkot and Ahmad Pur Sial.",
-        "General-segment products dominate here, and relationships matter more than portfolio size: a rep who knows the city's consultants, GPs and chemists personally — and visits them with discipline — builds a stable business quickly.",
-        "Because teams are small, Jhang openings often suit candidates already living in the district; companies rarely relocate a rep for a single-territory seat. When a Jhang vacancy does open, it is usually filled quickly — local candidates with their documents ready hear about it first through the board and the vacancy groups.",
+        "Jhang is a compact but active pharma territory in central Punjab. DHQ Hospital anchors it, and a busy private-practice sector spreads across the city and its satellite towns. Most companies cover Jhang with a dedicated rep, or as part of a combined belt with nearby areas such as Shorkot and Ahmad Pur Sial.",
+        "General-segment products dominate here, and relationships matter more than portfolio size. A rep who knows the city's consultants, GPs and chemists personally, and visits them with discipline, builds a stable business fast.",
+        "Teams here are small, so Jhang openings often suit candidates who already live in the district. Companies rarely move a rep here for a single-territory seat. When a Jhang vacancy opens, it fills quickly. Local candidates with their documents ready hear about it first, through this board and the vacancy groups.",
     ],
     "sukkur": [
-        "Sukkur is upper Sindh's pharma hub, serving a wide belt that stretches toward Larkana, Khairpur and Jacobabad. Ghulam Muhammad Mahar Medical College and the city's teaching and private hospitals anchor the territory, and most national companies run at least a small team here.",
-        "Territories around Sukkur involve more travel than the Punjab cities — satellite towns are part of the weekly route, and summer field work here demands planning around the heat. Companies value reps who already know the upper-Sindh belt and its chemist network.",
-        "General and gynae segments hire most often in Sukkur, and experienced reps from the region are in short supply — which makes local candidates here more valuable than their CVs alone suggest. Openings based in Sukkur appear on the board as managers share them, and they tend to close fast when a territory has been lying vacant.",
+        "Sukkur is the pharma hub of upper Sindh. It serves a wide belt that runs toward Larkana, Khairpur and Jacobabad. Ghulam Muhammad Mahar Medical College and the city's teaching and private hospitals anchor the territory. Most national companies run at least a small team here.",
+        "Territories around Sukkur mean more travel than the Punjab cities. Satellite towns are part of the weekly route, and summer field work here needs planning around the heat. Companies value reps who already know the upper-Sindh belt and its chemist network.",
+        "General and gynae segments hire most often in Sukkur. Experienced reps from this region are in short supply, so local candidates are worth more here than their CVs alone suggest. Openings appear on this board as managers share them, and they close fast when a territory has been empty for long.",
     ],
 }
 

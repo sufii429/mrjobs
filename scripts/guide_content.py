@@ -485,7 +485,7 @@ ARTICLES = [
                 [
                     "How incentives are actually calculated",
                     [
-                        "Incentives are paid on target achievement, usually as slabs: for example, nothing below 80% achievement, a base rate from 80–100%, and a higher rate above 100%.",
+                        "Incentives are paid on target achievement, usually in slabs. For example: nothing below 80% achievement, a base rate from 80–100%, and a higher rate above 100%.",
                         "Some companies pay monthly, others quarterly. Quarterly systems smooth out a bad month but delay your reward.",
                         "Incentive is almost always calculated on net sales — after returns and expiry damage are deducted — so clean stocking matters as much as booking orders.",
                         "Ask for the incentive policy in writing during your interview. Verbal promises about incentives are the most common source of disappointment in this field."
@@ -523,7 +523,7 @@ ARTICLES = [
                     [
                         "In your first year, treat the incentive as a bonus, not a budget item — plan your life on the fixed part of the package.",
                         "Field expenses in the first months (fuel, mobile, food) run ahead of your first reimbursements; keep a small buffer.",
-                        "By the end of year one, a rep who hits target consistently usually earns 20–40% above the fixed package through incentives — that gap is the real pay-rise engine of this field."
+                        "By the end of year one, a rep who hits target again and again usually earns 20–40% above the fixed package through incentives. That gap is the real pay-rise engine of this field."
                     ]
                 ],
                 [
@@ -538,14 +538,14 @@ ARTICLES = [
                     [
                         "Multinationals pay the strongest fixed packages and the most complete benefits, but entry is competitive and territories are tightly measured.",
                         "Top national companies come close on pay and often promote faster — many of Pakistan's senior sales leaders built their careers there.",
-                        "Smaller local companies pay less on paper but sometimes offer quicker designation jumps; check their market reputation and payment discipline before joining — delayed salaries are a known problem at the weakest firms.",
-                        "Whichever type you choose, judge the offer by the territory and the manager as much as the number: a good manager in a live territory grows your income faster than a bigger package in a dead one."
+                        "Smaller local companies pay less on paper, but they sometimes offer faster promotions. Check their market reputation and how regularly they pay before you join. Delayed salaries are a known problem at the weakest firms.",
+                        "Whichever type you choose, judge the offer by the territory and the manager, not just by the number. A good manager in a live territory grows your income faster than a big package in a dead one."
                     ]
                 ],
                 [
                     "The hidden costs of field work",
                     [
-                        "Budget for what the package does not show: fuel price swings, bike maintenance and tyres, mobile data, and the occasional working lunch all come out of your pocket first.",
+                        "Budget for what the package does not show. Fuel price swings, bike maintenance and tyres, mobile data, and the odd working lunch all come out of your pocket first.",
                         "This is why TA/DA terms matter as much as basic salary when you compare two offers — a lower basic with generous, on-time allowances can leave you better off by month-end."
                     ]
                 ]
