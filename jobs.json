@@ -266,7 +266,7 @@
   },
   {
     "id": "job-24",
-    "timestamp": "2026-11-30T16:00:11+05:00",
+    "timestamp": "2026-12-02T15:58:59+05:00",
     "company": "Mass Pharma",
     "title": "PRODUCT SPECIALIST — DIABETES SPECIALTY GROUP",
     "location": "FAISALABAD",
@@ -277,7 +277,7 @@
   },
   {
     "id": "job-25",
-    "timestamp": "2026-11-13T16:01:34+05:00",
+    "timestamp": "2026-12-02T15:58:59+05:00",
     "company": "AMT International Laboratories",
     "title": "STM — GYN / GPS / DERMA",
     "location": "FAISALABAD",
@@ -864,7 +864,7 @@
   },
   {
     "id": "job-77",
-    "timestamp": "2026-10-15",
+    "timestamp": "2026-12-02T15:58:59+05:00",
     "company": "Werrick Pharmaceuticals",
     "title": "Territory Manager (TM) — Neuro Psychiatry Group",
     "location": "FAISALABAD",
@@ -1016,7 +1016,7 @@
   },
   {
     "id": "job-92",
-    "timestamp": "2026-10-16",
+    "timestamp": "2026-12-02T15:58:59+05:00",
     "company": "DeMont Pharmaceuticals",
     "title": "Product Specialist",
     "location": "JHANG",
@@ -1027,7 +1027,7 @@
   },
   {
     "id": "job-93",
-    "timestamp": "2026-10-16",
+    "timestamp": "2026-12-02T15:58:59+05:00",
     "company": "Matrix Pharmaceutical",
     "title": "Sales Executive — Peads & Gyn Group",
     "location": "JHANG",
@@ -2089,7 +2089,7 @@
   },
   {
     "id": "job-189",
-    "timestamp": "2026-11-30T16:00:11+05:00",
+    "timestamp": "2026-12-02T15:58:59+05:00",
     "company": "Global Pharmaceutical (Pvt.) Ltd.",
     "title": "SPO",
     "location": "FAISALABAD",
@@ -2650,7 +2650,7 @@
   },
   {
     "id": "job-240",
-    "timestamp": "2026-11-14T15:59:03+05:00",
+    "timestamp": "2026-12-02T15:58:59+05:00",
     "company": "Macter International",
     "title": "PA / SPA / FE (Cardio-Metabolic Division)",
     "location": "FAISALABAD",
@@ -2958,7 +2958,7 @@
   },
   {
     "id": "job-268",
-    "timestamp": "2026-11-24T16:06:45+05:00",
+    "timestamp": "2026-12-02T15:58:59+05:00",
     "company": "Highnoon Laboratories",
     "title": "TM",
     "location": "FAISALABAD",
@@ -3376,7 +3376,7 @@
   },
   {
     "id": "job-306",
-    "timestamp": "2026-11-27T16:05:42+05:00",
+    "timestamp": "2026-12-02T15:58:59+05:00",
     "company": "Nabi Qasim Pharmaceutical",
     "title": "Product Specialist",
     "location": "FAISALABAD",
@@ -3494,5 +3494,60 @@
     "contact": 923458484327,
     "featured": false,
     "applyLink": "https://wa.me/923458484327"
+  },
+  {
+    "id": "job-318",
+    "timestamp": "2026-12-02T15:58:59+05:00",
+    "company": "Metier Brooks",
+    "title": "SPO / SSPO — Hepa-Merz Group",
+    "location": "TOBA TEK SINGH",
+    "description": "Metier Brooks is hiring SPO & SSPO for its Hepa-Merz group (Hepa-Merz syrup), local base Toba Tek Singh.\n\nRequirements: Graduate; 4 years experience preferred.\n\nOffers: Attractive Salary Package; Internal Promotion; Attractive Incentive Policy; 2 Annual Bonuses and Increments; Career Growth.\n\nSend your CV on WhatsApp to 0333 7320694 to apply. Second contact: 0326 8267300.",
+    "contact": 923337320694,
+    "featured": false,
+    "applyLink": "https://wa.me/923337320694"
+  },
+  {
+    "id": "job-319",
+    "timestamp": "2026-12-02T15:58:59+05:00",
+    "company": "Davis Pharma",
+    "title": "Sales Officer",
+    "location": "OTHER",
+    "description": "Davis Pharma requires 3 Sales Officers urgently. Handsome benefits are awaiting.\n\nSend your CV on WhatsApp to 0300 6643471 to apply.",
+    "contact": 923006643471,
+    "featured": false,
+    "applyLink": "https://wa.me/923006643471"
+  },
+  {
+    "id": "job-320",
+    "timestamp": "2026-12-02T15:58:59+05:00",
+    "company": "Amson Pharma",
+    "title": "Sales Officer",
+    "location": "FAISALABAD",
+    "description": "Amson Pharma is hiring a Sales Officer (Trading group) based at Faisalabad (extension plan). Territory: Madina Town, Satiana Road, Samanabad, Tandlianwala, Jaranwala, Chiniot.\n\nRequirements: Minimum Graduation; 2–3 years experience preferred with Trading; bookers experience also apply.\n\nOffers: Attractive Salary Package & Allowances; Career Growth & Internal Promotion; Health Insurance; Friendly & Learning Environment.\n\nSend your CV on WhatsApp to 0337 9625376 to apply.",
+    "contact": 923379625376,
+    "featured": false,
+    "applyLink": "https://wa.me/923379625376"
+  },
+  {
+    "id": "job-321",
+    "timestamp": "2026-12-02T15:58:59+05:00",
+    "company": "Pacific Pharmaceutical",
+    "title": "Sales Executive (Gynee Group)",
+    "location": "FAISALABAD",
+    "description": "Pacific Pharmaceutical is hiring a Sales Executive for its Gynee Group, based at Faisalabad (GM Abad, Jinnah Colony, Jhang Road, Chiniot and Sangla).\n\nRequirements: Must be a Graduate; experienced base, specially in Gynee group.\n\nOffers: Handsome salary package; Friendly working environment; Internal promotion; Learning environment; Attractive Monthly + Quarterly Incentive; Achiever Conference abroad.\n\nSend your CV on WhatsApp to 0304 9173738 to apply.",
+    "contact": 923049173738,
+    "featured": false,
+    "applyLink": "https://wa.me/923049173738"
+  },
+  {
+    "id": "job-322",
+    "timestamp": "2026-12-02T15:58:59+05:00",
+    "company": "Pacific Pharmaceuticals",
+    "title": "Sales Executive",
+    "location": "MINGORA",
+    "description": "Pacific Pharmaceuticals is hiring a Sales Executive for its new group (Nephrology & Urology segments preferred), based at Mingora. The company is expanding its established product portfolio into a new group.\n\nRequirements: Minimum 1 year of experience as Sales Executive; preferably experienced in Nephrology & Urology segments; strong communication and interpersonal skills; proven track record of achieving sales targets.\n\nOffers: Handsome pay package for successful candidates.\n\nSend your CV on WhatsApp to 0301 8557762 to apply. Email applications also accepted: naseer.usman@pacificpharmaceuticals.com.pk.",
+    "contact": 923018557762,
+    "featured": false,
+    "applyLink": "https://wa.me/923018557762"
   }
 ]
