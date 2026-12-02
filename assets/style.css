@@ -1,4 +1,4 @@
-/* MrJobs — poster stylesheet (2026-11-30)
+/* MrJobs, poster stylesheet (2026-11-30)
    Deewar-poster andaaz: deep blue masthead, ink outlines, mini-poster
    job panels, yellow star badge, red ONLY on Apply + the NEW stamp.
    Copy, structure and functionality unchanged. */
@@ -293,7 +293,7 @@ img { max-width: 100%; }
    0.337, PageSpeed 2026-10-27; desktop renders all cards, so it never
    shifted). Until app.js completes its first render (it adds
    .board-ready to <body> in renderJobs), hide SSR cards past the 20th
-   on the same breakpoint app.js paginates at — the first paint is
+   on the same breakpoint app.js paginates at, the first paint is
    then already the paginated height. After .board-ready, app.js owns
    card visibility entirely (search/filter/show-more), so this rule
    must stay scoped to the pre-ready state. */
@@ -364,7 +364,7 @@ footer p { margin: 0; font-size: .92rem; }
 /* Explicit colour: without it these links fall back to the browser's
    default link blue (#0000ee), only 1.43:1 on the dark footer.
    #cfe0e4 (same as the footer text and .footer-links) computes to
-   9.89:1 against the footer background #10333c — WCAG AA pass
+   9.89:1 against the footer background #10333c, WCAG AA pass
    (PageSpeed contrast audit, 2026-10-27). */
 .footer-bottom a { color: #cfe0e4; }
 
@@ -658,7 +658,7 @@ html[lang="ur"] .lang-toggle, html[lang="ur"] .cta-box .apply-btn { line-height:
 /* ================= POSTER ANDAAZ (2026-11-30) =================
    Visual layer only: rang, outlines, type. No copy/structure change. */
 
-/* Display type — poster headlines */
+/* Display type, poster headlines */
 .hero h1, .page-header h1, .job-card h2, .job-detail h1,
 .guide-promo h2, .hiring-text h2, .rec-head h2, .newsletter h2 {
   font-family: 'Archivo Black', 'Archivo Fallback', 'Segoe UI', Tahoma, sans-serif;
@@ -668,7 +668,7 @@ html[lang="ur"] .lang-toggle, html[lang="ur"] .cta-box .apply-btn { line-height:
 .page-header h1 { text-transform: uppercase; text-shadow: 2px 2px 0 rgba(0, 0, 0, .3); }
 .job-card h2 { text-transform: uppercase; font-size: 1.18rem; line-height: 1.3; }
 
-/* Masthead — deep blue poster band, yellow rule, corner starburst */
+/* Masthead, deep blue poster band, yellow rule, corner starburst */
 .hero { border-bottom: 6px solid var(--amber); }
 .hero-bg { opacity: .16; }
 .hero::after {
@@ -699,7 +699,7 @@ footer { border-top: 6px solid var(--amber); }
 }
 .nav-links a.nav-subscribe-btn:hover { background: var(--teal); color: #fff; }
 
-/* Job cards — mini-poster panels */
+/* Job cards, mini-poster panels */
 .job-card {
   border: 3px solid var(--ink);
   border-radius: 8px;
@@ -744,7 +744,7 @@ footer { border-top: 6px solid var(--amber); }
 }
 .badge.expired { background: #e8e4da; color: var(--muted); border: 2px solid #b9b2a2; }
 
-/* Apply — the one red button */
+/* Apply, the one red button */
 .apply-btn {
   background: var(--red);
   border: 2.5px solid var(--ink);
@@ -773,14 +773,14 @@ footer { border-top: 6px solid var(--amber); }
 .recommended-section { border: 2.5px solid var(--ink); border-radius: 8px; box-shadow: 6px 6px 0 rgba(13, 36, 80, .1); }
 .top20-list li { border: 2px solid var(--ink); border-radius: 8px; box-shadow: 4px 4px 0 rgba(13, 36, 80, .1); }
 
-/* Search + form fields — poster squares */
+/* Search + form fields, poster squares */
 #searchInput, #locationFilter { border: 2px solid var(--ink); border-radius: 10px; }
 .newsletter input, .newsletter select { border: 1.5px solid var(--ink); border-radius: 6px; }
 .home-pill { border: 2px solid var(--ink); border-radius: 10px; }
 .guide-links a, .lang-toggle { border-color: var(--ink); color: var(--ink); border-radius: 8px; }
 .guide-links a:hover, .lang-toggle:hover { background: var(--ink); color: #fff; }
 
-/* Urdu poster touch (Mazeen ki wazahat, 2026-11-30) — sajawati Urdu
+/* Urdu poster touch (Mazeen ki wazahat, 2026-11-30), sajawati Urdu
    script jumlay sirf masthead par; asal copy English hi hai. */
 .hero h1::before {
   content: "آسامی خالی ہے";
@@ -830,7 +830,7 @@ footer { border-top: 6px solid var(--amber); }
   margin: 18px 0 0;
 }
 
-/* Partner projects — aik heading ke neeche dono cards, poster panel */
+/* Partner projects, aik heading ke neeche dono cards, poster panel */
 .partner-heading {
   font-family: 'Noto Nastaliq Urdu', serif;
   font-size: 1.7rem;
@@ -842,7 +842,7 @@ footer { border-top: 6px solid var(--amber); }
 .partner-section .partner-promo { margin: 16px 0 8px; }
 .partner-promo a.partner-text strong { font-family: 'Archivo Black', 'Archivo Fallback', 'Segoe UI', Tahoma, sans-serif; letter-spacing: .01em; }
 
-/* Masthead ke andar ke links — neele par peela, saaf parha jaye */
+/* Masthead ke andar ke links, neele par peela, saaf parha jaye */
 .hero a, .page-header a { color: var(--amber); font-weight: 700; }
 
 /* ---------- performance: font-swap + icon layout stability ---------- */

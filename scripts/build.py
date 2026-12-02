@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""MrJobs static build — per-job detail pages + sitemap.
+"""MrJobs static build, per-job detail pages + sitemap.
 
 Runs on every Netlify deploy (see netlify.toml) and whenever jobs.json changes.
 Reads jobs.json, applies the same visibility rules as assets/app.js
@@ -24,7 +24,7 @@ sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
 try:
     from guide_content import ARTICLES as GUIDE_ARTICLES
 except ImportError:
-    GUIDE_ARTICLES = []  # guide content not present — skip guide pages
+    GUIDE_ARTICLES = []  # guide content not present, skip guide pages
 
 
 # ---------------------------------------------------------------- config
@@ -134,7 +134,7 @@ def title_case_city(s):
 
 
 # Urdu city names for the poster touch (2026-11-30): asal deewar posters
-# par sheher ka naam Urdu script mein bhi hota hai — pehchan ke liye.
+# par sheher ka naam Urdu script mein bhi hota hai, pehchan ke liye.
 CITY_URDU = {
     "FAISALABAD": "فیصل آباد",
     "LAHORE": "لاہور",
@@ -348,7 +348,7 @@ def apply_href(job):
 # ------------------------------------------- job-page editorial layer (F2)
 # Original per-page context added 2026-11-02 (AdSense fix batch): a short
 # "About this role / How to apply" block generated from the listing's own
-# facts — role family, therapy segment, city, company standing — so every
+# facts, role family, therapy segment, city, company standing, so every
 # job page carries original editorial text beyond the employer's ad copy.
 ROLE_PATTERNS = [
     ("manager", ("area sales manager", "regional sales manager",
@@ -427,10 +427,10 @@ def editorial_block(job):
                  "seat." % company)
     else:
         para2 = ("Package details are shared by the hiring team during "
-                 "shortlisting — confirm the territory, segment and "
+                 "shortlisting, confirm the territory, segment and "
                  "incentive policy with them before you resign from "
                  "anywhere.")
-    para3 = ("To apply, tap Apply Now — WhatsApp opens with a pre-filled "
+    para3 = ("To apply, tap Apply Now, WhatsApp opens with a pre-filled "
              "message naming this role and city. Attach your CV as a PDF, "
              "keep it to one page, and put your relevant experience in "
              "the first two lines. MrJobs never charges candidates, and "
@@ -462,7 +462,7 @@ def build_job_page(job):
     desc = str(job.get("description", "")).strip()
     apply = apply_href(job)
 
-    page_title = "%s — %s, %s | MrJobs" % (title, company, location)
+    page_title = "%s | %s, %s | MrJobs" % (title, company, location)
     if len(page_title) > 75:
         short_company = company
         for suf in (" (Pvt.) Ltd", " (Pvt) Ltd", " Pvt. Ltd",
@@ -470,13 +470,13 @@ def build_job_page(job):
             if short_company.endswith(suf):
                 short_company = short_company[: -len(suf)]
                 break
-        page_title = "%s — %s, %s | MrJobs" % (title, short_company, location)
+        page_title = "%s | %s, %s | MrJobs" % (title, short_company, location)
     if len(page_title) > 75:
-        page_title = "%s — %s | MrJobs" % (title, short_company)
+        page_title = "%s | %s | MrJobs" % (title, short_company)
     if len(page_title) > 78:
         page_title = page_title[:76].rstrip() + "…"
     desc_snippet = " ".join(desc.split())
-    meta_desc = "%s at %s in %s — %s" % (title, company, location, desc_snippet)
+    meta_desc = "%s at %s in %s | %s" % (title, company, location, desc_snippet)
     if len(meta_desc) > 157:
         meta_desc = meta_desc[:155].rstrip() + "…"
     canonical = SITE_URL + "/" + job_url_path(job)
@@ -508,7 +508,7 @@ def build_job_page(job):
         schema["validThrough"] = valid_through
     if (job.get("country") or "PK") == "PK":
         # every Pakistan listing on the board is in a Punjab city (verified
-        # 2026-10-19) — quiets the Rich Results Test "addressRegion" warning
+        # 2026-10-19), quiets the Rich Results Test "addressRegion" warning
         schema["jobLocation"]["address"]["addressRegion"] = "Punjab"
 
     badge = ('<div class="badge new">NEW</div>' if is_new else "")
@@ -703,11 +703,11 @@ GUIDE_INDEX_TMPL = """<!DOCTYPE html>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
   <title>Career Guide for Medical Representatives in Pakistan | MrJobs</title>
-  <meta name="description" content="Free career guide for Medical Representatives in Pakistan — how to become an MR, interview questions, salary & incentives, CV tips. English and Urdu." />
+  <meta name="description" content="Free career guide for Medical Representatives in Pakistan, how to become an MR, interview questions, salary & incentives, CV tips. English and Urdu." />
   <link rel="canonical" href="{site}/guide/" />
   <meta property="og:type" content="website" />
   <meta property="og:title" content="Career Guide for Medical Representatives | MrJobs" />
-  <meta property="og:description" content="How to become an MR in Pakistan, interview tips, salary guide and CV advice — in English and Urdu." />
+  <meta property="og:description" content="How to become an MR in Pakistan, interview tips, salary guide and CV advice, in English and Urdu." />
   <meta property="og:url" content="{site}/guide/" />
   <meta property="og:site_name" content="MrJobs" />
   <meta name="theme-color" content="#0d2450" />
@@ -846,7 +846,7 @@ def build_top20_list_html():
         'of Pakistan</h2>\n'
         '        <p class="rec-msg">Fresh science graduate? Apply to these '
         'top 20 pharmaceutical companies of Pakistan on '
-        '<strong>priority</strong> — they offer the best training, salary '
+        '<strong>priority</strong>, they offer the best training, salary '
         'packages, and long-term career growth.</p>\n'
         '      </div>\n'
         '      <ol class="top20-list">\n' + "\n".join(items) +
@@ -910,7 +910,7 @@ def build_guide(pages):
 # ------------------------------------------------------ city landing pages
 # Pharmajobs.pk-style city hubs, generated from jobs.json.
 # Order: Faisalabad + Jhang (originals), then the 2026-10-26 additions
-# (SEO fix P3) in live-listing volume order on that date — Sukkur 12,
+# (SEO fix P3) in live-listing volume order on that date, Sukkur 12,
 # Lahore 7, Karachi 5 active listings.
 CITIES = [("Faisalabad", "faisalabad"), ("Jhang", "jhang"),
           ("Sukkur", "sukkur"), ("Lahore", "lahore"),
@@ -1074,7 +1074,7 @@ CITY_GUIDE_LINKS = {
 
 def city_intro_block(city, slug):
     paras = CITY_INTROS.get(slug) or [
-        "All open pharma jobs in %s — Medical Representative, TM, AM and "
+        "All open pharma jobs in %s, Medical Representative, TM, AM and "
         "more, newest first. Apply directly with a single WhatsApp click, "
         "free for job seekers." % city]
     parts = ['<p class="city-intro">%s</p>' % esc(p) for p in paras]
@@ -1082,7 +1082,7 @@ def city_intro_block(city, slug):
     if g:
         parts.append(
             '<p class="city-intro">New to this field? Start with our '
-            '<a href="../guide/%s.html">%s</a> — %s.</p>'
+            '<a href="../guide/%s.html">%s</a>: %s.</p>'
             % (g[0], esc(g[1]), esc(g[2])))
     return "\n    ".join(parts)
 
@@ -1113,7 +1113,7 @@ def build_city_page(city, slug, city_jobs_list):
                % esc(posted.strftime("%d %b %Y")) if posted else "")
             + "</div>")
     if not rows:
-        rows.append('      <div class="state"><p>No open positions in %s right now — check back soon.</p></div>' % esc(city))
+        rows.append('      <div class="state"><p>No open positions in %s right now, check back soon.</p></div>' % esc(city))
 
     # ItemList entries are plain name+url ListItems on purpose: typing them as
     # JobPosting made Google validate each as a full job posting and flag
@@ -1124,7 +1124,7 @@ def build_city_page(city, slug, city_jobs_list):
         items.append({
             "@type": "ListItem",
             "position": i,
-            "name": "%s — %s" % (str(job.get("title", "")),
+            "name": "%s | %s" % (str(job.get("title", "")),
                                  str(job.get("company", ""))),
             "url": SITE_URL + "/" + job_url_path(job),
         })
@@ -1177,7 +1177,7 @@ def build_cities(active_jobs, pages):
         write_page("cities/" + slug + ".html", page_html)
         pages.append((SITE_URL + "/cities/%s.html" % slug,
                       date.today().isoformat(), "daily", "0.9"))
-        print("  city: %s — %d jobs" % (slug, len(matched)))
+        print("  city: %s, %d jobs" % (slug, len(matched)))
 
 
 
@@ -1222,7 +1222,7 @@ def board_sorted(active_jobs):
 
 def board_card_html(job, idx):
     """Server-rendered copy of cardHtml() in assets/app.js (board mode):
-    same classes and content, text-only — no poster images (owner
+    same classes and content, text-only, no poster images (owner
     decision 2026-10-24). data-idx matches the card's position in the
     full board list, as in app.js, so share buttons line up."""
     posted = parse_date(job.get("timestamp"))
@@ -1285,16 +1285,16 @@ def board_card_html(job, idx):
 
 
 def board_itemlist_jsonld(ordered_jobs, name, url):
-    """ItemList of plain name+url ListItems — the city-page pattern.
+    """ItemList of plain name+url ListItems, the city-page pattern.
     (JobPosting items belong on the job pages themselves; typing list
-    entries as JobPosting made Google validate them as full postings —
+    entries as JobPosting made Google validate them as full postings,
     Search Console, 2026-10-20.)"""
     items = []
     for i, job in enumerate(ordered_jobs, 1):
         items.append({
             "@type": "ListItem",
             "position": i,
-            "name": "%s — %s" % (str(job.get("title", "")),
+            "name": "%s | %s" % (str(job.get("title", "")),
                                  str(job.get("company", ""))),
             "url": SITE_URL + "/" + job_url_path(job),
         })
@@ -1326,12 +1326,12 @@ def inject_board_page(rel, name, url, ordered_jobs):
                  + SSR_END,
                  out, count=1, flags=re.S)
     if out == src:
-        print("  warn: BUILD markers missing in %s — board not injected"
+        print("  warn: BUILD markers missing in %s, board not injected"
               % rel, file=sys.stderr)
         return
     with open(path, "w", encoding="utf-8") as f:
         f.write(out)
-    print("  board: %s — ItemList + %d server-rendered cards"
+    print("  board: %s, ItemList + %d server-rendered cards"
           % (rel, len(ordered_jobs)))
 
 

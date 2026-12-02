@@ -1,12 +1,12 @@
 /* MrJobs cookie consent banner.
    Shows once per browser until the visitor accepts; the choice is kept in
    localStorage under 'mrjobs-cookie-consent'. MrJobs' own scripts set no
-   cookies and do no tracking — see /cookie-policy.html for details. */
+   cookies and do no tracking, see /cookie-policy.html for details. */
 (function () {
   var KEY = 'mrjobs-cookie-consent';
   try {
     if (window.localStorage && localStorage.getItem(KEY)) return;
-  } catch (e) { /* storage unavailable — show the banner this visit */ }
+  } catch (e) { /* storage unavailable, show the banner this visit */ }
 
   function build() {
     if (document.getElementById('cookieConsent')) return;
@@ -41,7 +41,7 @@
     document.getElementById('cookieConsentAccept').addEventListener('click', function () {
       try {
         if (window.localStorage) localStorage.setItem(KEY, 'accepted');
-      } catch (e) { /* ignore — banner simply returns on the next page */ }
+      } catch (e) { /* ignore, banner simply returns on the next page */ }
       if (bar.parentNode) bar.parentNode.removeChild(bar);
     });
   }

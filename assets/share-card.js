@@ -1,8 +1,8 @@
-/* MrJobs — share card renderer.
+/* MrJobs, share card renderer.
    Renders the approved share-card design (mockup variant 1, 2026-10-19) on a
    client-side canvas and shares it via the Web Share API with a download
    fallback. HARD RULES baked in: no WhatsApp/employer number ever appears on
-   the card, and salary is never disclosed — the card always shows the generic
+   the card, and salary is never disclosed, the card always shows the generic
    "Competitive + Incentives" line, even when the listing states pay.
    Usage: MrJobsShareCard.shareJob({id,title,company,location,experience,top20,isNew})
 */
@@ -65,7 +65,7 @@
     var locText = (job.location || "").replace(/\s*[\u2014-]\s*/g, " \u2014 ");
     var rows = [["Location", locText]];
     if (job.experience) rows.push(["Experience", job.experience]);
-    rows.push(["Salary", "Competitive + Incentives"]); // generic line — NEVER the real figure
+    rows.push(["Salary", "Competitive + Incentives"]); // generic line, NEVER the real figure
 
     var HEADER_H = 300;
     var y = HEADER_H + 110;
@@ -149,10 +149,10 @@
     var done = function (blob) {
       var file = new File([blob], "mrjobs-job-" + (job.id || "share") + ".png",
                           { type: "image/png" });
-      var text = (job.title || "") + " — " + (job.company || "") +
+      var text = (job.title || "") + " | " + (job.company || "") +
                  " (" + (job.location || "") + ")\nApply now at mrjobs.top";
       if (navigator.canShare && navigator.canShare({ files: [file] })) {
-        navigator.share({ files: [file], title: "MrJobs — " + (job.title || ""),
+        navigator.share({ files: [file], title: "MrJobs | " + (job.title || ""),
                           text: text }).catch(function () { /* user dismissed */ });
       } else {
         var a = document.createElement("a");

@@ -1,4 +1,4 @@
-/* MrJobs — job board logic.
+/* MrJobs, job board logic.
    Jobs live in ./jobs.json (edited in the repo).
    Optional per-job fields: image (path under posters/), salary, featured.
    timestamp drives the NEW badge (first 14 days) and auto-expiry (after 28 days). */
@@ -12,7 +12,7 @@
   var ARCHIVE_MAX_DAYS = 90;         // expired listings stay on the archive page this long
   var ARCHIVE_MODE = !!(document.body && document.body.getAttribute("data-mode") === "expired");
 
-  /* Top-20 pharma companies of Pakistan — matched loosely against job.company
+  /* Top-20 pharma companies of Pakistan, matched loosely against job.company
      (case-insensitive substring), powering the homepage "Recommended" shelf. */
   var TOP20_KEYS = ["getz", "glaxosmithkline", "gsk", "abbott", "sami",
     "searle", "martin dow", "hilton", "high-q", "ferozsons", "highnoon",
@@ -37,7 +37,7 @@
   var allJobs = [];
 
   /* Mobile pagination (owner request, 2026-10-25): on narrow screens the
-     board renders PAGE_SIZE cards at a time with a "Show more" button —
+     board renders PAGE_SIZE cards at a time with a "Show more" button,
      the full list felt like infinite scrolling. Desktop is unchanged
      (PAGE_SIZE Infinity renders everything, the pager never appears). */
   var PAGE_SIZE = (window.matchMedia && window.matchMedia("(max-width: 820px)").matches) ? 20 : Infinity;
@@ -76,7 +76,7 @@
 
   /* Posters are source material for the text listings only (owner
      decision 2026-10-24, extended to cards 2026-10-25): the board never
-     fetches or displays them — cards are clean text, pages stay light. */
+     fetches or displays them, cards are clean text, pages stay light. */
 
   function fmtDate(iso) {
     var t = Date.parse(iso);
@@ -101,7 +101,7 @@
     grid.innerHTML =
       '<div class="state"><i class="fas fa-briefcase"></i>' +
       '<h2>No open positions right now</h2>' +
-      '<p>New medical-rep jobs are added regularly &mdash; check back soon or subscribe below for weekly alerts.</p></div>';
+      '<p>New medical-rep jobs are added regularly, check back soon or subscribe below for weekly alerts.</p></div>';
     countEl.textContent = "0 jobs";
   }
 
@@ -109,13 +109,13 @@
     grid.innerHTML =
       '<div class="state"><i class="fas fa-history"></i>' +
       '<h2>No expired listings right now</h2>' +
-      '<p>Jobs move here 28 days after posting and stay for 90 days &mdash; nothing has aged out at the moment.</p></div>';
+      '<p>Jobs move here 28 days after posting and stay for 90 days, nothing has aged out at the moment.</p></div>';
     countEl.textContent = "0 jobs";
   }
 
   async function loadJobs() {
     /* Server-rendered boards (homepage / All Jobs) already display the
-       current cards — keep them on screen until the fresh render swaps
+       current cards, keep them on screen until the fresh render swaps
        them in one go. Collapsing to the loading state and re-expanding
        was the main desktop CLS source (PageSpeed 2026-10-27). Pages
        without SSR cards (archive) still get the loading state. */
@@ -136,7 +136,7 @@
       if (!allJobs.length) { if (ARCHIVE_MODE) { showEmptyArchive(); } else { showEmptyBoard(); } return; }
       visibleCount = PAGE_SIZE;
       /* A shared link may arrive with ?q= already in the box (see the
-         DOMContentLoaded init) — honour it instead of rendering all. */
+         DOMContentLoaded init), honour it instead of rendering all. */
       if (searchInput.value.trim()) { applyFilters(); } else { renderJobs(allJobs); }
     } catch (e) {
       console.error(e);
@@ -153,7 +153,7 @@
     });
   }
 
-  /* Ticker is generated from the job data — no iframe needed. */
+  /* Ticker is generated from the job data, no iframe needed. */
   function buildTicker(jobs) {
     var ticker = $("ticker");
     if (!ticker) return;
@@ -171,7 +171,7 @@
     $("tickerTrack").style.visibility = "visible";
   }
 
-  /* Detail-page slug + URL — MUST stay identical to slugify()/job_url_path()
+  /* Detail-page slug + URL, MUST stay identical to slugify()/job_url_path()
      in scripts/build.py, which generates jobs/<id>-<slug>.html at deploy. */
   function slugify(s) {
     return String(s).toLowerCase().replace(/[^a-z0-9]+/g, "-")
@@ -245,7 +245,7 @@
         : '') +
       '<p class="job-desc">' + escapeHtml(job.description) + '</p>' +
       (ARCHIVE_MODE
-        ? '<p class="job-note"><i class="fas fa-info-circle"></i> This ad has expired &mdash; the vacancy may already be filled, but many positions stay open longer. It is worth contacting the employer to confirm the position is still open before applying.</p>'
+        ? '<p class="job-note"><i class="fas fa-info-circle"></i> This ad has expired, the vacancy may already be filled, but many positions stay open longer. It is worth contacting the employer to confirm the position is still open before applying.</p>'
         : '') +
       '<a class="apply-btn" href="' + escapeHtml(applyHref(job)) + '" target="_blank" rel="noopener" aria-label="Apply for ' + escapeHtml(job.title) + ' at ' + escapeHtml(job.company) + ' in ' + escapeHtml(job.location) + '">' +
       '<i class="fab fa-whatsapp"></i> Apply Now</a>' +
@@ -259,7 +259,7 @@
 
   function renderJobs(jobs) {
     lastJobs = jobs;
-    /* The first client render has taken over the grid — lift the CSS
+    /* The first client render has taken over the grid, lift the CSS
        pre-pagination of the server-rendered cards (mobile CLS fix,
        2026-10-27). From here on app.js alone controls which cards are
        in the DOM, so the :not(.board-ready) rule can never hide a
@@ -349,7 +349,7 @@
 
   /* Shareable search links (owner request, 2026-10-27): keep the address
      bar in sync with the search box via ?q= so the URL can be copied and
-     sent to someone — e.g. all-jobs.html?q=female. replaceState only, no
+     sent to someone, e.g. all-jobs.html?q=female. replaceState only, no
      reload; any other query params are preserved. */
   function syncSearchUrl(rawQ) {
     try {
@@ -358,7 +358,7 @@
       var qs = params.toString();
       window.history.replaceState(null, "",
         window.location.pathname + (qs ? "?" + qs : "") + window.location.hash);
-    } catch (e) { /* progressive enhancement — search still works */ }
+    } catch (e) { /* progressive enhancement, search still works */ }
   }
 
   function applyFilters() {
@@ -422,7 +422,7 @@
       try {
         var sharedQ = new URLSearchParams(window.location.search).get("q");
         if (sharedQ) searchInput.value = sharedQ;
-      } catch (e) { /* no param support — board opens unfiltered */ }
+      } catch (e) { /* no param support, board opens unfiltered */ }
       searchInput.addEventListener("input", applyFilters);
       locationFilter.addEventListener("change", applyFilters);
       loadJobs();
