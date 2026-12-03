@@ -3508,14 +3508,15 @@
   },
   {
     "id": "job-319",
-    "timestamp": "2026-12-02T15:58:59+05:00",
+    "timestamp": "2026-12-03T16:19:56+05:00",
     "company": "Davis Pharma",
     "title": "Sales Officer",
-    "location": "OTHER",
-    "description": "Davis Pharma requires 3 Sales Officers urgently. Handsome benefits are awaiting.\n\nSend your CV on WhatsApp to 0300 6643471 to apply.",
+    "location": "Faisalabad",
+    "description": "Davis Pharma requires 2 Sales Officers for the Faisalabad area. Salary package: Rs. 50,000 per month. Handsome benefits are awaiting.\n\nSend your CV on WhatsApp to 0300 6643471 to apply.",
     "contact": 923006643471,
     "featured": false,
-    "applyLink": "https://wa.me/923006643471"
+    "applyLink": "https://wa.me/923006643471",
+    "salary": "Rs. 50,000 / month"
   },
   {
     "id": "job-320",
