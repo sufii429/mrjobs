@@ -1183,7 +1183,7 @@ def roles_block():
             '      <h2>Browse by role</h2>\n'
             '      <p>Looking for a specific role? See '
             '<a href="../roles/medical-sales-jobs.html">medical sales jobs in Pakistan</a>, '
-            'with live MSO openings across all cities.</p>\n'
+            'with live medical sales openings across all cities.</p>\n'
             '    </div>')
 
 
@@ -1308,10 +1308,10 @@ def build_cities(active_jobs, pages):
 
 
 ROLE_INTRO = [
-    "A Medical Sales Officer (MSO) is a field sales rep for a pharmaceutical company. The same job is also advertised as Medical Representative or Sales Officer. An MSO visits doctors, clinics and chemists in an assigned territory every day. The work is to present the company's medicines, take orders and meet monthly sales targets.",
-    "Every MSO opening on this board asks for graduation. BSc graduates are preferred for some seats. Most listings ask for at least six months of pharma sales experience. One current listing asks for graduation only, with no experience stated.",
-    "Pay is described as a salary package plus incentives. None of the live listings states a fixed figure. Pay varies by company, territory and experience. Monthly incentives, annual bonuses and provident fund appear in several listings.",
-    "Below are the live MSO openings on MrJobs. Each card shows the company, the city and how to apply. Apply directly with a single WhatsApp click, free for job seekers.",
+    "A medical sales rep for a pharmaceutical company is known by many names. Companies call the same job Medical Representative, Medical Sales Officer (MSO), Territory Manager (TM), Sales Promotion Officer (SPO), Senior Sales Promotion Officer (SSPO), Medical Information Officer (MIO) or Sales Officer. SPO and SSPO differ only in seniority. The rep visits doctors, clinics and chemists in an assigned territory every day. The work is to present the company's medicines, take orders and meet monthly sales targets.",
+    "Many openings ask for graduation, and BSc graduates are preferred for some seats. Many listings ask for six months to two years of pharma sales experience. Some seats welcome fresh candidates too.",
+    "Pay is usually described as a salary package plus incentives. A few listings state a starting figure. Monthly incentives, annual bonuses and provident fund appear in many listings. Pay varies by company, territory and experience.",
+    "Below are the {n} live medical sales openings on MrJobs. Each card shows the company, the city and how to apply. Apply directly with a single WhatsApp click, free for job seekers.",
 ]
 
 ROLE_PAGE_TMPL = """<!DOCTYPE html>
@@ -1379,16 +1379,16 @@ def role_cities_block():
             '    </div>' % links)
 
 
-def build_role_page(mso_jobs):
+def build_role_page(role_jobs):
     canonical = SITE_URL + "/roles/medical-sales-jobs.html"
     og_title = "Medical Sales Jobs in Pakistan \u2013 MrJobs"
-    meta_desc = ("Live medical sales jobs in Pakistan: MSO openings at top "
+    meta_desc = ("Live medical sales jobs in Pakistan: openings at top "
                  "pharma companies, with the role, requirements and how to "
                  "apply. Updated daily on MrJobs.")
     today = date.today()
 
     rows = []
-    for job in mso_jobs:
+    for job in role_jobs:
         posted = parse_date(job.get("timestamp"))
         is_new = posted is not None and (today - posted).days <= NEW_WITHIN_DAYS
         rows.append(
@@ -1405,10 +1405,10 @@ def build_role_page(mso_jobs):
                % esc(posted.strftime("%d %b %Y")) if posted else "")
             + "</div>")
     if not rows:
-        rows.append('      <div class="state"><p>No open MSO positions right now, check back soon.</p></div>')
+        rows.append('      <div class="state"><p>No open medical sales positions right now, check back soon.</p></div>')
 
     items = []
-    for i, job in enumerate(mso_jobs, 1):
+    for i, job in enumerate(role_jobs, 1):
         items.append({
             "@type": "ListItem",
             "position": i,
@@ -1425,7 +1425,8 @@ def build_role_page(mso_jobs):
     })
 
     intro = "\n    ".join(
-        '<p class="city-intro">%s</p>' % esc(p) for p in ROLE_INTRO)
+        '<p class="city-intro">%s</p>' % esc(p.format(n=len(role_jobs)))
+        for p in ROLE_INTRO)
 
     return ROLE_PAGE_TMPL.format(
         ga_snippet=HEAD_SNIPPETS,
@@ -1448,24 +1449,53 @@ def build_role_page(mso_jobs):
     )
 
 
+# Medical sales role set (Mazeen, 2026-12-05): every field-sales title
+# at a pharma company is the same medical sales work, only the name
+# differs (TM, MSO, MIO, SPO, SSPO, Medical Representative, Sales
+# Officer and the rest). SPO = Sales Promotion Officer and SSPO =
+# Senior Sales Promotion Officer differ only in seniority. Non-field
+# roles (doctor, camp coordinator, booking man) are not in the set.
+# Verified against the live board on 2026-12-05: matches all 158
+# active field-sales listings and none of the 3 excluded ones.
+ROLE_TITLE_RE = re.compile(r"""
+    \b(MSO|TM|STM|ETM|MIO|MIRO|SMIO|SPO|SSPO|MR|SMR|FMR|PS|SPS|PSP|
+    PA|SPA|FE|AFM|ASM|DSM|RSM|FM|TBM|TSO|FO|SO|SE|BDM|NSM|ZSM)\b
+    |medical\s+(representative|sales\s+officer|executive|information)
+    |sales\s+(officer|executive|manager|promotion\s+officer)
+    |product\s+specialist
+    |(area|regional|territory)\s+manager
+    |senior\s+territory
+    |pharma\s+(associate|executive)
+    |market\s+development
+    |key\s+account
+    |trade\s+sale
+    |field\s+(officer|executive)
+    |female\s+candidate
+    """, re.IGNORECASE | re.VERBOSE)
+
+
+def is_medical_sales_job(job):
+    """True when the listing's title is a pharma field-sales role."""
+    return bool(ROLE_TITLE_RE.search(str(job.get("title", ""))))
+
+
 def build_roles(active_jobs, pages):
-    """Write roles/medical-sales-jobs.html listing live MSO-titled jobs;
-    append the URL to the sitemap (SEO Ranking Watch Faisla 1,
-    2026-12-05)."""
-    mso = [j for j in active_jobs
-           if re.search(r"\bMSO\b", str(j.get("title", "")), re.I)]
-    mso.sort(key=lambda j: str(j.get("timestamp", "")), reverse=True)
+    """Write roles/medical-sales-jobs.html listing live medical sales
+    jobs (the whole field-sales niche); append the URL to the sitemap
+    (SEO Ranking Watch Faisla 1, 2026-12-05; widened 2026-12-05)."""
+    role_jobs = [j for j in active_jobs if is_medical_sales_job(j)]
+    role_jobs.sort(key=lambda j: str(j.get("timestamp", "")), reverse=True)
     out = os.path.join(ROOT, "roles")
     os.makedirs(out, exist_ok=True)
     try:
-        page_html = build_role_page(mso)
+        page_html = build_role_page(role_jobs)
     except Exception as e:  # noqa: BLE001
         print("  warn: role page failed: %s" % e, file=sys.stderr)
         return
     write_page("roles/medical-sales-jobs.html", page_html)
     pages.append((SITE_URL + "/roles/medical-sales-jobs.html",
                   date.today().isoformat(), "daily", "0.9"))
-    print("  role: medical-sales-jobs, %d jobs" % len(mso))
+    print("  role: medical-sales-jobs, %d jobs" % len(role_jobs))
 
 
 
