@@ -684,6 +684,7 @@ ARTICLE_TMPL = """<!DOCTYPE html>
       <p class="article-meta">{meta_line}</p>
       <p class="article-intro">{intro}</p>
 {sections}
+{body_links}
       <div class="cta-box">
         <p>{cta_text}</p>
         <a class="apply-btn" href="../all-jobs.html"><i class="fas fa-briefcase"></i> {cta_btn}</a>
@@ -773,6 +774,13 @@ def build_article_page(art, lang):
         lis = "\n".join("          <li>%s</li>" % esc(b) for b in bullets)
         secs.append("      <h2>%s</h2>\n      <ul>\n%s\n      </ul>"
                     % (esc(heading), lis))
+    # Body links (internal-link map, 2026-12-05): article content is
+    # escaped, so links live in a "body_links" key per article and are
+    # rendered here as closing paragraphs of the article body.
+    links = []
+    for before, anchor, after, href in art.get("body_links", []):
+        links.append('      <p>%s<a href="%s">%s</a>%s</p>'
+                     % (esc(before), esc(href), esc(anchor), esc(after)))
     font_link = ('  <link rel="preconnect" href="https://fonts.googleapis.com" />\n'
                  '  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />\n'
                  '  <link href="https://fonts.googleapis.com/css2?family=Noto+Nastaliq+Urdu:wght@400;600;700&display=swap" rel="stylesheet" />\n') if is_ur else ""
@@ -798,6 +806,7 @@ def build_article_page(art, lang):
         meta_line=esc("MrJobs Career Guide" if lang == "en" else "MrJobs کیریئر گائیڈ"),
         intro=esc(c["intro"]),
         sections="\n".join(secs),
+        body_links="\n".join(links),
         cta_text=esc("Looking for openings? Browse the latest Medical Representative jobs."
                      if lang == "en" else "نوکریاں تلاش کر رہے ہیں؟ تازہ ترین میڈیکل ریپریزنٹیٹو آسامیاں دیکھیں۔"),
         cta_btn=esc("View all jobs" if lang == "en" else "تمام نوکریاں دیکھیں"),
@@ -1014,6 +1023,8 @@ CITY_PAGE_TMPL = """<!DOCTYPE html>
 {job_rows}
     </div>
     <p class="city-more">Looking beyond {city}? <a href="../all-jobs.html">Browse all jobs across Pakistan</a>{other_city_link}.</p>
+{guides_block}
+{nearby_block}
   </main>
 {c_footer}
   <script src="../assets/cookie-consent.js?v=1"></script>
@@ -1072,6 +1083,28 @@ CITY_GUIDE_LINKS = {
 }
 
 
+# Blog posts linked from city pages (internal-link map, 2026-12-05).
+CITY_BLOG_LINKS = {
+    "karachi": [
+        ("Getz Pharma hiring, Karachi",
+         "../blog/getz-pharma-hiring.html"),
+        ("Hilton Pharma jobs and promotions",
+         "../blog/hilton-pharma-promotions.html"),
+    ],
+}
+
+
+# Nearby cities with no city page yet: link to the filtered job list
+# (internal-link map, 2026-12-05). The board search matches title +
+# company + description, and every job in these cities mentions its
+# city there, so the filtered list shows those jobs.
+CITY_NEARBY_LINKS = {
+    "faisalabad": ["Toba Tek Singh", "Samundri"],
+    "jhang": ["Chiniot"],
+    "sukkur": ["Shikarpur", "Larkana"],
+}
+
+
 def city_intro_block(city, slug):
     paras = CITY_INTROS.get(slug) or [
         "All open pharma jobs in %s, Medical Representative, TM, AM and "
@@ -1084,7 +1117,46 @@ def city_intro_block(city, slug):
             '<p class="city-intro">New to this field? Start with our '
             '<a href="../guide/%s.html">%s</a>: %s.</p>'
             % (g[0], esc(g[1]), esc(g[2])))
+    b = CITY_BLOG_LINKS.get(slug)
+    if b:
+        links = " and ".join(
+            '<a href="%s">%s</a>' % (esc(h), esc(a)) for a, h in b)
+        parts.append('<p class="city-intro">On the blog: %s.</p>' % links)
     return "\n    ".join(parts)
+
+
+def guides_block():
+    """Career guides block: all four English guides, on every city page."""
+    cards = []
+    for art in GUIDE_ARTICLES:
+        en = art["en"]
+        cards.append(
+            '      <div class="guide-card">\n'
+            '        <h2>%s</h2>\n'
+            '        <p>%s</p>\n'
+            '        <div class="guide-links">\n'
+            '          <a href="../guide/%s.html">Read guide</a>\n'
+            '        </div>\n'
+            '      </div>'
+            % (esc(en["title"]), esc(en["desc"]), esc(art["slug"])))
+    return ('    <h2>Career guides</h2>\n'
+            '    <div class="guide-grid">\n' + "\n".join(cards) +
+            '\n    </div>')
+
+
+def nearby_block(slug):
+    """Nearby cities block: filtered job-list links for cities with no page."""
+    near = CITY_NEARBY_LINKS.get(slug)
+    if not near:
+        return ""
+    links = " and ".join(
+        '<a href="../all-jobs.html?q=%s">pharma jobs in %s</a>'
+        % (urllib.parse.quote_plus(n), esc(n)) for n in near)
+    return ('    <div class="guide-card">\n'
+            '      <h2>Nearby cities</h2>\n'
+            '      <p>Openings in nearby cities appear on the board too: '
+            '%s.</p>\n'
+            '    </div>' % links)
 
 
 def build_city_page(city, slug, city_jobs_list):
@@ -1153,6 +1225,8 @@ def build_city_page(city, slug, city_jobs_list):
         city=esc(city),
         other_city_link=other_link,
         job_rows="\n".join(rows),
+        guides_block=guides_block(),
+        nearby_block=nearby_block(slug),
         c_footer=CITY_FOOTER.format(
             year=today.year,
             cities_links="\n".join(

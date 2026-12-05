@@ -10,6 +10,11 @@ Urdu versions mirror the same sections.
 ARTICLES = [
     {
         "slug": "become-medical-representative-pakistan",
+        "body_links": [
+            ('Read ', 'how pharma hiring works in Pakistan', ' to see the full process, from the first interview to the offer letter.', '../blog/how-pharma-hiring-works-pakistan.html'),
+            ('If you are just starting out, read ', 'what to expect in your first pharma job', ' before your first day in the field.', '../blog/first-pharma-job-fresh-graduate.html'),
+            ('Most new MR seats open in the busiest markets, start with ', 'pharma jobs in Faisalabad', '.', '../cities/faisalabad.html'),
+        ],
         "en": {
             "title": "How to Become a Medical Representative in Pakistan",
             "desc": "What does a Medical Representative do? Qualifications, skills, and how to get hired by pharmaceutical companies in Pakistan.",
@@ -239,6 +244,9 @@ ARTICLES = [
     },
     {
         "slug": "mr-interview-questions-tips",
+        "body_links": [
+            ('Interviews in Lahore move fast, browse ', 'medical representative jobs in Lahore', ' to see what is open right now.', '../cities/lahore.html'),
+        ],
         "en": {
             "title": "Medical Representative Interview Questions & Tips",
             "desc": "The questions pharma managers actually ask in MR interviews in Pakistan, how to prepare, what to wear, and what to ask them.",
@@ -438,6 +446,11 @@ ARTICLES = [
     },
     {
         "slug": "mr-salary-incentives-pakistan",
+        "body_links": [
+            ('To see how pay rises with each rung, read ', 'the MR to AM ladder, explained', '.', '../blog/how-pharma-hiring-works-pakistan.html'),
+            ('For a real example, see ', 'how promotions work at Hilton Pharma', ' in our post on Hilton Pharma openings.', '../blog/hilton-pharma-promotions.html'),
+            ('Karachi has openings at every level, see ', 'pharma jobs in Karachi', ' for the latest seats.', '../cities/karachi.html'),
+        ],
         "en": {
             "title": "Medical Representative Salary & Incentives in Pakistan",
             "desc": "How MR pay actually works in Pakistan: basic salary, TA/DA, incentives, and the growth path from MR to RSM.",
@@ -667,6 +680,9 @@ ARTICLES = [
     },
     {
         "slug": "cv-tips-pharma-sales",
+        "body_links": [
+            ('Once your CV is ready, read ', "a fresh graduate's first pharma job", ' to know what the first year actually looks like.', '../blog/first-pharma-job-fresh-graduate.html'),
+        ],
         "en": {
             "title": "CV Tips for Pharma Sales Jobs",
             "desc": "How to write a one-page CV that gets shortlisted for Medical Representative jobs in Pakistan, format, photo, and mistakes to avoid.",
