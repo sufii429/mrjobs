@@ -249,7 +249,7 @@
     "featured": false,
     "id": "job-22",
     "location": "FAISALABAD",
-    "timestamp": "2026-10-06",
+    "timestamp": "2026-12-05T16:04:25+05:00",
     "title": "MEDICAL INFORMATION EXECUTIVE"
   },
   {
@@ -1395,7 +1395,7 @@
   },
   {
     "id": "job-126",
-    "timestamp": "2026-10-22T16:02:49+05:00",
+    "timestamp": "2026-12-05T16:04:25+05:00",
     "company": "Eastern Pharma",
     "title": "Product Specialist (Gyne)",
     "location": "FAISALABAD",
@@ -2089,7 +2089,7 @@
   },
   {
     "id": "job-189",
-    "timestamp": "2026-12-04T15:59:37+05:00",
+    "timestamp": "2026-12-05T16:04:25+05:00",
     "company": "Global Pharmaceutical (Pvt.) Ltd.",
     "title": "SPO",
     "location": "FAISALABAD",
@@ -2771,7 +2771,7 @@
   },
   {
     "id": "job-251",
-    "timestamp": "2026-11-16T16:03:50+05:00",
+    "timestamp": "2026-12-05T16:04:25+05:00",
     "company": "Horizon Pharmaceutical",
     "title": "Territory Manager (Ophthalmology / Eye Care)",
     "location": "FAISALABAD",
@@ -3376,7 +3376,7 @@
   },
   {
     "id": "job-306",
-    "timestamp": "2026-12-02T15:58:59+05:00",
+    "timestamp": "2026-12-05T16:04:25+05:00",
     "company": "Nabi Qasim Pharmaceutical",
     "title": "Product Specialist",
     "location": "FAISALABAD",
@@ -3409,7 +3409,7 @@
   },
   {
     "id": "job-309",
-    "timestamp": "2026-11-30T16:00:11+05:00",
+    "timestamp": "2026-12-05T16:04:25+05:00",
     "company": "Genetics Pharmaceuticals",
     "title": "SPO / SSPO / SE",
     "location": "FAISALABAD",
@@ -3657,6 +3657,61 @@
     "title": "Sales Executive",
     "location": "D.G. KHAN",
     "description": "Pacific Pharmaceuticals is hiring a Sales Executive for its new group (Nephrology & Urology segments preferred), based at D.G. Khan. The company is expanding its established product portfolio into a new group.\n\nRequirements: Minimum 1 year of experience as Sales Executive; preferably experienced in Nephrology & Urology segments; strong communication and interpersonal skills; proven track record of achieving sales targets.\n\nOffers: Handsome pay package for successful candidates.\n\nSend your CV on WhatsApp to 0301 8557762 to apply. Email applications also accepted: naseer.usman@pacificpharmaceuticals.com.pk.",
+    "contact": 923018557762,
+    "featured": false,
+    "applyLink": "https://wa.me/923018557762"
+  },
+  {
+    "id": "job-333",
+    "timestamp": "2026-12-05T16:04:25+05:00",
+    "company": "Pacific Pharmaceuticals",
+    "title": "Sales Executive",
+    "location": "FAISALABAD",
+    "description": "Pacific Pharmaceuticals is hiring a Sales Executive for its new group (Nephrology & Urology segments preferred), based at Faisalabad. The company is expanding its established product portfolio into a new group.\n\nRequirements: Minimum 1 year of experience as Sales Executive; preferably experienced in Nephrology & Urology segments; strong communication and interpersonal skills; proven track record of achieving sales targets.\n\nOffers: Handsome pay package for successful candidates.\n\nSend your CV on WhatsApp to 0301 8557762 to apply. Email applications also accepted: naseer.usman@pacificpharmaceuticals.com.pk.",
+    "contact": 923018557762,
+    "featured": false,
+    "applyLink": "https://wa.me/923018557762"
+  },
+  {
+    "id": "job-334",
+    "timestamp": "2026-12-05T16:04:25+05:00",
+    "company": "Pacific Pharmaceuticals",
+    "title": "Sales Executive",
+    "location": "SARGODHA",
+    "description": "Pacific Pharmaceuticals is hiring a Sales Executive for its new group (Nephrology & Urology segments preferred), based at Sargodha. The company is expanding its established product portfolio into a new group.\n\nRequirements: Minimum 1 year of experience as Sales Executive; preferably experienced in Nephrology & Urology segments; strong communication and interpersonal skills; proven track record of achieving sales targets.\n\nOffers: Handsome pay package for successful candidates.\n\nSend your CV on WhatsApp to 0301 8557762 to apply. Email applications also accepted: naseer.usman@pacificpharmaceuticals.com.pk.",
+    "contact": 923018557762,
+    "featured": false,
+    "applyLink": "https://wa.me/923018557762"
+  },
+  {
+    "id": "job-335",
+    "timestamp": "2026-12-05T16:04:25+05:00",
+    "company": "Pacific Pharmaceuticals",
+    "title": "Sales Executive",
+    "location": "MULTAN",
+    "description": "Pacific Pharmaceuticals is hiring a Sales Executive for its new group (Nephrology & Urology segments preferred), based at Multan. The company is expanding its established product portfolio into a new group.\n\nRequirements: Minimum 1 year of experience as Sales Executive; preferably experienced in Nephrology & Urology segments; strong communication and interpersonal skills; proven track record of achieving sales targets.\n\nOffers: Handsome pay package for successful candidates.\n\nSend your CV on WhatsApp to 0301 8557762 to apply. Email applications also accepted: naseer.usman@pacificpharmaceuticals.com.pk.",
+    "contact": 923018557762,
+    "featured": false,
+    "applyLink": "https://wa.me/923018557762"
+  },
+  {
+    "id": "job-336",
+    "timestamp": "2026-12-05T16:04:25+05:00",
+    "company": "Pacific Pharmaceuticals",
+    "title": "Sales Executive",
+    "location": "RAHIM YAR KHAN",
+    "description": "Pacific Pharmaceuticals is hiring a Sales Executive for its new group (Nephrology & Urology segments preferred), based at Rahim Yar Khan. The company is expanding its established product portfolio into a new group.\n\nRequirements: Minimum 1 year of experience as Sales Executive; preferably experienced in Nephrology & Urology segments; strong communication and interpersonal skills; proven track record of achieving sales targets.\n\nOffers: Handsome pay package for successful candidates.\n\nSend your CV on WhatsApp to 0301 8557762 to apply. Email applications also accepted: naseer.usman@pacificpharmaceuticals.com.pk.",
+    "contact": 923018557762,
+    "featured": false,
+    "applyLink": "https://wa.me/923018557762"
+  },
+  {
+    "id": "job-337",
+    "timestamp": "2026-12-05T16:04:25+05:00",
+    "company": "Pacific Pharmaceuticals",
+    "title": "Sales Executive",
+    "location": "RAWALPINDI",
+    "description": "Pacific Pharmaceuticals is hiring a Sales Executive for its new group (Nephrology & Urology segments preferred), based at Rawalpindi. The company is expanding its established product portfolio into a new group.\n\nRequirements: Minimum 1 year of experience as Sales Executive; preferably experienced in Nephrology & Urology segments; strong communication and interpersonal skills; proven track record of achieving sales targets.\n\nOffers: Handsome pay package for successful candidates.\n\nSend your CV on WhatsApp to 0301 8557762 to apply. Email applications also accepted: naseer.usman@pacificpharmaceuticals.com.pk.",
     "contact": 923018557762,
     "featured": false,
     "applyLink": "https://wa.me/923018557762"
