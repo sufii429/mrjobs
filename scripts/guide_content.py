@@ -14,6 +14,7 @@ ARTICLES = [
             ('Read ', 'how pharma hiring works in Pakistan', ' to see the full process, from the first interview to the offer letter.', '../blog/how-pharma-hiring-works-pakistan.html'),
             ('If you are just starting out, read ', 'what to expect in your first pharma job', ' before your first day in the field.', '../blog/first-pharma-job-fresh-graduate.html'),
             ('Most new MR seats open in the busiest markets, start with ', 'pharma jobs in Faisalabad', '.', '../cities/faisalabad.html'),
+            ('Looking for live openings? Browse ', 'medical sales jobs in Pakistan', ' across all cities on MrJobs.', '../roles/medical-sales-jobs.html'),
         ],
         "en": {
             "title": "How to Become a Medical Representative in Pakistan",

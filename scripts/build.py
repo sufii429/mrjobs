@@ -579,6 +579,7 @@ def minimal_sitemap():
         (SITE_URL + "/cities/karachi.html", None, "daily", "0.9"),
         (SITE_URL + "/cities/toba-tek-singh.html", None, "daily", "0.9"),
         (SITE_URL + "/cities/sargodha.html", None, "daily", "0.9"),
+        (SITE_URL + "/roles/medical-sales-jobs.html", None, "daily", "0.9"),
         (SITE_URL + "/about.html", None, "monthly", "0.5"),
         (SITE_URL + "/privacy.html", None, "monthly", "0.3"),
         (SITE_URL + "/cookie-policy.html", None, "monthly", "0.3"),
@@ -1037,6 +1038,7 @@ CITY_PAGE_TMPL = """<!DOCTYPE html>
     </div>
     <p class="city-more">Looking beyond {city}? <a href="../all-jobs.html">Browse all jobs across Pakistan</a>{other_city_link}.</p>
 {guides_block}
+{roles_block}
 {nearby_block}
   </main>
 {c_footer}
@@ -1174,6 +1176,17 @@ def guides_block():
             '\n    </div>')
 
 
+def roles_block():
+    """Browse by role: the medical sales jobs hub page (SEO Ranking
+    Watch Faisla 1, 2026-12-05). One link now; more roles later."""
+    return ('    <div class="guide-card">\n'
+            '      <h2>Browse by role</h2>\n'
+            '      <p>Looking for a specific role? See '
+            '<a href="../roles/medical-sales-jobs.html">medical sales jobs in Pakistan</a>, '
+            'with live MSO openings across all cities.</p>\n'
+            '    </div>')
+
+
 def nearby_block(slug):
     """Nearby cities block: real city page where one exists, else the
     filtered job list (cities with no page yet)."""
@@ -1264,6 +1277,7 @@ def build_city_page(city, slug, city_jobs_list):
         other_city_link=other_link,
         job_rows="\n".join(rows),
         guides_block=guides_block(),
+        roles_block=roles_block(),
         nearby_block=nearby_block(slug),
         c_footer=CITY_FOOTER.format(
             year=today.year,
@@ -1290,6 +1304,169 @@ def build_cities(active_jobs, pages):
         pages.append((SITE_URL + "/cities/%s.html" % slug,
                       date.today().isoformat(), "daily", "0.9"))
         print("  city: %s, %d jobs" % (slug, len(matched)))
+
+
+
+ROLE_INTRO = [
+    "A Medical Sales Officer (MSO) is a field sales rep for a pharmaceutical company. The same job is also advertised as Medical Representative or Sales Officer. An MSO visits doctors, clinics and chemists in an assigned territory every day. The work is to present the company's medicines, take orders and meet monthly sales targets.",
+    "Every MSO opening on this board asks for graduation. BSc graduates are preferred for some seats. Most listings ask for at least six months of pharma sales experience. One current listing asks for graduation only, with no experience stated.",
+    "Pay is described as a salary package plus incentives. None of the live listings states a fixed figure. Pay varies by company, territory and experience. Monthly incentives, annual bonuses and provident fund appear in several listings.",
+    "Below are the live MSO openings on MrJobs. Each card shows the company, the city and how to apply. Apply directly with a single WhatsApp click, free for job seekers.",
+]
+
+ROLE_PAGE_TMPL = """<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>{page_title}</title>
+  <meta name="description" content="{meta_desc}" />
+  <link rel="canonical" href="{canonical}" />
+  <meta property="og:type" content="website" />
+  <meta property="og:title" content="{og_title}" />
+  <meta property="og:description" content="{meta_desc}" />
+  <meta property="og:url" content="{canonical}" />
+  <meta property="og:site_name" content="MrJobs" />
+  <meta property="og:image" content="https://mrjobs.top/og-image-poster.webp" />
+  <meta name="twitter:card" content="summary_large_image" />
+  <meta name="twitter:title" content="{og_title}" />
+  <meta name="twitter:description" content="{meta_desc}" />
+  <meta name="twitter:image" content="https://mrjobs.top/og-image-poster.webp" />
+  <meta name="theme-color" content="#0d2450" />
+  <link rel="icon" href="../assets/logo-icon.svg" type="image/svg+xml" />
+  <link rel="preconnect" href="https://cdnjs.cloudflare.com" />
+  <link rel="preconnect" href="https://www.googletagmanager.com" />
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css" integrity="sha384-iw3OoTErCYJJB9mCa8LNS2hbsQ7M3C0EpIsO/H5+EGAkPGc6rk+V8i04oW/K5xq0" crossorigin="anonymous" referrerpolicy="no-referrer" media="print" onload="this.media='all'" />
+  <noscript><link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css" /></noscript>
+  <link rel="stylesheet" href="../assets/style.css?v=22" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Archivo+Black&family=Noto+Nastaliq+Urdu:wght@500;700&display=swap" rel="stylesheet" />
+  <script type="application/ld+json">
+{json_ld}
+  </script>
+{ga_snippet}
+</head>
+<body>
+{c_nav}
+  <main class="wrap">
+    <p class="crumbs"><a href="../">Home</a> &rsaquo; {h1}</p>
+    <h1>{h1}</h1>
+{intro_block}
+    <div class="city-jobs">
+{job_rows}
+    </div>
+    <p class="city-more">Looking for other roles? <a href="../all-jobs.html">Browse all jobs across Pakistan</a>.</p>
+{guides_block}
+{role_cities_block}
+  </main>
+{c_footer}
+  <script src="../assets/cookie-consent.js?v=1"></script>
+<script src="../assets/nav-dropdown.js?v=1"></script>
+</body>
+</html>
+"""
+
+
+def role_cities_block():
+    """Browse by city: all seven city hubs, on the role page."""
+    links = ", ".join(
+        '<a href="../cities/%s.html">pharma jobs in %s</a>' % (s, c)
+        for c, s in CITIES)
+    return ('    <div class="guide-card">\n'
+            '      <h2>Browse by city</h2>\n'
+            '      <p>Prefer one city? Browse %s.</p>\n'
+            '    </div>' % links)
+
+
+def build_role_page(mso_jobs):
+    canonical = SITE_URL + "/roles/medical-sales-jobs.html"
+    og_title = "Medical Sales Jobs in Pakistan \u2013 MrJobs"
+    meta_desc = ("Live medical sales jobs in Pakistan: MSO openings at top "
+                 "pharma companies, with the role, requirements and how to "
+                 "apply. Updated daily on MrJobs.")
+    today = date.today()
+
+    rows = []
+    for job in mso_jobs:
+        posted = parse_date(job.get("timestamp"))
+        is_new = posted is not None and (today - posted).days <= NEW_WITHIN_DAYS
+        rows.append(
+            '      <div class="city-job">'
+            + ('<span class="badge new">NEW</span>' if is_new else "")
+            + '<h2><a href="../%s">%s</a></h2>' % (esc(job_url_path(job)),
+                                                  esc(job.get("title", "")))
+            + '<div class="job-meta"><i class="fas fa-building"></i><span>%s</span></div>'
+              % esc(job.get("company", ""))
+            + '<div class=\"job-meta\"><i class=\"fas fa-map-marker-alt\"></i><span>%s</span>%s</div>'
+              % (esc(title_case_city(job.get("location", ""))),
+                 urdu_city_span(job.get("location", "")))
+            + ('<div class="job-meta"><i class="far fa-calendar-alt"></i><span>Posted %s</span></div>'
+               % esc(posted.strftime("%d %b %Y")) if posted else "")
+            + "</div>")
+    if not rows:
+        rows.append('      <div class="state"><p>No open MSO positions right now, check back soon.</p></div>')
+
+    items = []
+    for i, job in enumerate(mso_jobs, 1):
+        items.append({
+            "@type": "ListItem",
+            "position": i,
+            "name": "%s | %s" % (str(job.get("title", "")),
+                                 str(job.get("company", ""))),
+            "url": SITE_URL + "/" + job_url_path(job),
+        })
+    json_ld = safe_json_ld({
+        "@context": "https://schema.org",
+        "@type": "ItemList",
+        "name": og_title,
+        "url": canonical,
+        "itemListElement": items,
+    })
+
+    intro = "\n    ".join(
+        '<p class="city-intro">%s</p>' % esc(p) for p in ROLE_INTRO)
+
+    return ROLE_PAGE_TMPL.format(
+        ga_snippet=HEAD_SNIPPETS,
+        page_title=esc("Medical Sales Jobs in Pakistan | MrJobs"),
+        meta_desc=esc(meta_desc),
+        canonical=esc(canonical),
+        og_title=esc(og_title),
+        json_ld=json_ld,
+        c_nav=CITY_NAV,
+        h1=esc("Medical Sales Jobs in Pakistan"),
+        intro_block=intro,
+        job_rows="\n".join(rows),
+        guides_block=guides_block(),
+        role_cities_block=role_cities_block(),
+        c_footer=CITY_FOOTER.format(
+            year=today.year,
+            cities_links="\n".join(
+                '          <li><a href="../cities/%s.html">Pharma Jobs in %s</a></li>'
+                % (s, c) for c, s in CITIES)),
+    )
+
+
+def build_roles(active_jobs, pages):
+    """Write roles/medical-sales-jobs.html listing live MSO-titled jobs;
+    append the URL to the sitemap (SEO Ranking Watch Faisla 1,
+    2026-12-05)."""
+    mso = [j for j in active_jobs
+           if re.search(r"\bMSO\b", str(j.get("title", "")), re.I)]
+    mso.sort(key=lambda j: str(j.get("timestamp", "")), reverse=True)
+    out = os.path.join(ROOT, "roles")
+    os.makedirs(out, exist_ok=True)
+    try:
+        page_html = build_role_page(mso)
+    except Exception as e:  # noqa: BLE001
+        print("  warn: role page failed: %s" % e, file=sys.stderr)
+        return
+    write_page("roles/medical-sales-jobs.html", page_html)
+    pages.append((SITE_URL + "/roles/medical-sales-jobs.html",
+                  date.today().isoformat(), "daily", "0.9"))
+    print("  role: medical-sales-jobs, %d jobs" % len(mso))
+
 
 
 
@@ -1539,6 +1716,8 @@ def main():
     build_guide(pages)
 
     build_cities(active, pages)
+
+    build_roles(active, pages)
 
     build_board_pages(active)
 
