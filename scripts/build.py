@@ -238,6 +238,8 @@ PAGE_TMPL = """<!DOCTYPE html>
             <li><a href="../cities/sukkur.html">Pharma Jobs in Sukkur</a></li>
             <li><a href="../cities/lahore.html">Pharma Jobs in Lahore</a></li>
             <li><a href="../cities/karachi.html">Pharma Jobs in Karachi</a></li>
+            <li><a href="../cities/toba-tek-singh.html">Pharma Jobs in Toba Tek Singh</a></li>
+            <li><a href="../cities/sargodha.html">Pharma Jobs in Sargodha</a></li>
           </ul>
         </li>
         <li><a href="../guide/">Guide</a></li>
@@ -605,6 +607,8 @@ GUIDE_NAV = """
             <li><a href="../cities/sukkur.html">Pharma Jobs in Sukkur</a></li>
             <li><a href="../cities/lahore.html">Pharma Jobs in Lahore</a></li>
             <li><a href="../cities/karachi.html">Pharma Jobs in Karachi</a></li>
+            <li><a href="../cities/toba-tek-singh.html">Pharma Jobs in Toba Tek Singh</a></li>
+            <li><a href="../cities/sargodha.html">Pharma Jobs in Sargodha</a></li>
           </ul>
         </li>
         <li><a href="../guide/" aria-current="page">Guide</a></li>
@@ -948,6 +952,8 @@ CITY_NAV = """
             <li><a href="../cities/sukkur.html">Pharma Jobs in Sukkur</a></li>
             <li><a href="../cities/lahore.html">Pharma Jobs in Lahore</a></li>
             <li><a href="../cities/karachi.html">Pharma Jobs in Karachi</a></li>
+            <li><a href="../cities/toba-tek-singh.html">Pharma Jobs in Toba Tek Singh</a></li>
+            <li><a href="../cities/sargodha.html">Pharma Jobs in Sargodha</a></li>
           </ul>
         </li>
         <li><a href="../guide/">Guide</a></li>
@@ -1117,7 +1123,8 @@ CITY_BLOG_LINKS = {
 }
 
 
-# Nearby cities with no city page yet: link to the filtered job list
+# Nearby cities: link to the real city page where one exists
+# (Toba Tek Singh since 2026-12-05), else the filtered job list
 # (internal-link map, 2026-12-05). The board search matches title +
 # company + description, and every job in these cities mentions its
 # city there, so the filtered list shows those jobs.
@@ -1168,13 +1175,21 @@ def guides_block():
 
 
 def nearby_block(slug):
-    """Nearby cities block: filtered job-list links for cities with no page."""
+    """Nearby cities block: real city page where one exists, else the
+    filtered job list (cities with no page yet)."""
     near = CITY_NEARBY_LINKS.get(slug)
     if not near:
         return ""
-    links = " and ".join(
-        '<a href="../all-jobs.html?q=%s">pharma jobs in %s</a>'
-        % (urllib.parse.quote_plus(n), esc(n)) for n in near)
+    pages = dict(CITIES)
+
+    def link(n):
+        if n in pages:
+            return ('<a href="../cities/%s.html">pharma jobs in %s</a>'
+                    % (pages[n], esc(n)))
+        return ('<a href="../all-jobs.html?q=%s">pharma jobs in %s</a>'
+                % (urllib.parse.quote_plus(n), esc(n)))
+
+    links = " and ".join(link(n) for n in near)
     return ('    <div class="guide-card">\n'
             '      <h2>Nearby cities</h2>\n'
             '      <p>Openings in nearby cities appear on the board too: '
