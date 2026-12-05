@@ -287,6 +287,8 @@ PAGE_TMPL = """<!DOCTYPE html>
           <li><a href="../cities/sukkur.html">Pharma Jobs in Sukkur</a></li>
           <li><a href="../cities/lahore.html">Pharma Jobs in Lahore</a></li>
           <li><a href="../cities/karachi.html">Pharma Jobs in Karachi</a></li>
+          <li><a href="../cities/toba-tek-singh.html">Pharma Jobs in Toba Tek Singh</a></li>
+          <li><a href="../cities/sargodha.html">Pharma Jobs in Sargodha</a></li>
           <li><a href="../expired-jobs.html">Expired Jobs</a></li>
           <li><a href="../blog/">Blog</a></li>
           <li><a href="../about.html">About</a></li>
@@ -573,6 +575,8 @@ def minimal_sitemap():
         (SITE_URL + "/cities/sukkur.html", None, "daily", "0.9"),
         (SITE_URL + "/cities/lahore.html", None, "daily", "0.9"),
         (SITE_URL + "/cities/karachi.html", None, "daily", "0.9"),
+        (SITE_URL + "/cities/toba-tek-singh.html", None, "daily", "0.9"),
+        (SITE_URL + "/cities/sargodha.html", None, "daily", "0.9"),
         (SITE_URL + "/about.html", None, "monthly", "0.5"),
         (SITE_URL + "/privacy.html", None, "monthly", "0.3"),
         (SITE_URL + "/cookie-policy.html", None, "monthly", "0.3"),
@@ -629,6 +633,8 @@ GUIDE_FOOTER = """
           <li><a href="../cities/sukkur.html">Pharma Jobs in Sukkur</a></li>
           <li><a href="../cities/lahore.html">Pharma Jobs in Lahore</a></li>
           <li><a href="../cities/karachi.html">Pharma Jobs in Karachi</a></li>
+          <li><a href="../cities/toba-tek-singh.html">Pharma Jobs in Toba Tek Singh</a></li>
+          <li><a href="../cities/sargodha.html">Pharma Jobs in Sargodha</a></li>
           <li><a href="../expired-jobs.html">Expired Jobs</a></li>
           <li><a href="../guide/">Career Guide</a></li>
           <li><a href="../blog/">Blog</a></li>
@@ -923,7 +929,8 @@ def build_guide(pages):
 # Lahore 7, Karachi 5 active listings.
 CITIES = [("Faisalabad", "faisalabad"), ("Jhang", "jhang"),
           ("Sukkur", "sukkur"), ("Lahore", "lahore"),
-          ("Karachi", "karachi")]
+          ("Karachi", "karachi"), ("Toba Tek Singh", "toba-tek-singh"),
+          ("Sargodha", "sargodha")]
 
 CITY_NAV = """
   <nav class="navbar">
@@ -1062,6 +1069,16 @@ CITY_INTROS = {
         "Territories around Sukkur mean more travel than the Punjab cities. Satellite towns are part of the weekly route, and summer field work here needs planning around the heat. Companies value reps who already know the upper-Sindh belt and its chemist network.",
         "General and gynae segments hire most often in Sukkur. Experienced reps from this region are in short supply, so local candidates are worth more here than their CVs alone suggest. Openings appear on this board as managers share them, and they close fast when a territory has been empty for long.",
     ],
+    "toba-tek-singh": [
+        "Toba Tek Singh is a district city in central Punjab, between Faisalabad and Jhang. Farming drives the local economy, with cotton, wheat and sugarcane around the city. DHQ Hospital anchors the city's health services, with a busy private-practice sector alongside it.",
+        "Pharma territories here cover the city and nearby towns such as Gojra, Kamalia and Pirmahal. Most companies run a dedicated rep for the district, or cover it as part of a combined belt with Faisalabad or Jhang. General-segment products dominate the business.",
+        "Openings in Toba Tek Singh suit candidates who already live in the district. A rep who knows the city's doctors and chemists personally, and visits them with discipline, builds a stable business fast. When a vacancy opens here, it usually fills quickly.",
+    ],
+    "sargodha": [
+        "Sargodha is a large city in central Punjab, known across Pakistan for its citrus fruit, especially kinnow. It is a divisional headquarters, with a university, teaching hospitals and a busy cantonment area. The city anchors a wide farming belt, and its markets serve the whole district.",
+        "Pharma territories in Sargodha cover the city and nearby towns such as Bhalwal, Shahpur, Sillanwali and Kot Momin. DHQ Hospital and the city's private hospitals and clinics give the territory a solid prescription base. General and specialty segments both run teams here.",
+        "Companies hiring in Sargodha look for reps who know the district, not just the city. A rep who covers the satellite towns well, and keeps the chemist network stocked, builds a stable territory fast. Openings here suit local candidates who can start without relocating.",
+    ],
 }
 
 CITY_GUIDE_LINKS = {
@@ -1080,6 +1097,12 @@ CITY_GUIDE_LINKS = {
     "sukkur": ("become-medical-representative-pakistan",
                "guide to becoming a Medical Representative",
                "it explains the role, the qualifications and how hiring works"),
+    "toba-tek-singh": ("cv-tips-pharma-sales",
+                       "CV tips guide for pharma sales",
+                       "it shows how to write the one-page CV that gets shortlisted"),
+    "sargodha": ("mr-interview-questions-tips",
+                 "MR interview questions and tips guide",
+                 "it covers the questions managers actually ask and how to prepare"),
 }
 
 
