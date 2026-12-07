@@ -266,7 +266,7 @@
   },
   {
     "id": "job-24",
-    "timestamp": "2026-12-04T15:59:37+05:00",
+    "timestamp": "2026-12-07T16:03:29+05:00",
     "company": "Mass Pharma",
     "title": "PRODUCT SPECIALIST | DIABETES SPECIALTY GROUP",
     "location": "FAISALABAD",
@@ -1957,7 +1957,7 @@
   },
   {
     "id": "job-177",
-    "timestamp": "2026-11-25T16:00:29+05:00",
+    "timestamp": "2026-12-07T16:03:29+05:00",
     "company": "Shaigan Pharmaceutical",
     "title": "FE & STM",
     "location": "FAISALABAD",
@@ -3781,5 +3781,60 @@
     "contact": 923326543763,
     "featured": false,
     "applyLink": "https://wa.me/923326543763"
+  },
+  {
+    "id": "job-344",
+    "timestamp": "2026-12-07T16:03:29+05:00",
+    "company": "Ferozsons Laboratories Ltd.",
+    "title": "PSP (Uro Gyne Group)",
+    "location": "FAISALABAD",
+    "description": "Ferozsons Laboratories Ltd. requires a PSP for the Uro Gyne Group, based at Faisalabad. Areas: Gulistan Colony, Sargodha Road, Madina Town, Sangla, Shahkot. Male candidates only.\n\nRequirements: Minimum Graduation; minimum 1 year experience; maximum age 26 years; strong communication and interpersonal skills.\n\nOffers: Career Growth Opportunities; Company-Provided Motorbike; Wedding Allowance; Annual Leave Fare Assistance (LFA); Medical Coverage; Child Education Policy; Continuous Learning and Development Opportunities; Incentives.\n\nContact the Patient Support Manager on WhatsApp to apply.",
+    "contact": 923069200534,
+    "featured": false,
+    "applyLink": "https://wa.me/923069200534"
+  },
+  {
+    "id": "job-345",
+    "timestamp": "2026-12-07T16:03:29+05:00",
+    "company": "Genix Pharma",
+    "title": "TM / STM",
+    "location": "FAISALABAD",
+    "description": "Genix Pharma requires TM / STM, based at Faisalabad. Territory: Gulistan Colony, Sargodha Road, Allied Hospital, Mansoorabad.\n\nRequirements: Minimum Graduation; minimum 1 year experience.\n\nOffers: Attractive Salary; Learning Atmosphere; Fast Career Growth; Internal Promotions; Handsome Incentives; Medical Insurance; Bike Allowance.\n\nContact: Azam Hussain (ASM) — send your CV on WhatsApp to apply.",
+    "contact": 923360655495,
+    "featured": false,
+    "applyLink": "https://wa.me/923360655495"
+  },
+  {
+    "id": "job-346",
+    "timestamp": "2026-12-07T16:03:29+05:00",
+    "company": "Getz Pharmaceuticals",
+    "title": "Field Manager (FM)",
+    "location": "SUKKUR",
+    "description": "Getz Pharmaceuticals requires a Field Manager (FM) for the Hepatology Portfolio, based at Sukkur (Sukkur Region).\n\nRequirements: Graduation; minimum 1 year pharma sales experience.\n\nOffers: Attractive Salary; Monthly Incentives; Career Growth; Medical Facilities; International Tour on Achievement.\n\nContact: Muhammad Zeeshan (SM) — send your CV on WhatsApp to apply.",
+    "contact": 923429411817,
+    "featured": false,
+    "applyLink": "https://wa.me/923429411817"
+  },
+  {
+    "id": "job-347",
+    "timestamp": "2026-12-07T16:03:29+05:00",
+    "company": "Genix Pharmaceuticals",
+    "title": "TM / STM",
+    "location": "KHAIRPUR",
+    "description": "Genix Pharmaceuticals requires TM / STM, based at Khairpur (Khairpur Belt: Telmis, Depsit, Pitalo).\n\nRequirements: Graduation; minimum 1 year pharma sales experience.\n\nOffers: Attractive Salary; Monthly Zero Pack Incentives; Career Growth; Medical Facilities.\n\nContact: Muhammad Hashim Memon (ASM) — send your CV on WhatsApp to apply.",
+    "contact": 923183731004,
+    "featured": false,
+    "applyLink": "https://wa.me/923183731004"
+  },
+  {
+    "id": "job-348",
+    "timestamp": "2026-12-07T16:03:29+05:00",
+    "company": "Efroze Pharma",
+    "title": "Territory Manager (TM)",
+    "location": "JACOBABAD",
+    "description": "Efroze Pharma requires a Territory Manager (TM), based at Jacobabad. Walk-in interview — contact for the interview details.\n\nRequirements: Graduate; pharma sales experience in the Cardio & General Group; male candidate.\n\nOffers: Attractive Salary; Performance Incentives; Annual Increments; Internal Promotions; Career Growth.\n\nContact: Wajid Bhutto (DFM, Efroze Pharma Sukkur) on WhatsApp to apply.",
+    "contact": 923337162138,
+    "featured": false,
+    "applyLink": "https://wa.me/923337162138"
   }
 ]
