@@ -245,6 +245,7 @@ PAGE_TMPL = """<!DOCTYPE html>
         <li><a href="../guide/">Guide</a></li>
         <li><a href="../blog/">Blog</a></li>
         <li><a href="https://paktoolkit.top/cv-maker/" target="_blank" rel="noopener">CV Maker</a></li>
+        <li><a href="https://punctureshop.netlify.app/" target="_blank" rel="noopener">PunctureShop</a></li>
         <li><a class="nav-subscribe-btn" href="../#newsletter">Newsletter</a></li>
       </ul>
     </div>
@@ -616,6 +617,7 @@ GUIDE_NAV = """
         <li><a href="../guide/" aria-current="page">Guide</a></li>
         <li><a href="../blog/">Blog</a></li>
         <li><a href="https://paktoolkit.top/cv-maker/" target="_blank" rel="noopener">CV Maker</a></li>
+        <li><a href="https://punctureshop.netlify.app/" target="_blank" rel="noopener">PunctureShop</a></li>
         <li><a class="nav-subscribe-btn" href="../#newsletter">Newsletter</a></li>
       </ul>
     </div>
@@ -961,6 +963,7 @@ CITY_NAV = """
         <li><a href="../guide/">Guide</a></li>
         <li><a href="../blog/">Blog</a></li>
         <li><a href="https://paktoolkit.top/cv-maker/" target="_blank" rel="noopener">CV Maker</a></li>
+        <li><a href="https://punctureshop.netlify.app/" target="_blank" rel="noopener">PunctureShop</a></li>
         <li><a class="nav-subscribe-btn" href="../#newsletter">Newsletter</a></li>
       </ul>
     </div>
