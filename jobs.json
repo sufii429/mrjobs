@@ -266,7 +266,7 @@
   },
   {
     "id": "job-24",
-    "timestamp": "2026-12-07T16:03:29+05:00",
+    "timestamp": "2026-12-08T16:00:35+05:00",
     "company": "Mass Pharma",
     "title": "PRODUCT SPECIALIST | DIABETES SPECIALTY GROUP",
     "location": "FAISALABAD",
@@ -605,7 +605,7 @@
   },
   {
     "id": "job-54",
-    "timestamp": "2026-10-08",
+    "timestamp": "2026-12-08T16:00:35+05:00",
     "company": "Schazoo Zaka",
     "title": "MIO, SMIO, ADM",
     "location": "FAISALABAD",
@@ -1384,7 +1384,7 @@
   },
   {
     "id": "job-125",
-    "timestamp": "2026-10-22T16:02:49+05:00",
+    "timestamp": "2026-12-08T16:00:35+05:00",
     "company": "Highnoon",
     "title": "PS",
     "location": "JHANG",
@@ -1957,7 +1957,7 @@
   },
   {
     "id": "job-177",
-    "timestamp": "2026-12-07T16:03:29+05:00",
+    "timestamp": "2026-12-08T16:00:35+05:00",
     "company": "Shaigan Pharmaceutical",
     "title": "FE & STM",
     "location": "FAISALABAD",
@@ -2243,7 +2243,7 @@
   },
   {
     "id": "job-203",
-    "timestamp": "2026-11-27T16:05:42+05:00",
+    "timestamp": "2026-12-08T16:00:35+05:00",
     "company": "Genix Pharma",
     "title": "TM / STM",
     "location": "FAISALABAD",
@@ -2287,7 +2287,7 @@
   },
   {
     "id": "job-207",
-    "timestamp": "2026-11-23T15:58:52+05:00",
+    "timestamp": "2026-12-08T16:00:35+05:00",
     "company": "Global Pharmaceutical (Pvt.) Ltd.",
     "title": "SSPO",
     "location": "FAISALABAD",
@@ -2804,7 +2804,7 @@
   },
   {
     "id": "job-254",
-    "timestamp": "2026-11-21T16:02:54+05:00",
+    "timestamp": "2026-12-08T16:00:35+05:00",
     "company": "Dyson Research Laboratories (Pvt) Ltd",
     "title": "TM / STM / PS",
     "location": "LAHORE",
@@ -3101,7 +3101,7 @@
   },
   {
     "id": "job-281",
-    "timestamp": "2026-11-22T15:57:50+05:00",
+    "timestamp": "2026-12-08T16:00:35+05:00",
     "company": "Dyson Research Laboratories (Pvt) Ltd",
     "title": "TM / STM / PS",
     "location": "LAHORE",
@@ -3409,7 +3409,7 @@
   },
   {
     "id": "job-309",
-    "timestamp": "2026-12-05T16:04:25+05:00",
+    "timestamp": "2026-12-08T16:00:35+05:00",
     "company": "Genetics Pharmaceuticals",
     "title": "SPO / SSPO / SE",
     "location": "FAISALABAD",
@@ -3762,7 +3762,7 @@
   },
   {
     "id": "job-342",
-    "timestamp": "2026-12-06T15:59:42+05:00",
+    "timestamp": "2026-12-08T16:00:35+05:00",
     "company": "Pharmedic Laboratory (Pvt) Ltd.",
     "title": "SPO / Sr. SPO",
     "location": "FAISALABAD",
@@ -3836,5 +3836,60 @@
     "contact": 923337162138,
     "featured": false,
     "applyLink": "https://wa.me/923337162138"
+  },
+  {
+    "id": "job-349",
+    "timestamp": "2026-12-08T16:00:35+05:00",
+    "company": "Shaigan Pharma",
+    "title": "P.S",
+    "location": "SUKKUR",
+    "description": "Shaigan Pharma requires a P.S, based at Sukkur (Ghotki Belt, Peads Derma).\n\nRequirements: Minimum 6 months experience.\n\nOffers: Career Growth; Handsome Package; Learning Environment; Comprehensive Training.\n\nSend your CV on WhatsApp to apply.",
+    "contact": 923133411101,
+    "featured": false,
+    "applyLink": "https://wa.me/923133411101"
+  },
+  {
+    "id": "job-350",
+    "timestamp": "2026-12-08T16:00:35+05:00",
+    "company": "Dyson Research Laboratories",
+    "title": "T.M (Purple Group)",
+    "location": "SUKKUR",
+    "description": "Dyson Research Laboratories requires a T.M for the Purple Group, based at Sukkur City (Khairpur belt).\n\nRequirements: Graduate (B.Sc / B.Com).\n\nOffers: Attractive Salary; Monthly Incentive; Health Insurance; Learning Environment; Internal Promotions.\n\nContact: Manager Dyson Pharma — send your CV on WhatsApp to apply.",
+    "contact": 923313198698,
+    "featured": false,
+    "applyLink": "https://wa.me/923313198698"
+  },
+  {
+    "id": "job-351",
+    "timestamp": "2026-12-08T16:00:35+05:00",
+    "company": "Rifa Life Sciences",
+    "title": "M.I.O",
+    "location": "SUKKUR",
+    "description": "Rifa Life Sciences requires an M.I.O for the Specialist Ortho Group, based at Sukkur.\n\nRequirements: Graduate; minimum 6 months experience.\n\nOffers: Attractive Salary; Yearly 2 Increments; 0-Pack Incentive; Internal Promotions; Career Growth; Friendly & Learning Environment.\n\nSend your CV on WhatsApp to apply.",
+    "contact": 923123331855,
+    "featured": false,
+    "applyLink": "https://wa.me/923123331855"
+  },
+  {
+    "id": "job-352",
+    "timestamp": "2026-12-08T16:00:35+05:00",
+    "company": "Barrett Hodgson Pharma",
+    "title": "MSO",
+    "location": "SUKKUR",
+    "description": "Barrett Hodgson Pharma requires an MSO for the Cardio + Diabetic groups, based at Sukkur.\n\nRequirements: Maximum age 30 years; B.A / B.Sc; 1 to 2 years experience; good personality and communication skills.\n\nOffers: Excellent Working Atmosphere; Outstanding Gross; Excellent Monthly Incentive Policy; Bike Policy after Confirmation; Provident Fund; Internal Promotions; Annual Bonus.\n\nContact: AM Muhammad Danish — send your CV on WhatsApp to apply.",
+    "contact": 923222206900,
+    "featured": false,
+    "applyLink": "https://wa.me/923222206900"
+  },
+  {
+    "id": "job-353",
+    "timestamp": "2026-12-08T16:00:35+05:00",
+    "company": "Hilton Pharma",
+    "title": "TM (Methycobal Group)",
+    "location": "SUKKUR",
+    "description": "Hilton Pharma requires a TM for the Methycobal Group, based at Sukkur.\n\nRequirements: Graduate; experienced candidates only (fresh candidates not eligible); age limit 28 years; good relations with doctors; communication skills; territory knowledge.\n\nOffers: Career Growth; Internal Promotions; Handsome / Highest Salary Package; Quarterly Zero Pack Incentive; Learning Opportunities; Family Health Insurance; Profit Share; Eid Bonus.\n\nSend your CV on WhatsApp to apply.",
+    "contact": 923132914950,
+    "featured": false,
+    "applyLink": "https://wa.me/923132914950"
   }
 ]
