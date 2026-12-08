@@ -580,6 +580,7 @@ def minimal_sitemap():
         (SITE_URL + "/cities/toba-tek-singh.html", None, "daily", "0.9"),
         (SITE_URL + "/cities/sargodha.html", None, "daily", "0.9"),
         (SITE_URL + "/roles/medical-sales-jobs.html", None, "daily", "0.9"),
+        (SITE_URL + "/roles/territory-manager-jobs.html", None, "daily", "0.9"),
         (SITE_URL + "/about.html", None, "monthly", "0.5"),
         (SITE_URL + "/privacy.html", None, "monthly", "0.3"),
         (SITE_URL + "/cookie-policy.html", None, "monthly", "0.3"),
@@ -1178,12 +1179,14 @@ def guides_block():
 
 def roles_block():
     """Browse by role: the medical sales jobs hub page (SEO Ranking
-    Watch Faisla 1, 2026-12-05). One link now; more roles later."""
+    Watch Faisla 1, 2026-12-05) and the territory manager jobs hub
+    page (added 2026-12-08)."""
     return ('    <div class="guide-card">\n'
             '      <h2>Browse by role</h2>\n'
             '      <p>Looking for a specific role? See '
-            '<a href="../roles/medical-sales-jobs.html">medical sales jobs in Pakistan</a>, '
-            'with live medical sales openings across all cities.</p>\n'
+            '<a href="../roles/medical-sales-jobs.html">medical sales jobs in Pakistan</a> '
+            'and <a href="../roles/territory-manager-jobs.html">territory manager jobs in Pakistan</a>, '
+            'with live openings across all cities.</p>\n'
             '    </div>')
 
 
@@ -1314,6 +1317,13 @@ ROLE_INTRO = [
     "Below are the {n} live medical sales openings on MrJobs. Each card shows the company, the city and how to apply. Apply directly with a single WhatsApp click, free for job seekers.",
 ]
 
+TM_ROLE_INTRO = [
+    "A Territory Manager (TM) runs a defined sales territory for a pharmaceutical company. Companies also advertise the same seat as Senior Territory Manager (STM), Territory Sales Manager (TSM) or Territory Business Manager (TBM). STM is the senior grade of the same role. The TM visits doctors, hospitals and chemists across the territory, presents the company's products and delivers the monthly target for that area.",
+    "Most TM openings ask for a graduate degree and one to three years of pharma field experience, often in the same territory or therapy area. Companies prefer candidates who already know the doctors and chemists of the area.",
+    "Pay is usually a salary package with monthly incentives, and many listings add annual increments, provident fund and internal promotion paths. A TM seat is the normal step up from a medical representative or SPO role.",
+    "Below are the {n} live territory manager openings on MrJobs. Each card shows the company, the city and how to apply. Apply directly with a single WhatsApp click, free for job seekers.",
+]
+
 ROLE_PAGE_TMPL = """<!DOCTYPE html>
 <html lang="en">
 <head>
@@ -1356,7 +1366,7 @@ ROLE_PAGE_TMPL = """<!DOCTYPE html>
     <div class="city-jobs">
 {job_rows}
     </div>
-    <p class="city-more">Looking for other roles? <a href="../all-jobs.html">Browse all jobs across Pakistan</a>.</p>
+    <p class="city-more">Looking for other roles? See {other_role_link} or <a href="../all-jobs.html">browse all jobs across Pakistan</a>.</p>
 {guides_block}
 {role_cities_block}
   </main>
@@ -1379,12 +1389,10 @@ def role_cities_block():
             '    </div>' % links)
 
 
-def build_role_page(role_jobs):
-    canonical = SITE_URL + "/roles/medical-sales-jobs.html"
-    og_title = "Medical Sales Jobs in Pakistan \u2013 MrJobs"
-    meta_desc = ("Live medical sales jobs in Pakistan: openings at top "
-                 "pharma companies, with the role, requirements and how to "
-                 "apply. Updated daily on MrJobs.")
+def build_role_page(role_jobs, cfg):
+    canonical = SITE_URL + "/" + cfg["path"]
+    og_title = cfg["og_title"]
+    meta_desc = cfg["meta_desc"]
     today = date.today()
 
     rows = []
@@ -1405,7 +1413,7 @@ def build_role_page(role_jobs):
                % esc(posted.strftime("%d %b %Y")) if posted else "")
             + "</div>")
     if not rows:
-        rows.append('      <div class="state"><p>No open medical sales positions right now, check back soon.</p></div>')
+        rows.append('      <div class="state"><p>%s</p></div>' % esc(cfg["empty_text"]))
 
     items = []
     for i, job in enumerate(role_jobs, 1):
@@ -1426,18 +1434,19 @@ def build_role_page(role_jobs):
 
     intro = "\n    ".join(
         '<p class="city-intro">%s</p>' % esc(p.format(n=len(role_jobs)))
-        for p in ROLE_INTRO)
+        for p in cfg["intro"])
 
     return ROLE_PAGE_TMPL.format(
         ga_snippet=HEAD_SNIPPETS,
-        page_title=esc("Medical Sales Jobs in Pakistan | MrJobs"),
+        page_title=esc(cfg["page_title"]),
         meta_desc=esc(meta_desc),
         canonical=esc(canonical),
         og_title=esc(og_title),
         json_ld=json_ld,
         c_nav=CITY_NAV,
-        h1=esc("Medical Sales Jobs in Pakistan"),
+        h1=esc(cfg["h1"]),
         intro_block=intro,
+        other_role_link=cfg["other_role_link"],
         job_rows="\n".join(rows),
         guides_block=guides_block(),
         role_cities_block=role_cities_block(),
@@ -1479,23 +1488,80 @@ def is_medical_sales_job(job):
     return bool(ROLE_TITLE_RE.search(str(job.get("title", ""))))
 
 
+# Territory manager role set (2026-12-08): TM, STM, ETM, TSM and TBM
+# are the territory-grade titles; TSO (Territory Sales Officer) is a
+# junior field grade and stays out. Verified against the live board
+# on 2026-12-08: 51 active listings.
+TM_TITLE_RE = re.compile(r"""
+    \b(TM|STM|ETM|TSM|TBM)\b
+    |territory\s+(manager|executive|business\s+manager)
+    |senior\s+territory
+    """, re.IGNORECASE | re.VERBOSE)
+
+
+def is_territory_manager_job(job):
+    """True when the listing's title is a territory-grade role."""
+    return bool(TM_TITLE_RE.search(str(job.get("title", ""))))
+
+
+ROLE_PAGES = [
+    {
+        "path": "roles/medical-sales-jobs.html",
+        "page_title": "Medical Sales Jobs in Pakistan | MrJobs",
+        "og_title": "Medical Sales Jobs in Pakistan \u2013 MrJobs",
+        "meta_desc": ("Live medical sales jobs in Pakistan: openings at top "
+                      "pharma companies, with the role, requirements and how to "
+                      "apply. Updated daily on MrJobs."),
+        "h1": "Medical Sales Jobs in Pakistan",
+        "intro": ROLE_INTRO,
+        "empty_text": ("No open medical sales positions right now, "
+                       "check back soon."),
+        "other_role_link": ('<a href="../roles/territory-manager-jobs.html">'
+                            'territory manager jobs in Pakistan</a>'),
+        "match": is_medical_sales_job,
+        "label": "medical-sales-jobs",
+    },
+    {
+        "path": "roles/territory-manager-jobs.html",
+        "page_title": "Territory Manager Jobs in Pakistan | MrJobs",
+        "og_title": "Territory Manager Jobs in Pakistan \u2013 MrJobs",
+        "meta_desc": ("Live territory manager jobs in Pakistan: TM, STM and "
+                      "territory sales manager openings at pharma companies, "
+                      "with requirements and how to apply. Updated daily on "
+                      "MrJobs."),
+        "h1": "Territory Manager Jobs in Pakistan",
+        "intro": TM_ROLE_INTRO,
+        "empty_text": ("No open territory manager positions right now, "
+                       "check back soon."),
+        "other_role_link": ('<a href="../roles/medical-sales-jobs.html">'
+                            'medical sales jobs in Pakistan</a>'),
+        "match": is_territory_manager_job,
+        "label": "territory-manager-jobs",
+    },
+]
+
+
 def build_roles(active_jobs, pages):
-    """Write roles/medical-sales-jobs.html listing live medical sales
-    jobs (the whole field-sales niche); append the URL to the sitemap
-    (SEO Ranking Watch Faisla 1, 2026-12-05; widened 2026-12-05)."""
-    role_jobs = [j for j in active_jobs if is_medical_sales_job(j)]
-    role_jobs.sort(key=lambda j: str(j.get("timestamp", "")), reverse=True)
+    """Write the role hub pages (roles/medical-sales-jobs.html and
+    roles/territory-manager-jobs.html) listing their live jobs; append
+    the URLs to the sitemap (SEO Ranking Watch Faisla 1, 2026-12-05;
+    territory manager page added 2026-12-08)."""
     out = os.path.join(ROOT, "roles")
     os.makedirs(out, exist_ok=True)
-    try:
-        page_html = build_role_page(role_jobs)
-    except Exception as e:  # noqa: BLE001
-        print("  warn: role page failed: %s" % e, file=sys.stderr)
-        return
-    write_page("roles/medical-sales-jobs.html", page_html)
-    pages.append((SITE_URL + "/roles/medical-sales-jobs.html",
-                  date.today().isoformat(), "daily", "0.9"))
-    print("  role: medical-sales-jobs, %d jobs" % len(role_jobs))
+    for cfg in ROLE_PAGES:
+        role_jobs = [j for j in active_jobs if cfg["match"](j)]
+        role_jobs.sort(key=lambda j: str(j.get("timestamp", "")),
+                       reverse=True)
+        try:
+            page_html = build_role_page(role_jobs, cfg)
+        except Exception as e:  # noqa: BLE001
+            print("  warn: role page failed %s: %s" % (cfg["label"], e),
+                  file=sys.stderr)
+            continue
+        write_page(cfg["path"], page_html)
+        pages.append((SITE_URL + "/" + cfg["path"],
+                      date.today().isoformat(), "daily", "0.9"))
+        print("  role: %s, %d jobs" % (cfg["label"], len(role_jobs)))
 
 
 
