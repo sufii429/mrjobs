@@ -1070,11 +1070,13 @@ CITY_INTROS = {
         "Faisalabad is Pakistan's textile hub and one of the strongest pharma territories in Punjab. Allied Hospital, DHQ Hospital and the Punjab Medical College belt anchor the city's prescription base. Satiana Road, Madina Town and the main bazaar clusters carry dense networks of private clinics and chemists.",
         "Most national companies run full teams here across general, gynae and specialty segments. Territories are usually compact. A rep covers set clinic belts, not the whole city, so call quality matters more than travel.",
         "Faisalabad is also where MrJobs began. It is still the busiest city on this board, and new listings appear here in almost every daily batch. If one territory closes, another usually opens within days. Experienced local reps are rarely out of options for long.",
+        "Most openings on this page are medical representative jobs with national pharmaceutical companies, advertised as TM, MSO, SPO and MIO seats. Pharmaceutical jobs in Faisalabad usually ask for a graduate degree and, for the better territories, one to three years of local field experience. Fresh graduates do get trainee seats here when a team expands.",
     ],
     "jhang": [
         "Jhang is a compact but active pharma territory in central Punjab. DHQ Hospital anchors it, and a busy private-practice sector spreads across the city and its satellite towns. Most companies cover Jhang with a dedicated rep, or as part of a combined belt with nearby areas such as Shorkot and Ahmad Pur Sial.",
         "General-segment products dominate here, and relationships matter more than portfolio size. A rep who knows the city's consultants, GPs and chemists personally, and visits them with discipline, builds a stable business fast.",
         "Teams here are small, so Jhang openings often suit candidates who already live in the district. Companies rarely move a rep here for a single-territory seat. When a Jhang vacancy opens, it fills quickly. Local candidates with their documents ready hear about it first, through this board and the vacancy groups.",
+        "Nearly every opening here is a medical representative job with a pharmaceutical company, advertised as TM, MSO, SPO or MIO depending on the company's grading. Pharma jobs in Jhang usually go to graduates who live in the district; experience in the same territory counts more than a long CV.",
     ],
     "sukkur": [
         "Sukkur is the pharma hub of upper Sindh. It serves a wide belt that runs toward Larkana, Khairpur and Jacobabad. Ghulam Muhammad Mahar Medical College and the city's teaching and private hospitals anchor the territory. Most national companies run at least a small team here.",
@@ -1314,7 +1316,7 @@ def build_cities(active_jobs, pages):
 
 
 ROLE_INTRO = [
-    "A medical sales rep for a pharmaceutical company is known by many names. Companies call the same job Medical Representative, Medical Sales Officer (MSO), Territory Manager (TM), Sales Promotion Officer (SPO), Senior Sales Promotion Officer (SSPO), Medical Information Officer (MIO) or Sales Officer. SPO and SSPO differ only in seniority. The rep visits doctors, clinics and chemists in an assigned territory every day. The work is to present the company's medicines, take orders and meet monthly sales targets.",
+    "A medical sales rep for a pharmaceutical company is known by many names. Companies call the same job Medical Representative, Medical Sales Officer (MSO), Territory Manager (TM), Sales Promotion Officer (SPO), Senior Sales Promotion Officer (SSPO), Medical Information Officer (MIO) or Sales Officer. SPO and SSPO differ only in seniority. The rep visits doctors, clinics and chemists in an assigned territory every day. The work is to present the company's medicines, take orders and meet monthly sales targets. Job seekers search for this same work as medical representative jobs, medical rep jobs and pharma field jobs. The name changes from company to company; the field work does not.",
     "Many openings ask for graduation, and BSc graduates are preferred for some seats. Many listings ask for six months to two years of pharma sales experience. Some seats welcome fresh candidates too.",
     "Pay is usually described as a salary package plus incentives. A few listings state a starting figure. Monthly incentives, annual bonuses and provident fund appear in many listings. Pay varies by company, territory and experience.",
     "Below are the {n} live medical sales openings on MrJobs. Each card shows the company, the city and how to apply. Apply directly with a single WhatsApp click, free for job seekers.",
@@ -1512,9 +1514,10 @@ ROLE_PAGES = [
         "path": "roles/medical-sales-jobs.html",
         "page_title": "Medical Sales Jobs in Pakistan | MrJobs",
         "og_title": "Medical Sales Jobs in Pakistan \u2013 MrJobs",
-        "meta_desc": ("Live medical sales jobs in Pakistan: openings at top "
-                      "pharma companies, with the role, requirements and how to "
-                      "apply. Updated daily on MrJobs."),
+        "meta_desc": ("Live medical sales jobs and medical representative "
+                      "jobs in Pakistan: openings at top pharma companies, "
+                      "with the role, requirements and how to apply. "
+                      "Updated daily on MrJobs."),
         "h1": "Medical Sales Jobs in Pakistan",
         "intro": ROLE_INTRO,
         "empty_text": ("No open medical sales positions right now, "
