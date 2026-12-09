@@ -266,7 +266,7 @@
   },
   {
     "id": "job-24",
-    "timestamp": "2026-12-08T16:00:35+05:00",
+    "timestamp": "2026-12-09T16:09:44+05:00",
     "company": "Mass Pharma",
     "title": "PRODUCT SPECIALIST | DIABETES SPECIALTY GROUP",
     "location": "FAISALABAD",
@@ -605,7 +605,7 @@
   },
   {
     "id": "job-54",
-    "timestamp": "2026-12-08T16:00:35+05:00",
+    "timestamp": "2026-12-09T16:09:44+05:00",
     "company": "Schazoo Zaka",
     "title": "MIO, SMIO, ADM",
     "location": "FAISALABAD",
@@ -2243,7 +2243,7 @@
   },
   {
     "id": "job-203",
-    "timestamp": "2026-12-08T16:00:35+05:00",
+    "timestamp": "2026-12-09T16:09:44+05:00",
     "company": "Genix Pharma",
     "title": "TM / STM",
     "location": "FAISALABAD",
@@ -3376,7 +3376,7 @@
   },
   {
     "id": "job-306",
-    "timestamp": "2026-12-05T16:04:25+05:00",
+    "timestamp": "2026-12-09T16:09:44+05:00",
     "company": "Nabi Qasim Pharmaceutical",
     "title": "Product Specialist",
     "location": "FAISALABAD",
@@ -3891,5 +3891,60 @@
     "contact": 923132914950,
     "featured": false,
     "applyLink": "https://wa.me/923132914950"
+  },
+  {
+    "id": "job-354",
+    "timestamp": "2026-12-09T16:09:44+05:00",
+    "company": "Makkmans Pharmaceutical",
+    "title": "TM / STM (General and Gynae Group)",
+    "location": "JHANG",
+    "description": "Makkmans Pharmaceutical requires a TM / STM for the General and Gynae Group, based at Jhang. Female candidates only.\n\nRequirements: Graduate (BA / BSc); minimum 1 year experience.\n\nOffers: Attractive Salary Package; Internal Promotion; Annual Increments; Career Growth; Friendly & Learning Environment; Attractive Allowances.\n\nContact: ASM — send your CV on WhatsApp to apply.",
+    "contact": 923236773239,
+    "featured": false,
+    "applyLink": "https://wa.me/923236773239"
+  },
+  {
+    "id": "job-355",
+    "timestamp": "2026-12-09T16:09:44+05:00",
+    "company": "Standpharm Pvt Ltd",
+    "title": "MSO (General Group)",
+    "location": "FAISALABAD",
+    "description": "Standpharm Pvt Ltd requires an MSO for the General Group, based at Faisalabad (3 positions — expansion plan, urgently required).\n\nRequirements: Graduate (BSc, BA & B.Com); minimum 1 year experience.\n\nOffers: Handsome & Competitive Salary Package; Learning Environment; Internal Promotion; Quarterly Incentives; Health Insurance; Provident Fund & EOBI Facility.\n\nContact: Sajid Malik — send your CV on WhatsApp to apply. CV by email also accepted: sajid2482@gmail.com.",
+    "contact": 923236089288,
+    "featured": false,
+    "applyLink": "https://wa.me/923236089288"
+  },
+  {
+    "id": "job-356",
+    "timestamp": "2026-12-09T16:09:44+05:00",
+    "company": "Standpharm Pvt Ltd",
+    "title": "MSO (General Group)",
+    "location": "TOBA TEK SINGH",
+    "description": "Standpharm Pvt Ltd requires an MSO for the General Group, based at Toba Tek Singh (1 position — expansion plan, urgently required).\n\nRequirements: Graduate (BSc, BA & B.Com); minimum 1 year experience.\n\nOffers: Handsome & Competitive Salary Package; Learning Environment; Internal Promotion; Quarterly Incentives; Health Insurance; Provident Fund & EOBI Facility.\n\nContact: Sajid Malik — send your CV on WhatsApp to apply. CV by email also accepted: sajid2482@gmail.com.",
+    "contact": 923236089288,
+    "featured": false,
+    "applyLink": "https://wa.me/923236089288"
+  },
+  {
+    "id": "job-357",
+    "timestamp": "2026-12-09T16:09:44+05:00",
+    "company": "Standpharm Pvt Ltd",
+    "title": "MSO (General Group)",
+    "location": "JHANG",
+    "description": "Standpharm Pvt Ltd requires an MSO for the General Group, based at Jhang (1 position — expansion plan, urgently required).\n\nRequirements: Graduate (BSc, BA & B.Com); minimum 1 year experience.\n\nOffers: Handsome & Competitive Salary Package; Learning Environment; Internal Promotion; Quarterly Incentives; Health Insurance; Provident Fund & EOBI Facility.\n\nContact: Sajid Malik — send your CV on WhatsApp to apply. CV by email also accepted: sajid2482@gmail.com.",
+    "contact": 923236089288,
+    "featured": false,
+    "applyLink": "https://wa.me/923236089288"
+  },
+  {
+    "id": "job-358",
+    "timestamp": "2026-12-09T16:09:44+05:00",
+    "company": "Werrick Pharmaceuticals",
+    "title": "SPO (Cardio Team)",
+    "location": "FAISALABAD",
+    "description": "Werrick Pharmaceuticals requires an SPO for the Cardio Team, based at Faisalabad (Allied, Sargodha Road, Gulistan Colony, Millat Road, Mansoorabad, Out Station, Satiana, Tandlianwala, Jhumra). Products: Eziday / Co Eziday. Cardiology experience preferred.\n\nOffers: Handsome Salary Package; Additional 2L Petrol Daily; Daily Allowance; Professional Growth; Internal Promotion; Monthly Rewards; Annual Rewards.\n\nContact: Muhammad Irfan Kamboh — send your CV on WhatsApp to apply. Second number: 923397201954.",
+    "contact": 923027201954,
+    "featured": false,
+    "applyLink": "https://wa.me/923027201954"
   }
 ]
