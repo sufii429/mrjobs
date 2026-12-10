@@ -2243,7 +2243,7 @@
   },
   {
     "id": "job-203",
-    "timestamp": "2026-12-09T16:09:44+05:00",
+    "timestamp": "2026-12-10T15:59:29+05:00",
     "company": "Genix Pharma",
     "title": "TM / STM",
     "location": "FAISALABAD",
@@ -2903,7 +2903,7 @@
   },
   {
     "id": "job-263",
-    "timestamp": "2026-11-19T16:00:00+05:00",
+    "timestamp": "2026-12-10T15:59:29+05:00",
     "company": "Tabros Pharma",
     "title": "TM (Dermatology Group)",
     "location": "FAISALABAD",
@@ -3222,7 +3222,7 @@
   },
   {
     "id": "job-292",
-    "timestamp": "2026-12-04T15:59:37+05:00",
+    "timestamp": "2026-12-10T15:59:29+05:00",
     "company": "Qourum Pharma",
     "title": "Product Specialist (Gynae Specialty Group)",
     "location": "FAISALABAD",
@@ -3784,7 +3784,7 @@
   },
   {
     "id": "job-344",
-    "timestamp": "2026-12-07T16:03:29+05:00",
+    "timestamp": "2026-12-10T15:59:29+05:00",
     "company": "Ferozsons Laboratories Ltd.",
     "title": "PSP (Uro Gyne Group)",
     "location": "FAISALABAD",
@@ -3946,5 +3946,71 @@
     "contact": 923027201954,
     "featured": false,
     "applyLink": "https://wa.me/923027201954"
+  },
+  {
+    "id": "job-359",
+    "timestamp": "2026-12-10T15:59:29+05:00",
+    "company": "Refuah Innovation",
+    "title": "FE / AFM",
+    "location": "FAISALABAD",
+    "description": "Refuah Innovation requires an FE / AFM based at Faisalabad.\n\nRequirements: Minimum graduation; age less than 30 years; 1 to 2 years of nutraceutical experience.\n\nOffers: Handsome Gross Salary; Zero Pack Incentive; Annual Increments; Medical; Learning & Good Environment.\n\nSend your CV on WhatsApp to apply. Second contact number: 923708712503.",
+    "contact": 923125525241,
+    "featured": false,
+    "applyLink": "https://wa.me/923125525241"
+  },
+  {
+    "id": "job-360",
+    "timestamp": "2026-12-10T15:59:29+05:00",
+    "company": "confidential",
+    "title": "District Sales Manager (DSM)",
+    "location": "FAISALABAD",
+    "description": "A fast growing pharmaceutical company requires a District Sales Manager (DSM) based at Faisalabad. The employer has not disclosed the company name in this advertisement, so this listing is shown as Confidential, the hiring manager will share company details with shortlisted candidates.\n\nRequirements: Graduation; DSM experience in the Faisalabad territory.\n\nOffers: Handsome Salary Package; Friendly Working Environment; Internal Promotion; Learning Environment; Provident Fund & Medical Insurance; Monthly Incentive.\n\nContact: Mr Iftikhar Alam (Regional Sales Manager) - send your CV on WhatsApp to apply.",
+    "contact": 923111509371,
+    "featured": false,
+    "applyLink": "https://wa.me/923111509371"
+  },
+  {
+    "id": "job-361",
+    "timestamp": "2026-12-10T15:59:29+05:00",
+    "company": "confidential",
+    "title": "ASM / Senior ASM",
+    "location": "MULTAN",
+    "description": "A fast growing national company with multinational brands requires an ASM / Senior ASM based at Multan. Region: Multan, Khanewal, D G Khan, Layyah. The employer has not disclosed the company name in this advertisement, so this listing is shown as Confidential, the hiring manager will share company details with shortlisted candidates.\n\nRequirements: Dermatology experience; minimum 2 years of experience in the relevant position.\n\nOffers: Attractive Salary; Monthly & Quarter Incentive; Annual Increment; Internal Promotion; Car Policy; Learning Environment; International Tour.\n\nSend your CV on WhatsApp to apply.",
+    "contact": 923037771580,
+    "featured": false,
+    "applyLink": "https://wa.me/923037771580"
+  },
+  {
+    "id": "job-362",
+    "timestamp": "2026-12-10T15:59:29+05:00",
+    "company": "Bosch Pharma",
+    "title": "Area Sales Manager (Calamox Tablet Group)",
+    "location": "SARGODHA",
+    "description": "Bosch Pharma requires an Area Sales Manager for the Calamox Tablet Group, based at Sargodha.\n\nRequirements: Graduate; minimum 2 years of antibiotics experience as an ASM.\n\nOffers: Attractive Salary Packages; Monthly Incentives; Learning & Growing Environment; Internal Promotion; Annual Bonuses & Profit Share.\n\nContact: Touqeer Muhammad (SM) - send your CV on WhatsApp to apply.",
+    "contact": 923156661500,
+    "featured": false,
+    "applyLink": "https://wa.me/923156661500"
+  },
+  {
+    "id": "job-363",
+    "timestamp": "2026-12-10T15:59:29+05:00",
+    "company": "Filix Pharmaceuticals",
+    "title": "DSM (Dermatology Group)",
+    "location": "LAHORE",
+    "description": "Filix Pharmaceuticals requires a DSM for the Dermatology Group, based at Lahore.\n\nRequirements: B.A, B.Sc, B.Com (or equivalent); 1 to 2 years of relevant experience (Dermatology Group).\n\nOffers: Handsome Salary Package; Attractive Incentives; Internal Promotion; Friendly & Learning Environment.\n\nContact: Asif Khokhar (BDM) - send your CV on WhatsApp to apply.",
+    "contact": 923444477637,
+    "featured": false,
+    "applyLink": "https://wa.me/923444477637"
+  },
+  {
+    "id": "job-364",
+    "timestamp": "2026-12-10T15:59:29+05:00",
+    "company": "Hoechst Pakistan",
+    "title": "Pharma Associate (Cardio Group)",
+    "location": "FAISALABAD",
+    "description": "Hoechst Pakistan (formerly Sanofi) invites applications for Pharma Associate positions in its new Cardio Group launch at Faisalabad. 3 positions are available.\n\nRequirements: Bachelor's degree (preferably science / Pharmacy / life sciences); relevant pharmaceutical sales experience; strong communication, presentation & interpersonal skills; target oriented and self-motivated.\n\nOffers: Competitive Salary & Attractive Incentive; Training and Learning Opportunity; Professional Growth and Career Development; Bike Loan Policy.\n\nHow to apply: Email your CV to atif.hayat@hoechst.com.pk. WhatsApp / Contact: 923317450703. CV drop on WhatsApp: 923017450703.\n\nLAST DATE TO APPLY: 15 December 2026.",
+    "contact": "atif.hayat@hoechst.com.pk",
+    "featured": false,
+    "applyLink": "mailto:atif.hayat@hoechst.com.pk"
   }
 ]
