@@ -1164,7 +1164,7 @@
   },
   {
     "id": "job-105",
-    "timestamp": "2026-11-18T16:00:00+05:00",
+    "timestamp": "2026-12-11T16:03:19+05:00",
     "company": "Continental Pharmaceutical",
     "title": "TM",
     "location": "FAISALABAD",
@@ -1935,7 +1935,7 @@
   },
   {
     "id": "job-175",
-    "timestamp": "2026-11-22T15:57:50+05:00",
+    "timestamp": "2026-12-11T16:03:19+05:00",
     "company": "Martin Dow Marker",
     "title": "Medical Information Executive (MIE)",
     "location": "FAISALABAD",
@@ -2958,7 +2958,7 @@
   },
   {
     "id": "job-268",
-    "timestamp": "2026-12-02T15:58:59+05:00",
+    "timestamp": "2026-12-11T16:03:19+05:00",
     "company": "Highnoon Laboratories",
     "title": "TM",
     "location": "FAISALABAD",
@@ -3211,7 +3211,7 @@
   },
   {
     "id": "job-291",
-    "timestamp": "2026-11-24T16:06:45+05:00",
+    "timestamp": "2026-12-11T16:03:19+05:00",
     "company": "Scilife Pharma",
     "title": "Medical Representative (S.I.M)",
     "location": "FAISALABAD",
@@ -3365,7 +3365,7 @@
   },
   {
     "id": "job-305",
-    "timestamp": "2026-11-27T16:05:42+05:00",
+    "timestamp": "2026-12-11T16:03:19+05:00",
     "company": "Continental Pharma Belgium",
     "title": "TM / STM",
     "location": "FAISALABAD",
@@ -4012,5 +4012,60 @@
     "contact": "atif.hayat@hoechst.com.pk",
     "featured": false,
     "applyLink": "mailto:atif.hayat@hoechst.com.pk"
+  },
+  {
+    "id": "job-365",
+    "timestamp": "2026-12-11T16:03:19+05:00",
+    "company": "AGP Limited",
+    "title": "Regional Sales Manager (Peads Group)",
+    "location": "RAHIM YAR KHAN",
+    "description": "AGP Limited requires a Regional Sales Manager for the Peads Group, based at Rahim Yar Khan.\n\nOffers: Competitive Salary Package; Vehicle Policy; Provident Fund; Comprehensive Insurance; Lucrative Incentives.\n\nContact: Syed Al-Raza Gillani (Sales Manager, AGP) - send your CV on WhatsApp to apply.",
+    "contact": 923218790403,
+    "featured": false,
+    "applyLink": "https://wa.me/923218790403"
+  },
+  {
+    "id": "job-366",
+    "timestamp": "2026-12-11T16:03:19+05:00",
+    "company": "confidential",
+    "title": "First-Line Manager",
+    "location": "LAHORE",
+    "description": "A pharmaceutical company requires a First-Line Manager based at Lahore. The employer has not disclosed the company name in this advertisement, so this listing is shown as Confidential, the hiring manager will share company details with shortlisted candidates.\n\nRequirements: Strong field footwork; customer relationships; business growth mindset; team management and coaching; target achievement and planning; integrity and ownership.\n\nSend your CV on WhatsApp to apply.",
+    "contact": 923018237187,
+    "featured": false,
+    "applyLink": "https://wa.me/923018237187"
+  },
+  {
+    "id": "job-367",
+    "timestamp": "2026-12-11T16:03:19+05:00",
+    "company": "confidential",
+    "title": "First-Line Manager",
+    "location": "FAISALABAD",
+    "description": "A pharmaceutical company requires a First-Line Manager based at Faisalabad. The employer has not disclosed the company name in this advertisement, so this listing is shown as Confidential, the hiring manager will share company details with shortlisted candidates.\n\nRequirements: Strong field footwork; customer relationships; business growth mindset; team management and coaching; target achievement and planning; integrity and ownership.\n\nSend your CV on WhatsApp to apply.",
+    "contact": 923018237187,
+    "featured": false,
+    "applyLink": "https://wa.me/923018237187"
+  },
+  {
+    "id": "job-368",
+    "timestamp": "2026-12-11T16:03:19+05:00",
+    "company": "confidential",
+    "title": "First-Line Manager",
+    "location": "MULTAN",
+    "description": "A pharmaceutical company requires a First-Line Manager based at Multan. The employer has not disclosed the company name in this advertisement, so this listing is shown as Confidential, the hiring manager will share company details with shortlisted candidates.\n\nRequirements: Strong field footwork; customer relationships; business growth mindset; team management and coaching; target achievement and planning; integrity and ownership.\n\nSend your CV on WhatsApp to apply.",
+    "contact": 923018237187,
+    "featured": false,
+    "applyLink": "https://wa.me/923018237187"
+  },
+  {
+    "id": "job-369",
+    "timestamp": "2026-12-11T16:03:19+05:00",
+    "company": "Shaigan Pharmaceutical",
+    "title": "TM / STM",
+    "location": "FAISALABAD",
+    "description": "Shaigan Pharmaceutical requires a TM / STM based at Faisalabad (Allied + AFT Hospital Territory, Leading Group Khyber1 - Cap Esso 40).\n\nRequirements: Minimum Graduation (BA, B.Com, BSc); 6 months to 1 year of experience (minimum).\n\nOffers: Friendly Working Environment; Monthly Incentives; Internal Promotion Opportunities; Health Insurance; Performance-Based Increments.\n\nContact: M. Farhan Ali (FRSM) - send your CV on WhatsApp to apply.",
+    "contact": 923237532277,
+    "featured": false,
+    "applyLink": "https://wa.me/923237532277"
   }
 ]
