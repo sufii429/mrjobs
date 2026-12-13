@@ -864,7 +864,7 @@
   },
   {
     "id": "job-77",
-    "timestamp": "2026-12-02T15:58:59+05:00",
+    "timestamp": "2026-12-13T15:56:37+05:00",
     "company": "Werrick Pharmaceuticals",
     "title": "Territory Manager (TM) | Neuro Psychiatry Group",
     "location": "FAISALABAD",
@@ -3938,7 +3938,7 @@
   },
   {
     "id": "job-358",
-    "timestamp": "2026-12-09T16:09:44+05:00",
+    "timestamp": "2026-12-13T15:56:37+05:00",
     "company": "Werrick Pharmaceuticals",
     "title": "SPO (Cardio Team)",
     "location": "FAISALABAD",
@@ -4122,5 +4122,60 @@
     "contact": 923120166354,
     "featured": false,
     "applyLink": "https://wa.me/923120166354"
+  },
+  {
+    "id": "job-375",
+    "timestamp": "2026-12-13T15:56:37+05:00",
+    "company": "IPRAM INTERNATIONAL PHARMACEUTICAL",
+    "title": "TM / STM / PS",
+    "location": "FAISALABAD",
+    "description": "IPRAM INTERNATIONAL PHARMACEUTICAL requires TM / STM / PS based at Faisalabad. Two seats: 1) Allied belt, 2) Satiana Road belt. Products: Ginbex & CAPCIDOL Ranges.\n\nRequirements: Graduate; minimum 1 year experience in a reputable organization; only shortlisted candidates will be contacted.\n\nOffers: Attractive Salary Package; Performance-Based Monthly Incentives; Friendly & Professional Working Environment.\n\nSend your CV on WhatsApp to apply.",
+    "contact": 923208144199,
+    "featured": false,
+    "applyLink": "https://wa.me/923208144199"
+  },
+  {
+    "id": "job-376",
+    "timestamp": "2026-12-13T15:56:37+05:00",
+    "company": "Curateh Pharmaceutical",
+    "title": "Senior ASM + ASM (General Group)",
+    "location": "LAHORE",
+    "description": "Curateh Pharmaceutical requires Senior ASM + ASM for its General Group, based at Lahore (territories: LGH, Jinnah, Sheikh Zaid).\n\nRequirements: Minimum 1 to 2 years experience in General group trade and promotion products; strong communication and interpersonal skills; strong relationships with healthcare professionals.\n\nOffers: Competitive Salary and Benefits; Supportive Work Environment; Career Growth and Development.\n\nContact: Sales Manager - send your CV on WhatsApp to apply.",
+    "contact": 923404681020,
+    "featured": false,
+    "applyLink": "https://wa.me/923404681020"
+  },
+  {
+    "id": "job-377",
+    "timestamp": "2026-12-13T15:56:37+05:00",
+    "company": "Curateh Pharmaceutical",
+    "title": "Senior ASM + ASM (General Group)",
+    "location": "KASUR",
+    "description": "Curateh Pharmaceutical requires Senior ASM + ASM for its General Group, based at Kasur.\n\nRequirements: Minimum 1 to 2 years experience in General group trade and promotion products; strong communication and interpersonal skills; strong relationships with healthcare professionals.\n\nOffers: Competitive Salary and Benefits; Supportive Work Environment; Career Growth and Development.\n\nContact: Sales Manager - send your CV on WhatsApp to apply.",
+    "contact": 923404681020,
+    "featured": false,
+    "applyLink": "https://wa.me/923404681020"
+  },
+  {
+    "id": "job-378",
+    "timestamp": "2026-12-13T15:56:37+05:00",
+    "company": "Continental Pharma Brussels Belgium",
+    "title": "Area Sales Manager (Ortho and Dentistry Group)",
+    "location": "SARGODHA",
+    "description": "Continental Pharma Brussels Belgium requires an Area Sales Manager for its Ortho and Dentistry Group, based at Sargodha, with responsibility for Sargodha, Jhang and Mianwali.\n\nRequirements: Graduate; minimum 2 years experience as RSM; strong customer pool in Ortho and Dentistry specialities.\n\nOffers: Attractive Salary Packages; Monthly Incentives; Learning & Growing Environment; Internal Promotion.\n\nSend your CV on WhatsApp to apply.",
+    "contact": 923159035747,
+    "featured": false,
+    "applyLink": "https://wa.me/923159035747"
+  },
+  {
+    "id": "job-379",
+    "timestamp": "2026-12-13T15:56:37+05:00",
+    "company": "Nutrifactor",
+    "title": "Zonal Sales Manager",
+    "location": "MULTAN",
+    "description": "Nutrifactor requires a Zonal Sales Manager based at Multan.\n\nRequirements: MBA / Pharm-D / BSc; 5 to 7 years experience in the Cardiometabolic Division; good relationships with Diabetic and Cardio associations; strong communication; age 30 to 35; grip on the cardiometabolic portfolio.\n\nOffers: Career Growth; Lucrative Package with Fringe Benefits.\n\nApply by email to sales.careers@nutrifactor.com with subject \"Zonal Sales Manager\".",
+    "contact": "sales.careers@nutrifactor.com",
+    "featured": false,
+    "applyLink": "mailto:sales.careers@nutrifactor.com"
   }
 ]
