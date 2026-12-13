@@ -298,7 +298,7 @@ PAGE_TMPL = """<!DOCTYPE html>
         </ul>
       </div>
     </div>
-    <div class="footer-bottom">&copy; {year} MrJobs &ndash; Connecting Job Seekers with Pakistan&rsquo;s Pharma Industry<br />Built with ❤️ by <a href="https://sufyanaura.netlify.app/" target="_blank" rel="noopener">Sufyan Aura</a> &middot; <a href="../privacy.html">Privacy</a> &middot; <a href="../cookie-policy.html">Cookie Policy</a> &middot; <a href="../terms.html">Terms &amp; Conditions</a> &middot; <a href="../contact.html">Contact</a></div>
+    <div class="footer-bottom">&copy; {year} MrJobs &ndash; Connecting Job Seekers with Pakistan&rsquo;s Pharma Industry<br />Built with ❤️ by <a href="https://sufyanaura.netlify.app/" target="_blank" rel="noopener">Sufyan Aura</a> &middot; A <a href="https://silsilk.com/" target="_blank" rel="noopener">SilSilk</a> project &middot; <a href="../privacy.html">Privacy</a> &middot; <a href="../cookie-policy.html">Cookie Policy</a> &middot; <a href="../terms.html">Terms &amp; Conditions</a> &middot; <a href="../contact.html">Contact</a></div>
   </footer>
   <script src="../assets/share-card.js?v=1"></script>
   <script src="../assets/cookie-consent.js?v=1"></script>
@@ -650,7 +650,7 @@ GUIDE_FOOTER = """
         </ul>
       </div>
     </div>
-    <div class="footer-bottom">&copy; {year} MrJobs &ndash; Connecting Job Seekers with Pakistan&rsquo;s Pharma Industry<br />Built with ❤️ by <a href="https://sufyanaura.netlify.app/" target="_blank" rel="noopener">Sufyan Aura</a> &middot; <a href="../privacy.html">Privacy</a> &middot; <a href="../cookie-policy.html">Cookie Policy</a> &middot; <a href="../terms.html">Terms &amp; Conditions</a> &middot; <a href="../contact.html">Contact</a></div>
+    <div class="footer-bottom">&copy; {year} MrJobs &ndash; Connecting Job Seekers with Pakistan&rsquo;s Pharma Industry<br />Built with ❤️ by <a href="https://sufyanaura.netlify.app/" target="_blank" rel="noopener">Sufyan Aura</a> &middot; A <a href="https://silsilk.com/" target="_blank" rel="noopener">SilSilk</a> project &middot; <a href="../privacy.html">Privacy</a> &middot; <a href="../cookie-policy.html">Cookie Policy</a> &middot; <a href="../terms.html">Terms &amp; Conditions</a> &middot; <a href="../contact.html">Contact</a></div>
   </footer>
   <script>
     document.getElementById('navToggle').addEventListener('click', function () {{
@@ -989,7 +989,7 @@ CITY_FOOTER = """
         </ul>
       </div>
     </div>
-    <div class="footer-bottom">&copy; {year} MrJobs &ndash; Connecting Job Seekers with Pakistan&rsquo;s Pharma Industry<br />Built with ❤️ by <a href="https://sufyanaura.netlify.app/" target="_blank" rel="noopener">Sufyan Aura</a> &middot; <a href="../privacy.html">Privacy</a> &middot; <a href="../cookie-policy.html">Cookie Policy</a> &middot; <a href="../terms.html">Terms &amp; Conditions</a> &middot; <a href="../contact.html">Contact</a></div>
+    <div class="footer-bottom">&copy; {year} MrJobs &ndash; Connecting Job Seekers with Pakistan&rsquo;s Pharma Industry<br />Built with ❤️ by <a href="https://sufyanaura.netlify.app/" target="_blank" rel="noopener">Sufyan Aura</a> &middot; A <a href="https://silsilk.com/" target="_blank" rel="noopener">SilSilk</a> project &middot; <a href="../privacy.html">Privacy</a> &middot; <a href="../cookie-policy.html">Cookie Policy</a> &middot; <a href="../terms.html">Terms &amp; Conditions</a> &middot; <a href="../contact.html">Contact</a></div>
   </footer>
   <script>
     document.getElementById('navToggle').addEventListener('click', function () {{
