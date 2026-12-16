@@ -718,7 +718,7 @@
   },
   {
     "id": "job-64",
-    "timestamp": "2026-10-13",
+    "timestamp": "2026-12-16T16:05:00+05:00",
     "company": "Macter International",
     "title": "PA, SPA & F.E (Gynae Portfolio)",
     "location": "FAISALABAD",
@@ -3784,7 +3784,7 @@
   },
   {
     "id": "job-344",
-    "timestamp": "2026-12-10T15:59:29+05:00",
+    "timestamp": "2026-12-16T16:05:00+05:00",
     "company": "Ferozsons Laboratories Ltd.",
     "title": "PSP (Uro Gyne Group)",
     "location": "FAISALABAD",
@@ -3905,7 +3905,7 @@
   },
   {
     "id": "job-355",
-    "timestamp": "2026-12-09T16:09:44+05:00",
+    "timestamp": "2026-12-16T16:05:00+05:00",
     "company": "Standpharm Pvt Ltd",
     "title": "MSO (General Group)",
     "location": "FAISALABAD",
@@ -4125,7 +4125,7 @@
   },
   {
     "id": "job-375",
-    "timestamp": "2026-12-15T15:58:24+05:00",
+    "timestamp": "2026-12-16T16:05:00+05:00",
     "company": "IPRAM INTERNATIONAL PHARMACEUTICAL",
     "title": "TM / STM / PS",
     "location": "FAISALABAD",
@@ -4287,5 +4287,60 @@
     "contact": "923337214822",
     "featured": false,
     "applyLink": "https://wa.me/923337214822"
+  },
+  {
+    "id": "job-390",
+    "timestamp": "2026-12-16T16:05:00+05:00",
+    "company": "Citi Pharma Limited",
+    "title": "Area Sales Manager",
+    "location": "LAHORE",
+    "description": "Citi Pharma Limited requires an Area Sales Manager based at Lahore.\n\nRequirements: Relevant field sales and area management experience; graduate preferred; own transport preferred; maximum age 35 years. Preference will be given to candidates residing in Lahore City and Cantt, especially Mozang, Ichra, Mall Road and Garhi Shahu.\n\nApply by email to recruitment@citipharma.com.pk.",
+    "contact": "recruitment@citipharma.com.pk",
+    "featured": false,
+    "applyLink": "mailto:recruitment@citipharma.com.pk"
+  },
+  {
+    "id": "job-391",
+    "timestamp": "2026-12-16T16:05:00+05:00",
+    "company": "Citi Pharma Limited",
+    "title": "Territory Sales Manager",
+    "location": "LAHORE",
+    "description": "Citi Pharma Limited requires a Territory Sales Manager based at Lahore.\n\nRequirements: Sales Manager or Territory Sales Executive experience preferred; B.Pharm and science graduates who are freshers can also apply; own bike or transport; maximum age 35 years. Preference will be given to candidates residing in Lahore City and Cantt, especially Mozang, Ichra, Mall Road and Garhi Shahu.\n\nApply by email to recruitment@citipharma.com.pk.",
+    "contact": "recruitment@citipharma.com.pk",
+    "featured": false,
+    "applyLink": "mailto:recruitment@citipharma.com.pk"
+  },
+  {
+    "id": "job-392",
+    "timestamp": "2026-12-16T16:05:00+05:00",
+    "company": "Allmed Solutions",
+    "title": "Executive - Imports (Coordination)",
+    "location": "KARACHI",
+    "description": "Allmed Solutions requires an Executive - Imports (Coordination) based at Karachi.\n\nRequirements: MBA or MPA with specialization in Supply Chain Management, or equivalent; fresh graduates or candidates with up to 1 year of relevant experience can apply. Analytical, coordination and organizational skills; MS Office, especially Excel; attention to detail.\n\nApply by email to talent@allmed.com.pk with subject \"Application - Executive Imports (Coordination)\".",
+    "contact": "talent@allmed.com.pk",
+    "featured": false,
+    "applyLink": "mailto:talent@allmed.com.pk"
+  },
+  {
+    "id": "job-393",
+    "timestamp": "2026-12-16T16:05:00+05:00",
+    "company": "Genetics Pharmaceuticals Ltd.",
+    "title": "Sales Manager (Gut & Brain Group)",
+    "location": "LAHORE",
+    "description": "Genetics Pharmaceuticals Ltd. requires a Sales Manager for the Gut & Brain Group, Centre-01, Lahore.\n\nRequirements: Graduate; young and energetic male candidate; good relationships in the Gastro and Neuro segments; territory knowledge; good PR with KOLs; minimum 1 year experience as a Sales Manager.\n\nOffers: Attractive Salary Package; Lucrative Incentives; Car Allowance and Car Policy; Good Working Environment; Internal Promotion; International Tour on Achievements.\n\nContact the Head of Sales on WhatsApp to apply.",
+    "contact": "923014505256",
+    "featured": false,
+    "applyLink": "https://wa.me/923014505256"
+  },
+  {
+    "id": "job-394",
+    "timestamp": "2026-12-16T16:05:00+05:00",
+    "company": "CCL Pharmaceuticals",
+    "title": "MIRO / SMIRO (Diabetes Division)",
+    "location": "FAISALABAD",
+    "description": "CCL Pharmaceuticals requires MIRO / SMIRO for its Diabetes Division, based at Faisalabad. Products: Lina, Linjardy, Linjardy MXR. Territories: DHQ Satyana Road, Madina Town, PC-1, PC-2, Jaranwala, Shahkot, Tandla.\n\nRequirements: Graduate (BA, BSc, BS); minimum 1 year experience.\n\nOffers: Attractive Salary Package; Internal Promotion; Annual Increments; Career Growth; Friendly & Learning Environment; International Tour; Monthly Incentives.\n\nContact: Ijaz Ali (SDSM) - send your CV on WhatsApp to apply.",
+    "contact": "923057678901",
+    "featured": false,
+    "applyLink": "https://wa.me/923057678901"
   }
 ]
