@@ -525,7 +525,7 @@
   },
   {
     "id": "job-47",
-    "timestamp": "2026-11-11T16:01:24+05:00",
+    "timestamp": "2026-12-17T16:06:00+05:00",
     "company": "Daneen Pharma Ltd.",
     "title": "MIO & SMIO",
     "location": "FAISALABAD",
@@ -718,7 +718,7 @@
   },
   {
     "id": "job-64",
-    "timestamp": "2026-12-16T16:05:00+05:00",
+    "timestamp": "2026-12-17T16:06:00+05:00",
     "company": "Macter International",
     "title": "PA, SPA & F.E (Gynae Portfolio)",
     "location": "FAISALABAD",
@@ -3266,7 +3266,7 @@
   },
   {
     "id": "job-296",
-    "timestamp": "2026-11-25T16:00:29+05:00",
+    "timestamp": "2026-12-17T16:06:00+05:00",
     "company": "Metier Brooks (Brookes Pharma)",
     "title": "SPO / SSPO",
     "location": "JHANG",
@@ -3762,7 +3762,7 @@
   },
   {
     "id": "job-342",
-    "timestamp": "2026-12-08T16:00:35+05:00",
+    "timestamp": "2026-12-17T16:06:00+05:00",
     "company": "Pharmedic Laboratory (Pvt) Ltd.",
     "title": "SPO / Sr. SPO",
     "location": "FAISALABAD",
@@ -4342,5 +4342,60 @@
     "contact": "923057678901",
     "featured": false,
     "applyLink": "https://wa.me/923057678901"
+  },
+  {
+    "id": "job-395",
+    "timestamp": "2026-12-17T16:06:00+05:00",
+    "company": "Medicronis Pharma",
+    "title": "Territory Manager",
+    "location": "FAISALABAD",
+    "description": "Medicronis Pharma (Lahore-based company) requires a Territory Manager based at Faisalabad.\n\nRequirements: Experienced candidates only; experience is mandatory.\n\nOffers: Attractive Salary Package; Monthly Incentives; Attractive Allowances; Friendly Working Environment; Annual Increments; Internal Promotions; Learning Environment; Medical Insurance on Confirmation.\n\nContact: Sakhawat Pasha (Senior ASM) - call 923216614274 or send your CV on WhatsApp 923119731350 to apply.",
+    "contact": "923216614274",
+    "featured": false,
+    "applyLink": "https://wa.me/923216614274"
+  },
+  {
+    "id": "job-396",
+    "timestamp": "2026-12-17T16:06:00+05:00",
+    "company": "Medisure Laboratories",
+    "title": "MIO",
+    "location": "FAISALABAD",
+    "description": "Medisure Laboratories requires an MIO based at Faisalabad. Areas: Gulistan Colony, GM Abad and Jinnah Colony. Male and female candidates can apply.\n\nRequirements: Graduate; 6 months experience.\n\nOffers: Internal Promotion; Career Growth; Learning & Good Environment; Better Monthly Incentive.\n\nContact: Send your CV on WhatsApp to apply.",
+    "contact": "923217855789",
+    "featured": false,
+    "applyLink": "https://wa.me/923217855789"
+  },
+  {
+    "id": "job-397",
+    "timestamp": "2026-12-17T16:06:00+05:00",
+    "company": "Getz Pharma (Pvt.) Ltd",
+    "title": "TM",
+    "location": "FAISALABAD",
+    "description": "Getz Pharma (Pvt.) Ltd requires a TM based at Faisalabad (Allied belt).\n\nRequirements: Graduate; 1 year experience; good communication and selling skills; territory knowledge.\n\nOffers: Attractive Salary Package; Monthly Incentive; Health Insurance Policy; Friendly & Learning Environment; Internal Promotion; Career Growth.\n\nContact: Ali Husnain (ASM) - send your CV on WhatsApp to apply.",
+    "contact": "923470030507",
+    "featured": false,
+    "applyLink": "https://wa.me/923470030507"
+  },
+  {
+    "id": "job-398",
+    "timestamp": "2026-12-17T16:06:00+05:00",
+    "company": "Pacific Pharma",
+    "title": "SPO / SSPO (General Group)",
+    "location": "TOBA TEK SINGH",
+    "description": "Pacific Pharma requires an SPO / SSPO for its General Group, based at Toba Tek Singh.\n\nRequirements: Graduation; maximum 1 year experience; good customer liaison, communication and selling skills.\n\nContact: Send your CV on WhatsApp to apply.",
+    "contact": "923057238613",
+    "featured": false,
+    "applyLink": "https://wa.me/923057238613"
+  },
+  {
+    "id": "job-399",
+    "timestamp": "2026-12-17T16:06:00+05:00",
+    "company": "Getz Pharma",
+    "title": "TM (Gastro Group)",
+    "location": "FAISALABAD",
+    "description": "Getz Pharma requires a TM for its Gastro Group, based at Faisalabad. Area: G.M Abad, Jinnah Colony.\n\nRequirements: Graduate (must); age maximum 27 years; minimum 1 year experience in a reputed company.\n\nOffers: Attractive Salary Package; Area Already on 100%; Monthly Incentive; Learning & Growing Environment; Career Growth; Internal Promotion; Profit Share; Yearly Bonus.\n\nContact: Sohail Sakhi (Sr-ASM) - send your CV on WhatsApp to apply.",
+    "contact": "923217664596",
+    "featured": false,
+    "applyLink": "https://wa.me/923217664596"
   }
 ]
