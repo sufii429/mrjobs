@@ -1653,11 +1653,10 @@ def board_card_html(job, idx):
                  '<i class="fas fa-map-marker-alt"></i>'
                  "<span>%s</span>%s</div>" % (esc(job.get("location", "")),
                  urdu_city_span(job.get("location", ""))))
-    parts.append('<div class="job-meta">'
-                 '<i class="fas fa-money-bill-wave"></i>'
-                 "<span>%s</span></div>"
-                 % esc(job.get("salary") or
-                       "Competitive Salary + Incentives"))
+    if (job.get("salary") or "").strip():
+        parts.append('<div class="job-meta">'
+                     '<i class="fas fa-money-bill-wave"></i>'
+                     "<span>%s</span></div>" % esc(job["salary"]))
     if posted:
         # JS fmtDate (en-PK) style: unpadded day, e.g. "6 Oct 2026"
         posted_str = "%d %s %d" % (posted.day, posted.strftime("%b"),

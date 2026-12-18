@@ -237,8 +237,10 @@
       '<div class="job-meta"><i class="fas fa-building"></i><span>' + escapeHtml(job.company) + '</span></div>' +
       (job._top20 ? '<div class="job-meta topco"><i class="fas fa-award"></i><span>Top 20 Pharma Company</span></div>' : '') +
       '<div class="job-meta"><i class="fas fa-map-marker-alt"></i><span>' + escapeHtml(job.location) + '</span>' + cityUrduSpan(job.location) + '</div>' +
-      '<div class="job-meta"><i class="fas fa-money-bill-wave"></i><span>' +
-        escapeHtml(job.salary || "Competitive Salary + Incentives") + '</span></div>' +
+      (job.salary
+        ? '<div class="job-meta"><i class="fas fa-money-bill-wave"></i><span>' +
+          escapeHtml(job.salary) + '</span></div>'
+        : '') +
       (posted
         ? '<div class="job-meta"><i class="far fa-calendar-alt"></i><span>Posted ' + escapeHtml(posted) +
           (ARCHIVE_MODE ? ' &middot; ' + Math.floor(daysSince(job.timestamp)) + ' days ago' : '') + '</span></div>'

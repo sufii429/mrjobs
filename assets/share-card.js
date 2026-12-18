@@ -2,8 +2,8 @@
    Renders the approved share-card design (mockup variant 1, 2026-10-19) on a
    client-side canvas and shares it via the Web Share API with a download
    fallback. HARD RULES baked in: no WhatsApp/employer number ever appears on
-   the card, and salary is never disclosed, the card always shows the generic
-   "Competitive + Incentives" line, even when the listing states pay.
+   the card, and salary is never disclosed, the card always shows
+   "Not disclosed", even when the listing states pay.
    Usage: MrJobsShareCard.shareJob({id,title,company,location,experience,top20,isNew})
 */
 (function () {
@@ -65,7 +65,7 @@
     var locText = (job.location || "").replace(/\s*[\u2014-]\s*/g, " \u2014 ");
     var rows = [["Location", locText]];
     if (job.experience) rows.push(["Experience", job.experience]);
-    rows.push(["Salary", "Competitive + Incentives"]); // generic line, NEVER the real figure
+    rows.push(["Salary", "Not disclosed"]); // NEVER the real figure
 
     var HEADER_H = 300;
     var y = HEADER_H + 110;
