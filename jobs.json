@@ -718,7 +718,7 @@
   },
   {
     "id": "job-64",
-    "timestamp": "2026-12-17T16:06:00+05:00",
+    "timestamp": "2026-12-18T16:07:00+05:00",
     "company": "Macter International",
     "title": "PA, SPA & F.E (Gynae Portfolio)",
     "location": "FAISALABAD",
@@ -1957,7 +1957,7 @@
   },
   {
     "id": "job-177",
-    "timestamp": "2026-12-08T16:00:35+05:00",
+    "timestamp": "2026-12-18T16:07:00+05:00",
     "company": "Shaigan Pharmaceutical",
     "title": "FE & STM",
     "location": "FAISALABAD",
@@ -3178,7 +3178,7 @@
   },
   {
     "id": "job-288",
-    "timestamp": "2026-12-04T15:59:37+05:00",
+    "timestamp": "2026-12-18T16:07:00+05:00",
     "company": "confidential",
     "title": "Female Territory Manager (Gyn/Peeds Group)",
     "location": "FAISALABAD",
@@ -3751,7 +3751,7 @@
   },
   {
     "id": "job-341",
-    "timestamp": "2026-12-06T15:59:42+05:00",
+    "timestamp": "2026-12-18T16:07:00+05:00",
     "company": "Hairani's Pharmaceutical",
     "title": "Pharma Executive",
     "location": "FAISALABAD",
@@ -3784,7 +3784,7 @@
   },
   {
     "id": "job-344",
-    "timestamp": "2026-12-16T16:05:00+05:00",
+    "timestamp": "2026-12-18T16:07:00+05:00",
     "company": "Ferozsons Laboratories Ltd.",
     "title": "PSP (Uro Gyne Group)",
     "location": "FAISALABAD",
@@ -4125,7 +4125,7 @@
   },
   {
     "id": "job-375",
-    "timestamp": "2026-12-16T16:05:00+05:00",
+    "timestamp": "2026-12-18T16:07:00+05:00",
     "company": "IPRAM INTERNATIONAL PHARMACEUTICAL",
     "title": "TM / STM / PS",
     "location": "FAISALABAD",
@@ -4397,5 +4397,71 @@
     "contact": "923217664596",
     "featured": false,
     "applyLink": "https://wa.me/923217664596"
+  },
+  {
+    "id": "job-400",
+    "timestamp": "2026-12-18T16:07:00+05:00",
+    "company": "Imtiaz Group (Private) Limited",
+    "title": "Pharmacist",
+    "location": "ISLAMABAD",
+    "description": "Imtiaz Group (Private) Limited requires a Pharmacist based at Islamabad.\n\nRequirements: B. Pharmacy / D. Pharm; minimum 2 years prior pharmacy experience; understanding of dosage administration and measurement, chemical compounds and medical brands; valid Pharmacy License is mandatory.\n\nResponsibilities: Compounding and dispensing; reviewing prescriptions; providing information and advice on drugs, side effects, dosage and storage; ordering and purchasing pharmaceutical supplies; maintaining stock; advising customers on medication brands and equipment selection.\n\nLast date to apply: 27 December 2026. Apply by email at careers@imtiaz.com.pk with the subject line \"Pharmacist - Islamabad\".",
+    "contact": "careers@imtiaz.com.pk",
+    "featured": false,
+    "applyLink": "mailto:careers@imtiaz.com.pk"
+  },
+  {
+    "id": "job-401",
+    "timestamp": "2026-12-18T16:07:00+05:00",
+    "company": "Imtiaz Group (Private) Limited",
+    "title": "Pharmacist",
+    "location": "GUJRANWALA",
+    "description": "Imtiaz Group (Private) Limited requires a Pharmacist based at Gujranwala.\n\nRequirements: B. Pharmacy / D. Pharm; minimum 2 years prior pharmacy experience; understanding of dosage administration and measurement, chemical compounds and medical brands; valid Pharmacy License is mandatory.\n\nResponsibilities: Compounding and dispensing; reviewing prescriptions; providing information and advice on drugs, side effects, dosage and storage; ordering and purchasing pharmaceutical supplies; maintaining stock; advising customers on medication brands and equipment selection.\n\nLast date to apply: 27 December 2026. Apply by email at careers@imtiaz.com.pk with the subject line \"Pharmacist - Gujranwala\".",
+    "contact": "careers@imtiaz.com.pk",
+    "featured": false,
+    "applyLink": "mailto:careers@imtiaz.com.pk"
+  },
+  {
+    "id": "job-402",
+    "timestamp": "2026-12-18T16:07:00+05:00",
+    "company": "Imtiaz Group (Private) Limited",
+    "title": "Pharmacist",
+    "location": "LAHORE",
+    "description": "Imtiaz Group (Private) Limited requires a Pharmacist based at Lahore.\n\nRequirements: B. Pharmacy / D. Pharm; minimum 2 years prior pharmacy experience; understanding of dosage administration and measurement, chemical compounds and medical brands; valid Pharmacy License is mandatory.\n\nResponsibilities: Compounding and dispensing; reviewing prescriptions; providing information and advice on drugs, side effects, dosage and storage; ordering and purchasing pharmaceutical supplies; maintaining stock; advising customers on medication brands and equipment selection.\n\nLast date to apply: 27 December 2026. Apply by email at careers@imtiaz.com.pk with the subject line \"Pharmacist - Lahore\".",
+    "contact": "careers@imtiaz.com.pk",
+    "featured": false,
+    "applyLink": "mailto:careers@imtiaz.com.pk"
+  },
+  {
+    "id": "job-403",
+    "timestamp": "2026-12-18T16:07:00+05:00",
+    "company": "Nabiqasim Industries Pvt",
+    "title": "Sales Manager",
+    "location": "OTHER",
+    "description": "Nabiqasim Industries Pvt requires a Sales Manager for the North region.\n\nRequirements: Minimum graduation; currently working as a Sales Manager in Cardiometabolic at a reputable pharmaceutical company (preferred); strong sales leadership and team management; market-focused, disciplined and target-driven; good communication and negotiation skills.\n\nResponsibilities: Overall sales management and target achievement; supervision and performance management of the sales team; principals handling and relationship management; market coverage, field visits and business development; daily productivity and KPIs; team development.\n\nOffers: Attractive salary package; Career Growth; Life Insurance; Monthly Incentive; EOBI; Learning Environment; Provident Fund Policy.\n\nContact: Send your CV on WhatsApp only to apply.",
+    "contact": "923155121029",
+    "featured": false,
+    "applyLink": "https://wa.me/923155121029"
+  },
+  {
+    "id": "job-404",
+    "timestamp": "2026-12-18T16:07:00+05:00",
+    "company": "Herbion Pakistan (Pvt.) Ltd",
+    "title": "Manager Warehouse",
+    "location": "ISLAMABAD",
+    "description": "Herbion Pakistan (Pvt.) Ltd requires a Manager Warehouse for its Islamabad Plant.\n\nRequirements: Pharm-D or Master's in Supply Chain Management; minimum 10 years relevant experience in the pharmaceutical industry.\n\nResponsibilities: Warehouse operations including receiving, storage, issuance, inventory control and stock reconciliation; GMP, warehouse SOPs, safety and regulatory compliance; accurate inventory records; warehouse space optimization; leadership of the warehouse team.\n\nApply by email at careers.pk@herbion.com with the subject \"Manager Warehouse - Islamabad\".",
+    "contact": "careers.pk@herbion.com",
+    "featured": false,
+    "applyLink": "mailto:careers.pk@herbion.com"
+  },
+  {
+    "id": "job-405",
+    "timestamp": "2026-12-18T16:07:00+05:00",
+    "company": "PDH Laboratories (Pvt.) Ltd.",
+    "title": "Deputy Manager Regulatory Affairs",
+    "location": "LAHORE",
+    "description": "PDH Laboratories (Pvt.) Ltd. requires a Deputy Manager Regulatory Affairs based at Lahore.\n\nRequirements: Pharm-D / relevant qualification; minimum 5 years experience as Deputy Manager Regulatory Affairs; knowledge of DRAP regulations, product registration, license renewals and regulatory compliance; coordination with regulatory authorities and timely approvals; ability to lead the Regulatory Affairs function.\n\nOffers: Market competitive salary and benefits; Professional Development; Career Growth.\n\nApply before 21 December 2026. Send your CV by email to career@pdhlabs.com.",
+    "contact": "career@pdhlabs.com",
+    "featured": false,
+    "applyLink": "mailto:career@pdhlabs.com"
   }
 ]
