@@ -240,6 +240,7 @@ PAGE_TMPL = """<!DOCTYPE html>
             <li><a href="../cities/karachi.html">Pharma Jobs in Karachi</a></li>
             <li><a href="../cities/toba-tek-singh.html">Pharma Jobs in Toba Tek Singh</a></li>
             <li><a href="../cities/sargodha.html">Pharma Jobs in Sargodha</a></li>
+            <li><a href="../cities/multan.html">Pharma Jobs in Multan</a></li>
           </ul>
         </li>
         <li><a href="../guide/">Guide</a></li>
@@ -292,6 +293,7 @@ PAGE_TMPL = """<!DOCTYPE html>
           <li><a href="../cities/karachi.html">Pharma Jobs in Karachi</a></li>
           <li><a href="../cities/toba-tek-singh.html">Pharma Jobs in Toba Tek Singh</a></li>
           <li><a href="../cities/sargodha.html">Pharma Jobs in Sargodha</a></li>
+          <li><a href="../cities/multan.html">Pharma Jobs in Multan</a></li>
           <li><a href="../expired-jobs.html">Expired Jobs</a></li>
           <li><a href="../blog/">Blog</a></li>
           <li><a href="../about.html">About</a></li>
@@ -580,6 +582,7 @@ def minimal_sitemap():
         (SITE_URL + "/cities/karachi.html", None, "daily", "0.9"),
         (SITE_URL + "/cities/toba-tek-singh.html", None, "daily", "0.9"),
         (SITE_URL + "/cities/sargodha.html", None, "daily", "0.9"),
+        (SITE_URL + "/cities/multan.html", None, "daily", "0.9"),
         (SITE_URL + "/roles/medical-sales-jobs.html", None, "daily", "0.9"),
         (SITE_URL + "/roles/territory-manager-jobs.html", None, "daily", "0.9"),
         (SITE_URL + "/about.html", None, "monthly", "0.5"),
@@ -612,6 +615,7 @@ GUIDE_NAV = """
             <li><a href="../cities/karachi.html">Pharma Jobs in Karachi</a></li>
             <li><a href="../cities/toba-tek-singh.html">Pharma Jobs in Toba Tek Singh</a></li>
             <li><a href="../cities/sargodha.html">Pharma Jobs in Sargodha</a></li>
+            <li><a href="../cities/multan.html">Pharma Jobs in Multan</a></li>
           </ul>
         </li>
         <li><a href="../guide/" aria-current="page">Guide</a></li>
@@ -643,6 +647,7 @@ GUIDE_FOOTER = """
           <li><a href="../cities/karachi.html">Pharma Jobs in Karachi</a></li>
           <li><a href="../cities/toba-tek-singh.html">Pharma Jobs in Toba Tek Singh</a></li>
           <li><a href="../cities/sargodha.html">Pharma Jobs in Sargodha</a></li>
+          <li><a href="../cities/multan.html">Pharma Jobs in Multan</a></li>
           <li><a href="../expired-jobs.html">Expired Jobs</a></li>
           <li><a href="../guide/">Career Guide</a></li>
           <li><a href="../blog/">Blog</a></li>
@@ -938,7 +943,7 @@ def build_guide(pages):
 CITIES = [("Faisalabad", "faisalabad"), ("Jhang", "jhang"),
           ("Sukkur", "sukkur"), ("Lahore", "lahore"),
           ("Karachi", "karachi"), ("Toba Tek Singh", "toba-tek-singh"),
-          ("Sargodha", "sargodha")]
+          ("Sargodha", "sargodha"), ("Multan", "multan")]
 
 CITY_NAV = """
   <nav class="navbar">
@@ -958,6 +963,7 @@ CITY_NAV = """
             <li><a href="../cities/karachi.html">Pharma Jobs in Karachi</a></li>
             <li><a href="../cities/toba-tek-singh.html">Pharma Jobs in Toba Tek Singh</a></li>
             <li><a href="../cities/sargodha.html">Pharma Jobs in Sargodha</a></li>
+            <li><a href="../cities/multan.html">Pharma Jobs in Multan</a></li>
           </ul>
         </li>
         <li><a href="../guide/">Guide</a></li>
@@ -1093,6 +1099,11 @@ CITY_INTROS = {
         "Pharma territories in Sargodha cover the city and nearby towns such as Bhalwal, Shahpur, Sillanwali and Kot Momin. DHQ Hospital and the city's private hospitals and clinics give the territory a solid prescription base. General and specialty segments both run teams here.",
         "Companies hiring in Sargodha look for reps who know the district, not just the city. A rep who covers the satellite towns well, and keeps the chemist network stocked, builds a stable territory fast. Openings here suit local candidates who can start without relocating.",
     ],
+    "multan": [
+        "Multan is the main pharma hub of south Punjab. Nishtar Hospital and Nishtar Medical University anchor the territory, with a large private hospital and clinic sector around them. Companies based here often cover a wide southern belt, so a Multan seat can carry more responsibility than a single-city territory.",
+        "Territories in Multan cover the city and nearby towns such as Shujabad and Jalalpur Pirwala, and some teams also look after Khanewal, Muzaffargarh or the Dera Ghazi Khan side. General, gynae and specialty segments all run teams here, and senior seats such as ASM and zonal manager come up more often than in smaller cities.",
+        "Companies hiring in Multan prefer reps who already know the south Punjab belt and its chemist network. Summer field work here needs planning around the heat. Openings suit local candidates who can cover satellite towns without relocating, and experienced reps from this region are rarely out of options for long.",
+    ],
 }
 
 CITY_GUIDE_LINKS = {
@@ -1117,6 +1128,9 @@ CITY_GUIDE_LINKS = {
     "sargodha": ("mr-interview-questions-tips",
                  "MR interview questions and tips guide",
                  "it covers the questions managers actually ask and how to prepare"),
+    "multan": ("mr-salary-incentives-pakistan",
+               "MR salary and incentives guide",
+               "it explains how MR pay, TA/DA and incentives really add up"),
 }
 
 
@@ -1140,6 +1154,7 @@ CITY_NEARBY_LINKS = {
     "faisalabad": ["Toba Tek Singh", "Samundri"],
     "jhang": ["Chiniot"],
     "sukkur": ["Shikarpur", "Larkana"],
+    "multan": ["Bahawalpur", "Muzaffargarh"],
 }
 
 
