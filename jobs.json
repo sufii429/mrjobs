@@ -525,7 +525,7 @@
   },
   {
     "id": "job-47",
-    "timestamp": "2026-12-17T16:06:00+05:00",
+    "timestamp": "2026-12-19T16:00:00+05:00",
     "company": "Daneen Pharma Ltd.",
     "title": "MIO & SMIO",
     "location": "FAISALABAD",
@@ -1935,7 +1935,7 @@
   },
   {
     "id": "job-175",
-    "timestamp": "2026-12-11T16:03:19+05:00",
+    "timestamp": "2026-12-19T16:00:00+05:00",
     "company": "Martin Dow Marker",
     "title": "Medical Information Executive (MIE)",
     "location": "FAISALABAD",
@@ -3751,7 +3751,7 @@
   },
   {
     "id": "job-341",
-    "timestamp": "2026-12-18T16:07:00+05:00",
+    "timestamp": "2026-12-19T16:00:00+05:00",
     "company": "Hairani's Pharmaceutical",
     "title": "Pharma Executive",
     "location": "FAISALABAD",
@@ -4463,5 +4463,84 @@
     "contact": "career@pdhlabs.com",
     "featured": false,
     "applyLink": "mailto:career@pdhlabs.com"
+  },
+  {
+    "id": "job-406",
+    "timestamp": "2026-12-19T16:00:00+05:00",
+    "company": "OBS-AGP Limited",
+    "title": "TM / STM / ETM",
+    "location": "FAISALABAD",
+    "description": "OBS-AGP Limited requires a TM / STM / ETM for its CNS 1 group, based at Faisalabad. Areas: Satiana Road Belt and G.M Abad Belt.\n\nRequirements: Graduate; minimum 1 year experience in a reputable company is mandatory.\n\nOffers: Handsome salary; Professional growth; Internal promotion; Lucrative monthly incentive; Annual rewards; Health insurance.\n\nContact: Bashrat Ali Butt (Sr RSM, CNS 1, Faisalabad) - send your CV on WhatsApp to apply.",
+    "contact": "923120730723",
+    "featured": false,
+    "applyLink": "https://wa.me/923120730723"
+  },
+  {
+    "id": "job-407",
+    "timestamp": "2026-12-19T16:00:00+05:00",
+    "company": "Pacific Pharma (Pvt) Ltd",
+    "title": "SSPO / SE",
+    "location": "FAISALABAD",
+    "description": "Pacific Pharma (Pvt) Ltd requires an SSPO / SE based at Faisalabad.\n\nRequirements: Graduate; 1 year experience; good communication and selling skills; territory knowledge.\n\nOffers: Attractive salary package; Attractive allowances; Monthly incentive; Friendly & learning environment; Internal promotion; Career growth.\n\nContact: Send your CV on WhatsApp to apply.",
+    "contact": "923138673001",
+    "featured": false,
+    "applyLink": "https://wa.me/923138673001"
+  },
+  {
+    "id": "job-408",
+    "timestamp": "2026-12-19T16:00:00+05:00",
+    "company": "Asian Continental (Pvt) Ltd",
+    "title": "Medical Information Officer",
+    "location": "LAHORE",
+    "description": "Asian Continental (Pvt) Ltd requires a Medical Information Officer for the Ganga Ram Territory, based at Lahore. Areas: Ganga Ram Hospital, Gulshan Ravi, Samanabad, Chauburji and Yateem Khana.\n\nRequirements: Graduate; minimum 6 months experience.\n\nOffers: Attractive salary package (minimum gross Rs. 40,000); Monthly incentive; Daily allowance Rs. 950; Motorcycle allowance Rs. 2,000; Provident fund and health insurance after confirmation; Career growth and internal promotions; Excellent learning environment.\n\nContact: Mohsin Raza - call or send your CV on WhatsApp to apply.",
+    "contact": "923362423757",
+    "featured": false,
+    "applyLink": "https://wa.me/923362423757",
+    "salary": "Rs. 40,000+ Gross"
+  },
+  {
+    "id": "job-409",
+    "timestamp": "2026-12-19T16:00:00+05:00",
+    "company": "Brooks Pharmaceuticals",
+    "title": "Medical Sales Representative (PS)",
+    "location": "FAISALABAD",
+    "description": "Brooks Pharmaceuticals (Syp Hepamerz Group) urgently requires a Medical Sales Representative (PS), based at Faisalabad. Territory: Satiana Road and Madina Town. Male candidates only.\n\nRequirements: Graduate (minimum); 5+ years experience in the Satiana Road / Madina Town territory; age limit maximum 35 years.\n\nOffers: Handsome salary package up to Rs. 70,000+ (excluding incentive); Health insurance policy; Fast-track internal promotions; Career growth opportunities.\n\nContact: Zonal Manager - send your CV on WhatsApp to apply.",
+    "contact": "923007240061",
+    "featured": false,
+    "applyLink": "https://wa.me/923007240061",
+    "salary": "Up to Rs. 70,000+"
+  },
+  {
+    "id": "job-410",
+    "timestamp": "2026-12-19T16:00:00+05:00",
+    "company": "Hadi Nutraceutical",
+    "title": "SPO",
+    "location": "FAISALABAD",
+    "description": "Hadi Nutraceutical requires an SPO based at Faisalabad. Female candidates only.\n\nRequirements: Gynae experience is mandatory.\n\nOffers: Attractive salary package; Learning atmosphere; Fast career growth; Internal promotions; Handsome incentives.\n\nContact: Azmat Ali - send your CV on WhatsApp to apply.",
+    "contact": "923367787194",
+    "featured": false,
+    "applyLink": "https://wa.me/923367787194"
+  },
+  {
+    "id": "job-411",
+    "timestamp": "2026-12-19T16:00:00+05:00",
+    "company": "Shaukat Khanum Memorial Trust",
+    "title": "Pharmacist",
+    "location": "LAHORE",
+    "description": "Shaukat Khanum Memorial Trust requires a Pharmacist at SKMCH and RC, Lahore.\n\nRequirements: B.Pharm / Pharm-D from an HEC and PPC recognized institute; valid Punjab Pharmacy Council license; fresh candidates with internship experience are preferred.\n\nLast date to apply: Thursday, December 24, 2026. Apply by email at careers@shaukatkhanum.org.pk with the position \"Pharmacist\" in the subject line. Online application is also mentioned in the advertisement.",
+    "contact": "careers@shaukatkhanum.org.pk",
+    "featured": false,
+    "applyLink": "mailto:careers@shaukatkhanum.org.pk"
+  },
+  {
+    "id": "job-412",
+    "timestamp": "2026-12-19T16:00:00+05:00",
+    "company": "Ferozsons Laboratories Limited",
+    "title": "Brand Manager, Cardio (Medical Devices)",
+    "location": "LAHORE",
+    "description": "Ferozsons Laboratories Limited requires a Brand Manager, Cardio (Medical Devices) for its Sales Office, Lahore.\n\nResponsibilities: Build and grow the cardiology medical device portfolio, covering interventional cardiology, cardiac rhythm management and structural heart devices.\n\nRequirements: Pharm-D, Biomedical Engineering or a related life sciences degree from an HEC-recognized university; MBA Marketing preferred; 2 to 4 years experience in medical devices, with at least 1 year in product or brand management or as a clinical specialist; cardiology device experience preferred.\n\nOffers: Market competitive salary and benefits; Excellent working environment; Value-driven culture.\n\nHow to apply: Apply via the QR code on the original poster. Last date to apply: 25 December 2026. The advertisement carries no phone number or email address.",
+    "contact": "Apply via QR code on the poster",
+    "featured": false,
+    "applyLink": "https://mrjobs.top/jobs/job-412-brand-manager-cardio-medical-devices-ferozsons-laboratories-limited-lahore.html"
   }
 ]
