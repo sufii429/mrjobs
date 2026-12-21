@@ -241,6 +241,7 @@ PAGE_TMPL = """<!DOCTYPE html>
             <li><a href="../cities/toba-tek-singh.html">Pharma Jobs in Toba Tek Singh</a></li>
             <li><a href="../cities/sargodha.html">Pharma Jobs in Sargodha</a></li>
             <li><a href="../cities/multan.html">Pharma Jobs in Multan</a></li>
+            <li><a href="../cities/islamabad.html">Pharma Jobs in Islamabad</a></li>
           </ul>
         </li>
         <li><a href="../guide/">Guide</a></li>
@@ -294,6 +295,7 @@ PAGE_TMPL = """<!DOCTYPE html>
           <li><a href="../cities/toba-tek-singh.html">Pharma Jobs in Toba Tek Singh</a></li>
           <li><a href="../cities/sargodha.html">Pharma Jobs in Sargodha</a></li>
           <li><a href="../cities/multan.html">Pharma Jobs in Multan</a></li>
+          <li><a href="../cities/islamabad.html">Pharma Jobs in Islamabad</a></li>
           <li><a href="../expired-jobs.html">Expired Jobs</a></li>
           <li><a href="../blog/">Blog</a></li>
           <li><a href="../about.html">About</a></li>
@@ -583,6 +585,7 @@ def minimal_sitemap():
         (SITE_URL + "/cities/toba-tek-singh.html", None, "daily", "0.9"),
         (SITE_URL + "/cities/sargodha.html", None, "daily", "0.9"),
         (SITE_URL + "/cities/multan.html", None, "daily", "0.9"),
+        (SITE_URL + "/cities/islamabad.html", None, "daily", "0.9"),
         (SITE_URL + "/roles/medical-sales-jobs.html", None, "daily", "0.9"),
         (SITE_URL + "/roles/territory-manager-jobs.html", None, "daily", "0.9"),
         (SITE_URL + "/about.html", None, "monthly", "0.5"),
@@ -616,6 +619,7 @@ GUIDE_NAV = """
             <li><a href="../cities/toba-tek-singh.html">Pharma Jobs in Toba Tek Singh</a></li>
             <li><a href="../cities/sargodha.html">Pharma Jobs in Sargodha</a></li>
             <li><a href="../cities/multan.html">Pharma Jobs in Multan</a></li>
+            <li><a href="../cities/islamabad.html">Pharma Jobs in Islamabad</a></li>
           </ul>
         </li>
         <li><a href="../guide/" aria-current="page">Guide</a></li>
@@ -648,6 +652,7 @@ GUIDE_FOOTER = """
           <li><a href="../cities/toba-tek-singh.html">Pharma Jobs in Toba Tek Singh</a></li>
           <li><a href="../cities/sargodha.html">Pharma Jobs in Sargodha</a></li>
           <li><a href="../cities/multan.html">Pharma Jobs in Multan</a></li>
+          <li><a href="../cities/islamabad.html">Pharma Jobs in Islamabad</a></li>
           <li><a href="../expired-jobs.html">Expired Jobs</a></li>
           <li><a href="../guide/">Career Guide</a></li>
           <li><a href="../blog/">Blog</a></li>
@@ -943,7 +948,8 @@ def build_guide(pages):
 CITIES = [("Faisalabad", "faisalabad"), ("Jhang", "jhang"),
           ("Sukkur", "sukkur"), ("Lahore", "lahore"),
           ("Karachi", "karachi"), ("Toba Tek Singh", "toba-tek-singh"),
-          ("Sargodha", "sargodha"), ("Multan", "multan")]
+          ("Sargodha", "sargodha"), ("Multan", "multan"),
+          ("Islamabad", "islamabad")]
 
 CITY_NAV = """
   <nav class="navbar">
@@ -964,6 +970,7 @@ CITY_NAV = """
             <li><a href="../cities/toba-tek-singh.html">Pharma Jobs in Toba Tek Singh</a></li>
             <li><a href="../cities/sargodha.html">Pharma Jobs in Sargodha</a></li>
             <li><a href="../cities/multan.html">Pharma Jobs in Multan</a></li>
+            <li><a href="../cities/islamabad.html">Pharma Jobs in Islamabad</a></li>
           </ul>
         </li>
         <li><a href="../guide/">Guide</a></li>
@@ -1104,6 +1111,12 @@ CITY_INTROS = {
         "Territories in Multan cover the city and nearby towns such as Shujabad and Jalalpur Pirwala, and some teams also look after Khanewal, Muzaffargarh or the Dera Ghazi Khan side. General, gynae and specialty segments all run teams here, and senior seats such as ASM and zonal manager come up more often than in smaller cities.",
         "Companies hiring in Multan prefer reps who already know the south Punjab belt and its chemist network. Summer field work here needs planning around the heat. Openings suit local candidates who can cover satellite towns without relocating, and experienced reps from this region are rarely out of options for long.",
     ],
+    "islamabad": [
+        "Islamabad is the federal capital and one of the strongest specialty markets in the country. PIMS, Polyclinic, Shifa International and the large private hospitals anchor hospital and specialty portfolios, and many national companies run their north region teams from here. Regulatory and head office seats also come up in the capital more than in any other city.",
+        "Territories in Islamabad are drawn by sectors and by the twin-city belt. A rep may cover the central sectors and their hospitals, the newer sectors on the edge of the city, or a combined Islamabad and Rawalpindi route. Senior seats such as ASM, zonal manager and product manager appear here regularly because regional offices sit in the capital.",
+        "Companies hiring in Islamabad look for polished communication along with field experience, since hospital and institutional work carries more weight here. Openings suit candidates who know the sector layout and the Rawalpindi chemist network. Apply early, because capital seats draw applicants from the whole north region.",
+    ],
+
 }
 
 CITY_GUIDE_LINKS = {
@@ -1131,6 +1144,9 @@ CITY_GUIDE_LINKS = {
     "multan": ("mr-salary-incentives-pakistan",
                "MR salary and incentives guide",
                "it explains how MR pay, TA/DA and incentives really add up"),
+    "islamabad": ("become-medical-representative-pakistan",
+                  "how to become a medical representative guide",
+                  "it explains the entry route, skills and first territory"),
 }
 
 
@@ -1155,6 +1171,7 @@ CITY_NEARBY_LINKS = {
     "jhang": ["Chiniot"],
     "sukkur": ["Shikarpur", "Larkana"],
     "multan": ["Bahawalpur", "Muzaffargarh"],
+    "islamabad": ["Rawalpindi"],
 }
 
 
