@@ -266,7 +266,7 @@
   },
   {
     "id": "job-24",
-    "timestamp": "2026-12-15T15:58:24+05:00",
+    "timestamp": "2026-12-21T16:00:00+05:00",
     "company": "Mass Pharma",
     "title": "PRODUCT SPECIALIST | DIABETES SPECIALTY GROUP",
     "location": "FAISALABAD",
@@ -390,7 +390,7 @@
   },
   {
     "id": "job-35",
-    "timestamp": "2026-10-06",
+    "timestamp": "2026-12-21T16:00:00+05:00",
     "company": "AGP Limited",
     "title": "STM | PAEDS / ENT",
     "location": "FAISALABAD",
@@ -594,18 +594,18 @@
   },
   {
     "id": "job-53",
-    "timestamp": "2026-10-08",
+    "timestamp": "2026-12-21T16:00:00+05:00",
     "company": "Cell Laboratory",
-    "title": "Sales Executive / Assistant Field Manager",
+    "title": "SPO / SSPO / Sales Executive",
     "location": "FAISALABAD",
-    "description": "Cell Laboratory requires an energetic and self-motivated candidate for the post of Sales Executive / Assistant Field Manager, based at Faisalabad.\nHalf area of Faisalabad, no outstation, only local, Jinnah Colony / GM Abad / Sargodha Road etc.\nWe offer: attractive salary package, learning atmosphere, fast career growth, internal promotions, handsome incentives.\nMedicine, Phy & GP experience required.\nHow to apply: send your CV on WhatsApp, Haris Bilal.",
+    "description": "Cell Laboratory requires an energetic and self motivated candidate for the post of SPO / SSPO / Sales Executive, based at Faisalabad only (Jinnah Colony / GM Abad / Gulistan Colony etc.).\n\nRequirements: Medicine, Phy and GP experience required.\n\nOffers: Attractive salary package; Learning atmosphere; Fast career growth; Internal promotions; Handsome incentives.\n\nContact: Send your CV on WhatsApp to apply.",
     "contact": 923247685318,
     "featured": false,
     "applyLink": "https://wa.me/923247685318"
   },
   {
     "id": "job-54",
-    "timestamp": "2026-12-09T16:09:44+05:00",
+    "timestamp": "2026-12-21T16:00:00+05:00",
     "company": "Schazoo Zaka",
     "title": "MIO, SMIO, ADM",
     "location": "FAISALABAD",
@@ -830,7 +830,7 @@
   },
   {
     "id": "job-74",
-    "timestamp": "2026-12-03T16:05:09+05:00",
+    "timestamp": "2026-12-21T16:00:00+05:00",
     "company": "Helix Pharmaceuticals",
     "title": "PS, SPS, FE (General + Injectable)",
     "location": "FAISALABAD",
@@ -1935,7 +1935,7 @@
   },
   {
     "id": "job-175",
-    "timestamp": "2026-12-19T16:00:00+05:00",
+    "timestamp": "2026-12-21T16:00:00+05:00",
     "company": "Martin Dow Marker",
     "title": "Medical Information Executive (MIE)",
     "location": "FAISALABAD",
@@ -3387,7 +3387,7 @@
   },
   {
     "id": "job-307",
-    "timestamp": "2026-11-29T16:02:08+05:00",
+    "timestamp": "2026-12-21T16:00:00+05:00",
     "company": "Pharmatec Pakistan",
     "title": "Product Specialist",
     "location": "FAISALABAD",
@@ -4125,7 +4125,7 @@
   },
   {
     "id": "job-375",
-    "timestamp": "2026-12-18T16:07:00+05:00",
+    "timestamp": "2026-12-21T16:00:00+05:00",
     "company": "IPRAM INTERNATIONAL PHARMACEUTICAL",
     "title": "TM / STM / PS",
     "location": "FAISALABAD",
@@ -4598,5 +4598,60 @@
     "contact": "923067122123",
     "featured": false,
     "applyLink": "https://wa.me/923067122123"
+  },
+  {
+    "id": "job-418",
+    "timestamp": "2026-12-21T16:00:00+05:00",
+    "company": "Getz Pharma (Pvt.) Ltd",
+    "title": "TM (H3 Pulmo Group)",
+    "location": "FAISALABAD",
+    "description": "Getz Pharma (Pvt.) Ltd requires a TM for its H3 Pulmo Group, based at Faisalabad (GM Abad area).\n\nRequirements: Graduate (mandatory); maximum age 28 years; minimum 1 year experience in a reputable company.\n\nOffers: Attractive Salary Package; Monthly Incentives; Learning & Growth Environment; Career Growth; Internal Promotion Opportunities; Profit Sharing.\n\nContact: Shafqat Ullah (Sr. ASM H3) - send your CV on WhatsApp to apply.",
+    "contact": "923429412459",
+    "featured": false,
+    "applyLink": "https://wa.me/923429412459"
+  },
+  {
+    "id": "job-419",
+    "timestamp": "2026-12-21T16:00:00+05:00",
+    "company": "Macter International Pharmaceutical",
+    "title": "PA / SPA / FE (Cardio-Metabolic Division)",
+    "location": "SARGODHA",
+    "description": "Macter International Pharmaceutical urgently requires a PA / SPA / FE for its Cardio-Metabolic Division, based at Sargodha (Satellite Town Belt).\n\nRequirements: Graduate; minimum 1 year experience; Cardio-Metabolic experience is mandatory; maximum age 28 years.\n\nOffers: Attractive salary package; Internal promotion; Zero pack incentive; Annual increments; Career growth; Learning environment.\n\nContact: M Shahrooz (RSM) - send your CV on WhatsApp to apply.",
+    "contact": "923226325127",
+    "featured": false,
+    "applyLink": "https://wa.me/923226325127"
+  },
+  {
+    "id": "job-420",
+    "timestamp": "2026-12-21T16:00:00+05:00",
+    "company": "Soin Pharmaceuticals",
+    "title": "SPO-1 & SPO-2 (2 Seats)",
+    "location": "CHINIOT",
+    "description": "Soin Pharmaceuticals requires SPO-1 and SPO-2 (2 seats) for its new area expansion at Chiniot.\n\nRequirements: Graduate; minimum 6 months experience.\n\nOffers: Attractive salary package; Monthly incentive; Family environment.\n\nContact: Send your CV on WhatsApp to apply.",
+    "contact": "923217787310",
+    "featured": false,
+    "applyLink": "https://wa.me/923217787310"
+  },
+  {
+    "id": "job-421",
+    "timestamp": "2026-12-21T16:00:00+05:00",
+    "company": "Bristol Mayer Biotech Pharma",
+    "title": "ASM (Gynae Group)",
+    "location": "LAHORE",
+    "description": "Bristol Mayer Biotech Pharma requires an ASM for its Gynae Group, based at Lahore. Territory: Jail Road, LGH, Gulberg, Ganga Ram, Sanda, Islampura and Kasur.\n\nRequirements: Minimum 3 years experience.\n\nOffers: Career growth; Handsome package; Learning environment; Comprehensive training.\n\nContact: Ahmad Ali - send your CV on WhatsApp to apply. CV can also be emailed to ahmad032424@yahoo.com.",
+    "contact": "923244325441",
+    "featured": false,
+    "applyLink": "https://wa.me/923244325441"
+  },
+  {
+    "id": "job-422",
+    "timestamp": "2026-12-21T16:00:00+05:00",
+    "company": "Cosmagic International",
+    "title": "ASM / ZSM / SM",
+    "location": "LAHORE",
+    "description": "Cosmagic International, a skin care manufacturing company, requires an ASM / ZSM / SM based at Lahore. Talented AFM and SPO candidates can also apply.\n\nRequirements: Graduate (BSc, BA, B.Com); minimum 6 to 8 years experience.\n\nOffers: Attractive salary package; Learning environment; Internal promotions; Quarterly incentives; Car policy; Family and own health insurance; Provident fund and EOBI.\n\nContact: Send your CV on WhatsApp to apply.",
+    "contact": "923006588220",
+    "featured": false,
+    "applyLink": "https://wa.me/923006588220"
   }
 ]
