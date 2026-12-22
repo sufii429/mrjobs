@@ -266,7 +266,7 @@
   },
   {
     "id": "job-24",
-    "timestamp": "2026-12-21T16:00:00+05:00",
+    "timestamp": "2026-12-22T16:00:00+05:00",
     "company": "Mass Pharma",
     "title": "PRODUCT SPECIALIST | DIABETES SPECIALTY GROUP",
     "location": "FAISALABAD",
@@ -525,7 +525,7 @@
   },
   {
     "id": "job-47",
-    "timestamp": "2026-12-19T16:00:00+05:00",
+    "timestamp": "2026-12-22T16:00:00+05:00",
     "company": "Daneen Pharma Ltd.",
     "title": "MIO & SMIO",
     "location": "FAISALABAD",
@@ -605,7 +605,7 @@
   },
   {
     "id": "job-54",
-    "timestamp": "2026-12-21T16:00:00+05:00",
+    "timestamp": "2026-12-22T16:00:00+05:00",
     "company": "Schazoo Zaka",
     "title": "MIO, SMIO, ADM",
     "location": "FAISALABAD",
@@ -718,7 +718,7 @@
   },
   {
     "id": "job-64",
-    "timestamp": "2026-12-18T16:07:00+05:00",
+    "timestamp": "2026-12-22T16:00:00+05:00",
     "company": "Macter International",
     "title": "PA, SPA & F.E (Gynae Portfolio)",
     "location": "FAISALABAD",
@@ -1119,7 +1119,7 @@
   },
   {
     "id": "job-101",
-    "timestamp": "2026-11-20T16:07:00+05:00",
+    "timestamp": "2026-12-22T16:00:00+05:00",
     "company": "Getz Pharma",
     "title": "Territory Manager",
     "location": "JHANG",
@@ -2056,7 +2056,7 @@
   },
   {
     "id": "job-186",
-    "timestamp": "2026-11-03T16:01:37+05:00",
+    "timestamp": "2026-12-22T16:00:00+05:00",
     "company": "AJM Pharmaceuticals",
     "title": "SPO / SSPO",
     "location": "JHANG",
@@ -2089,7 +2089,7 @@
   },
   {
     "id": "job-189",
-    "timestamp": "2026-12-12T15:58:12+05:00",
+    "timestamp": "2026-12-22T16:00:00+05:00",
     "company": "Global Pharmaceutical (Pvt.) Ltd.",
     "title": "SPO",
     "location": "FAISALABAD",
@@ -4653,5 +4653,60 @@
     "contact": "923006588220",
     "featured": false,
     "applyLink": "https://wa.me/923006588220"
+  },
+  {
+    "id": "job-423",
+    "timestamp": "2026-12-22T16:00:00+05:00",
+    "company": "Sante Pvt Ltd",
+    "title": "Area Sales Manager (ASM / SASM)",
+    "location": "LAHORE",
+    "description": "Sante Pvt Ltd requires an Area Sales Manager (ASM / SASM) based at Lahore (LHR 1, Towns belt), for its ENT and Pulmonology segment. Strong relationships with pulmonologist, ENT and physician consultants are essential.\n\nRequirements: Graduate (BSc, BA, B.Com); 4 to 6 years experience with proven ASM experience.\n\nOffers: Attractive salary package; Learning environment; Quarterly incentives; Car policy; Family and own health insurance; Provident fund and EOBI.\n\nContact: Farhan Saleem Butt (Senior Sales Manager) - send your CV on WhatsApp to apply. CV can also be emailed to Farhan@sante.com.pk.",
+    "contact": "923218892007",
+    "featured": false,
+    "applyLink": "https://wa.me/923218892007"
+  },
+  {
+    "id": "job-424",
+    "timestamp": "2026-12-22T16:00:00+05:00",
+    "company": "Linear Pharma (Pvt) Ltd",
+    "title": "Sales Manager (Trading Group)",
+    "location": "MULTAN",
+    "description": "Linear Pharma (Pvt) Ltd requires a Sales Manager for its Trading Group, based at Multan (Multan Zone).\n\nRequirements: Graduate; minimum 3 years relevant experience.\n\nOffers: Attractive salary package; Lucrative monthly incentives; Professional working environment; Annual increments; Annual bonus; Internal promotions; Health insurance; Continuous learning and growth.\n\nContact: Sharif Khan Khattak (NSM) - send your CV on WhatsApp to apply.",
+    "contact": "923244549950",
+    "featured": false,
+    "applyLink": "https://wa.me/923244549950"
+  },
+  {
+    "id": "job-425",
+    "timestamp": "2026-12-22T16:00:00+05:00",
+    "company": "Indus Pharma",
+    "title": "FM & Sr. FM (General Group)",
+    "location": "ISLAMABAD",
+    "description": "Indus Pharma requires an FM and Sr. FM for its General Group, based at Islamabad.\n\nRequirements: Graduate; 1 to 2 years experience preferred.\n\nOffers: Attractive salary package; Learning environment; Fast career growth; Internal promotions; Monthly incentive policy; Provident fund; Health insurance card.\n\nContact: Sales Manager - send your CV on WhatsApp to apply. You can also contact on 923414833973.",
+    "contact": "923455506430",
+    "featured": false,
+    "applyLink": "https://wa.me/923455506430"
+  },
+  {
+    "id": "job-426",
+    "timestamp": "2026-12-22T16:00:00+05:00",
+    "company": "OBS AGP Pharmaceutical",
+    "title": "Regional Sales Manager",
+    "location": "MULTAN",
+    "description": "OBS AGP Pharmaceutical requires a Regional Sales Manager based at Multan. Territory: Multan, Bahawalpur, D.G. Khan, Layyah and Alipur.\n\nRequirements: Minimum Bachelor's degree / MBA; 2 to 3 years managerial experience; injectable promotion experience is a must; team leading and target achievement skills.\n\nOffers: Attractive salary; Car policy; Monthly incentive; Annual bonus; Annual increment; Career growth.\n\nContact: SM Muzammil Qureshi - send your CV on WhatsApp to apply. You can also contact on 923017515579.",
+    "contact": "923117049007",
+    "featured": false,
+    "applyLink": "https://wa.me/923117049007"
+  },
+  {
+    "id": "job-427",
+    "timestamp": "2026-12-22T16:00:00+05:00",
+    "company": "Xenrise Organica Group of Companies Pakistan (Pvt) Ltd",
+    "title": "ASM / AFM & PS Sales Manager",
+    "location": "MULTAN",
+    "description": "Xenrise Organica Group of Companies Pakistan (Pvt) Ltd requires an ASM / AFM and PS Sales Manager based at Multan. Speciality: Gyne, Ortho and General. Male and female candidates can both apply.\n\nRequirements: 2 to 3 years experience as ASM / AFM / PS in the relevant field; sales, distribution, team and customer handling; primary and secondary sales achievement; territory management skills.\n\nOffers: Attractive salary package; Handsome monthly incentive; Annual increment; Friendly environment; Fast career growth; Promotion; Other benefits.\n\nContact: Syed Zameer Hussain Jaffri (ZSM) - send your CV on WhatsApp to apply.",
+    "contact": "923326082859",
+    "featured": false,
+    "applyLink": "https://wa.me/923326082859"
   }
 ]
