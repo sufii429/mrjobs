@@ -266,7 +266,7 @@
   },
   {
     "id": "job-24",
-    "timestamp": "2026-12-22T16:00:00+05:00",
+    "timestamp": "2026-12-23T16:00:00+05:00",
     "company": "Mass Pharma",
     "title": "PRODUCT SPECIALIST | DIABETES SPECIALTY GROUP",
     "location": "FAISALABAD",
@@ -605,7 +605,7 @@
   },
   {
     "id": "job-54",
-    "timestamp": "2026-12-22T16:00:00+05:00",
+    "timestamp": "2026-12-23T16:00:00+05:00",
     "company": "Schazoo Zaka",
     "title": "MIO, SMIO, ADM",
     "location": "FAISALABAD",
@@ -3178,7 +3178,7 @@
   },
   {
     "id": "job-288",
-    "timestamp": "2026-12-18T16:07:00+05:00",
+    "timestamp": "2026-12-23T16:00:00+05:00",
     "company": "confidential",
     "title": "Female Territory Manager (Gyn/Peeds Group)",
     "location": "FAISALABAD",
@@ -4708,5 +4708,60 @@
     "contact": "923326082859",
     "featured": false,
     "applyLink": "https://wa.me/923326082859"
+  },
+  {
+    "id": "job-428",
+    "timestamp": "2026-12-23T16:00:00+05:00",
+    "company": "Xenrise Organica Group of Companies Pakistan (Pvt) Ltd",
+    "title": "ASM / AFM & PS Sales Manager",
+    "location": "BAHAWALPUR",
+    "description": "Xenrise Organica Group of Companies Pakistan (Pvt) Ltd requires an ASM / AFM and PS Sales Manager based at Bahawalpur. Speciality: Gyne, Ortho and General. Male and female candidates can both apply.\n\nRequirements: 2 to 3 years experience as ASM / AFM / PS in the relevant field; sales, distribution, team and customer handling; primary and secondary sales achievement; territory management skills.\n\nOffers: Attractive salary package; Handsome monthly incentive; Annual increment; Friendly environment; Fast career growth; Promotion; Other benefits.\n\nContact: Syed Zameer Hussain Jaffri (ZSM) - send your CV on WhatsApp to apply.",
+    "contact": "923326082859",
+    "featured": false,
+    "applyLink": "https://wa.me/923326082859"
+  },
+  {
+    "id": "job-429",
+    "timestamp": "2026-12-23T16:00:00+05:00",
+    "company": "Searle Pakistan (Pvt) Ltd",
+    "title": "Medical Information Executive (Gyne Group)",
+    "location": "MULTAN",
+    "description": "Searle Pakistan (Pvt) Ltd requires a Medical Information Executive for its Gyne Group, based at Multan (Khanewal belt). Only male candidates can apply; fresh candidates can also apply.\n\nRequirements: Pharma experience of 6 months to 3 years; Ferric Carboxymaltose experience will be preferable.\n\nOffers: Handsome salary package; Internal promotions.\n\nContact: Send your CV on WhatsApp to apply.",
+    "contact": "923059636670",
+    "featured": false,
+    "applyLink": "https://wa.me/923059636670"
+  },
+  {
+    "id": "job-430",
+    "timestamp": "2026-12-23T16:00:00+05:00",
+    "company": "Shaigan Pharmaceuticals (Pvt) Ltd",
+    "title": "Area Sales Manager (Gynae Division)",
+    "location": "SARGODHA",
+    "description": "Shaigan Pharmaceuticals (Pvt) Ltd requires an Area Sales Manager for its Gynae Division, based at Sargodha.\n\nRequirements: Graduation; experience up to 2 to 3 years.\n\nContact: Syed Mubasher Faridi (GM) - send your CV on WhatsApp to apply.",
+    "contact": "923068164165",
+    "featured": false,
+    "applyLink": "https://wa.me/923068164165"
+  },
+  {
+    "id": "job-431",
+    "timestamp": "2026-12-23T16:00:00+05:00",
+    "company": "confidential",
+    "title": "Sales Manager (North-1 Region)",
+    "location": "RAWALPINDI",
+    "description": "A fastest growing pharmaceutical company requires a Sales Manager for its North-1 Region, based at Rawalpindi. The employer has not disclosed the company name in this advertisement, so this listing is shown as Confidential; the hiring manager will share company details with shortlisted candidates.\n\nRequirements: Gynecology segment experience will be preferred; minimum 2 years experience in the same position.\n\nOffers: Attractive salary and incentive.\n\nContact: Send your resume on WhatsApp with the text \"SM RWP\" to apply.",
+    "contact": "923214999895",
+    "featured": false,
+    "applyLink": "https://wa.me/923214999895"
+  },
+  {
+    "id": "job-432",
+    "timestamp": "2026-12-23T16:00:00+05:00",
+    "company": "Solace Pharmaceutical",
+    "title": "Territory Manager (TM)",
+    "location": "FAISALABAD",
+    "description": "Solace Pharmaceutical requires a Territory Manager (TM) for the G.M. Abad territory, Faisalabad.\n\nRequirements: Experience in the Ortho, GP Physician and Nephrology segments.\n\nOffers: Attractive salary package; Monthly zero pack incentive; Health insurance; Friendly environment; Career growth; Internal promotion.\n\nContact: Send your CV on WhatsApp to apply.",
+    "contact": "923127748993",
+    "featured": false,
+    "applyLink": "https://wa.me/923127748993"
   }
 ]
