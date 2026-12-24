@@ -111,7 +111,43 @@ def parse_date(s):
         return None
 
 
+DEADLINE_RE = re.compile(
+    r"(?:last date to apply|apply before|apply by|closing date|deadline|"
+    r"walk[- ]in interview)[^0-9A-Za-z]{0,30}"
+    r"(?:(?:monday|tuesday|wednesday|thursday|friday|saturday|sunday),?\s*)?"
+    r"(?:(\d{1,2})\s+([A-Za-z]+)\s+(\d{4})|([A-Za-z]+)\s+(\d{1,2}),\s*(\d{4}))",
+    re.IGNORECASE)
+MONTHS = {m: i for i, m in enumerate(
+    ["january", "february", "march", "april", "may", "june", "july",
+     "august", "september", "october", "november", "december"], 1)}
+
+
+def deadline_passed(job):
+    """True when the ad's own stated deadline/interview date has passed.
+
+    6-site audit fix 2026-12-24: listings whose description carries a
+    past last-date (e.g. "Last date to apply: 5 December 2026") stayed
+    in every live list until the 28-day line. They now expire on their
+    own deadline, same as the 28-day rule.
+    """
+    m = DEADLINE_RE.search(str(job.get("description", "")))
+    if not m:
+        return False
+    try:
+        if m.group(1):
+            dl = date(int(m.group(3)), MONTHS[m.group(2).lower()],
+                      int(m.group(1)))
+        else:
+            dl = date(int(m.group(6)), MONTHS[m.group(4).lower()],
+                      int(m.group(5)))
+    except (KeyError, ValueError):
+        return False
+    return dl < date.today()
+
+
 def is_expired(job):
+    if deadline_passed(job):
+        return True
     d = parse_date(job.get("timestamp"))
     if d is None:
         return False                      # missing/invalid timestamp = stays

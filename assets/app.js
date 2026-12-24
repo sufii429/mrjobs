@@ -57,7 +57,28 @@
   }
 
   /* A listing expires EXPIRE_AFTER_DAYS after its timestamp (missing date = stays). */
+  /* A listing also expires on its own stated deadline/interview date
+     in the description (mirrors deadline_passed in scripts/build.py). */
+  function deadlinePassed(job) {
+    var m = /(?:last date to apply|apply before|apply by|closing date|deadline|walk[- ]in interview)[^0-9A-Za-z]{0,30}(?:(?:monday|tuesday|wednesday|thursday|friday|saturday|sunday),?\s*)?(?:(\d{1,2})\s+([A-Za-z]+)\s+(\d{4})|([A-Za-z]+)\s+(\d{1,2}),\s*(\d{4}))/i
+      .exec(String(job.description || ""));
+    if (!m) return false;
+    var months = {january:0,february:1,march:2,april:3,may:4,june:5,july:6,
+      august:7,september:8,october:9,november:10,december:11};
+    var dl;
+    if (m[1]) {
+      if (!(m[2].toLowerCase() in months)) return false;
+      dl = new Date(+m[3], months[m[2].toLowerCase()], +m[1]);
+    } else {
+      if (!(m[4].toLowerCase() in months)) return false;
+      dl = new Date(+m[6], months[m[4].toLowerCase()], +m[5]);
+    }
+    var today = new Date(); today.setHours(0, 0, 0, 0);
+    return dl < today;
+  }
+
   function isExpired(job) {
+    if (deadlinePassed(job)) return true;
     var t = Date.parse(job.timestamp);
     return !isNaN(t) && (Date.now() - t) / 864e5 > EXPIRE_AFTER_DAYS;
   }
