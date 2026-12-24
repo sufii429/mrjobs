@@ -1968,7 +1968,7 @@
   },
   {
     "id": "job-178",
-    "timestamp": "2026-11-20T16:07:00+05:00",
+    "timestamp": "2026-12-24T16:00:00+05:00",
     "company": "Medisure Laboratories",
     "title": "Medical Information Officer (MIO)",
     "location": "FAISALABAD",
@@ -4763,5 +4763,61 @@
     "contact": "923127748993",
     "featured": false,
     "applyLink": "https://wa.me/923127748993"
+  },
+  {
+    "id": "job-433",
+    "timestamp": "2026-12-24T16:00:00+05:00",
+    "company": "ATCO Laboratories Limited",
+    "title": "DSM / SDSM (Diabetes Segment)",
+    "location": "FAISALABAD",
+    "description": "ATCO Laboratories Limited requires a DSM / SDSM for its Diabetes Segment, based at Faisalabad.\n\nRequirements: Strong relationships with leading diabetologists and HCPs; proven experience in pharma and the diabetes segment; excellent team management and leadership skills.\n\nContact: Baqir Ali - send your CV on WhatsApp to apply.",
+    "contact": "923136525175",
+    "featured": false,
+    "applyLink": "https://wa.me/923136525175"
+  },
+  {
+    "id": "job-434",
+    "timestamp": "2026-12-24T16:00:00+05:00",
+    "company": "Wilsons Pharmaceuticals",
+    "title": "Sales Manager (North 1)",
+    "location": "RAWALPINDI",
+    "description": "Wilsons Pharmaceuticals requires a Sales Manager (North 1) for its Diabetes and Cardiometabolic Group, based at Rawalpindi.\n\nRequirements: Experience in the same position and specialty segment is essential; proven pharma sales background in diabetes / cardiometabolic; field team leadership; target achievement track record.\n\nContact: Send your CV on WhatsApp or call to apply.",
+    "contact": "923344724825",
+    "featured": false,
+    "applyLink": "https://wa.me/923344724825"
+  },
+  {
+    "id": "job-435",
+    "timestamp": "2026-12-24T16:00:00+05:00",
+    "company": "Wilsons Pharmaceuticals",
+    "title": "Area Sales Manager (ASM)",
+    "location": "RAWALPINDI",
+    "description": "Wilsons Pharmaceuticals requires an Area Sales Manager (ASM) for its Diabetes and Cardiometabolic Group, based at Rawalpindi.\n\nRequirements: Experience in the same position and specialty segment is essential; proven pharma sales background in diabetes / cardiometabolic; field team leadership; target achievement track record.\n\nContact: Send your CV on WhatsApp or call to apply.",
+    "contact": "923344724825",
+    "featured": false,
+    "applyLink": "https://wa.me/923344724825"
+  },
+  {
+    "id": "job-436",
+    "timestamp": "2026-12-24T16:00:00+05:00",
+    "company": "Brookes Pharmaceuticals Pvt Ltd",
+    "title": "Senior Territory Manager",
+    "location": "FAISALABAD",
+    "description": "Brookes Pharmaceuticals Pvt Ltd requires a Senior Territory Manager based at Faisalabad (GM Abad Belt). Product: Phlogin SR.\n\nRequirements: 1 year of experience.\n\nOffers: Handsome salary package (Rs. 75,000+); Monthly incentive policy; Internal promotions; Health insurance; Provident fund; Annual increment; Learning environment; Professional trainings.\n\nContact: Send your CV on WhatsApp to apply.",
+    "contact": "923327778058",
+    "featured": false,
+    "applyLink": "https://wa.me/923327778058",
+    "salary": "Rs. 75,000+"
+  },
+  {
+    "id": "job-437",
+    "timestamp": "2026-12-24T16:00:00+05:00",
+    "company": "ATCO Laboratories",
+    "title": "SPO (Cardio Metabolic Group)",
+    "location": "FAISALABAD",
+    "description": "ATCO Laboratories requires an SPO for its Cardio Metabolic Group, based at Faisalabad. Area: FIC, PC2, Samanabad, Shahkot, Sangla Jhumra.\n\nRequirements: Graduate; minimum 1 to 2 years experience in cardio.\n\nOffers: Competitive salary package; International tour; Bike policy; Monthly and quarterly incentive; Provident fund; Medical coverage (parents medical insurance); EOBI; Yearly bonus.\n\nContact: Send your CV on WhatsApp to apply.",
+    "contact": "923007606822",
+    "featured": false,
+    "applyLink": "https://wa.me/923007606822"
   }
 ]
