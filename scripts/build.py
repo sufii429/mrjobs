@@ -48,7 +48,7 @@ def safe_json_ld(obj):
     """json.dumps made safe for an HTML <script> block: escape <, >, &
     as unicode escapes so job text can never break out of the JSON-LD
     block (security audit 2026-10-21, finding 1)."""
-    return (json.dumps(obj, ensure_ascii=False, indent=2)
+    return (json.dumps(obj, ensure_ascii=False, separators=(",", ":"))
             .replace("&", "\\u0026").replace("<", "\\u003c").replace(">", "\\u003e"))
 
 

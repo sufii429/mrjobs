@@ -1,0 +1,16 @@
+# MrJobs
+
+> MrJobs is a free job board for Pakistan, with priority for pharmaceutical sales roles such as Medical Representative, Territory Manager and Area Manager, plus sales, office and data entry jobs. Job seekers apply directly to employers, usually via WhatsApp. MrJobs is a SilSilk project.
+
+## Main pages
+
+- [Home](https://mrjobs.top/): Latest jobs in Pakistan, pharma roles first.
+- [All jobs](https://mrjobs.top/all-jobs.html): Browse all open jobs on the board.
+- [Blog](https://mrjobs.top/blog/): Pharma hiring updates and career guidance.
+
+## About and policies
+
+- [About](https://mrjobs.top/about.html): What MrJobs is and who it serves.
+- [Contact](https://mrjobs.top/contact.html): Employers can submit vacancies free. Email hello@mrjobs.top.
+- [Privacy](https://mrjobs.top/privacy.html): Privacy notice.
+- [Terms](https://mrjobs.top/terms.html): Terms and conditions. MrJobs is a job board, not an employer.
