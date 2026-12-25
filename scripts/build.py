@@ -204,24 +204,13 @@ def urdu_city_span(location):
     return '<span class="city-ur">%s</span>' % ur
 
 
-# Google Analytics 4 (owner property, added 2026-10-21)
-GA_SNIPPET = (
-    '  <script async src="https://www.googletagmanager.com/gtag/js?id=G-QPQCFWE9EP"></script>\n'
-    '  <script>\n'
-    '    window.dataLayer = window.dataLayer || [];\n'
-    '    function gtag() { dataLayer.push(arguments); }\n'
-    "    gtag('js', new Date());\n"
-    "    gtag('config', 'G-QPQCFWE9EP');\n"
-    '  </script>\n'
-)
-
-# Google AdSense (added 2026-10-26; publisher ca-pub-6876303205254884).
-# Placed in the <head> of every generated page alongside the GA tag.
-ADSENSE_SNIPPET = (
-    '  <script>\n'
-    "    window.addEventListener('load', function () { var s = document.createElement('script'); s.async = true; s.src = 'https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-6876303205254884'; s.crossOrigin = 'anonymous'; document.head.appendChild(s); });\n"
-    '  </script>\n'
-)
+# Google Analytics 4 and AdSense load ONLY after cookie Accept.
+# The loader lives in assets/cookie-consent.js, so generated pages
+# carry no Google script in the head and nothing loads before a choice
+# or after Reject. HEAD_SNIPPETS stays as the empty placeholder the
+# templates already reference.
+GA_SNIPPET = ""
+ADSENSE_SNIPPET = ""
 HEAD_SNIPPETS = GA_SNIPPET + ADSENSE_SNIPPET
 
 # ------------------------------------------------------------ templates
@@ -246,7 +235,6 @@ PAGE_TMPL = """<!DOCTYPE html>
   <meta name="theme-color" content="#0d2450" />
   <link rel="icon" href="../assets/logo-icon.svg" type="image/svg+xml" />
   <link rel="preconnect" href="https://cdnjs.cloudflare.com" />
-  <link rel="preconnect" href="https://www.googletagmanager.com" />
   <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css" integrity="sha384-iw3OoTErCYJJB9mCa8LNS2hbsQ7M3C0EpIsO/H5+EGAkPGc6rk+V8i04oW/K5xq0" crossorigin="anonymous" referrerpolicy="no-referrer" media="print" onload="this.media='all'" />
   <noscript><link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css" /></noscript>
   <link rel="stylesheet" href="../assets/style.css?v=22" />
@@ -338,10 +326,10 @@ PAGE_TMPL = """<!DOCTYPE html>
         </ul>
       </div>
     </div>
-    <div class="footer-bottom">&copy; {year} MrJobs &ndash; Connecting Job Seekers with Pakistan&rsquo;s Pharma Industry<br />Built with ❤️ by <a href="https://sufyanaura.netlify.app/" target="_blank" rel="noopener">Sufyan Aura</a> &middot; A <a href="https://silsilk.com/" target="_blank" rel="noopener">SilSilk</a> project &middot; <a href="../privacy.html">Privacy</a> &middot; <a href="../cookie-policy.html">Cookie Policy</a> &middot; <a href="../terms.html">Terms &amp; Conditions</a> &middot; <a href="../contact.html">Contact</a></div>
+    <div class="footer-bottom">&copy; {year} MrJobs &ndash; Connecting Job Seekers with Pakistan&rsquo;s Pharma Industry<br />Built with ❤️ by <a href="https://sufyanaura.netlify.app/" target="_blank" rel="noopener">Sufyan Aura</a> &middot; A <a href="https://silsilk.com/" target="_blank" rel="noopener">SilSilk</a> project &middot; <a href="../privacy.html">Privacy</a> &middot; <a href="../cookie-policy.html">Cookie Policy</a> &middot; <a href="../terms.html">Terms &amp; Conditions</a> &middot; <a href="../contact.html">Contact</a> &middot; <button type="button" data-cookie-settings style="background:none;border:0;color:inherit;font:inherit;text-decoration:underline;cursor:pointer;padding:0">Cookie settings</button></div>
   </footer>
   <script src="../assets/share-card.js?v=1"></script>
-  <script src="../assets/cookie-consent.js?v=1"></script>
+  <script src="../assets/cookie-consent.js?v=2"></script>
 <script src="../assets/nav-dropdown.js?v=1"></script>
   <script>
     (function () {{
@@ -696,7 +684,7 @@ GUIDE_FOOTER = """
         </ul>
       </div>
     </div>
-    <div class="footer-bottom">&copy; {year} MrJobs &ndash; Connecting Job Seekers with Pakistan&rsquo;s Pharma Industry<br />Built with ❤️ by <a href="https://sufyanaura.netlify.app/" target="_blank" rel="noopener">Sufyan Aura</a> &middot; A <a href="https://silsilk.com/" target="_blank" rel="noopener">SilSilk</a> project &middot; <a href="../privacy.html">Privacy</a> &middot; <a href="../cookie-policy.html">Cookie Policy</a> &middot; <a href="../terms.html">Terms &amp; Conditions</a> &middot; <a href="../contact.html">Contact</a></div>
+    <div class="footer-bottom">&copy; {year} MrJobs &ndash; Connecting Job Seekers with Pakistan&rsquo;s Pharma Industry<br />Built with ❤️ by <a href="https://sufyanaura.netlify.app/" target="_blank" rel="noopener">Sufyan Aura</a> &middot; A <a href="https://silsilk.com/" target="_blank" rel="noopener">SilSilk</a> project &middot; <a href="../privacy.html">Privacy</a> &middot; <a href="../cookie-policy.html">Cookie Policy</a> &middot; <a href="../terms.html">Terms &amp; Conditions</a> &middot; <a href="../contact.html">Contact</a> &middot; <button type="button" data-cookie-settings style="background:none;border:0;color:inherit;font:inherit;text-decoration:underline;cursor:pointer;padding:0">Cookie settings</button></div>
   </footer>
   <script>
     document.getElementById('navToggle').addEventListener('click', function () {{
@@ -722,7 +710,6 @@ ARTICLE_TMPL = """<!DOCTYPE html>
   <meta name="theme-color" content="#0d2450" />
   <link rel="icon" href="../assets/logo-icon.svg" type="image/svg+xml" />
   <link rel="preconnect" href="https://cdnjs.cloudflare.com" />
-  <link rel="preconnect" href="https://www.googletagmanager.com" />
 {font_link}  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css" integrity="sha384-iw3OoTErCYJJB9mCa8LNS2hbsQ7M3C0EpIsO/H5+EGAkPGc6rk+V8i04oW/K5xq0" crossorigin="anonymous" referrerpolicy="no-referrer" media="print" onload="this.media='all'" />
   <noscript><link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css" /></noscript>
   <link rel="stylesheet" href="../assets/style.css?v=22" />
@@ -752,7 +739,7 @@ ARTICLE_TMPL = """<!DOCTYPE html>
     </article>
   </main>
 {g_footer}
-  <script src="../assets/cookie-consent.js?v=1"></script>
+  <script src="../assets/cookie-consent.js?v=2"></script>
 <script src="../assets/nav-dropdown.js?v=1"></script>
 </body>
 </html>
@@ -775,7 +762,6 @@ GUIDE_INDEX_TMPL = """<!DOCTYPE html>
   <link rel="icon" href="../assets/logo-icon.svg" type="image/svg+xml" />
   <link href="https://fonts.googleapis.com/css2?family=Noto+Nastaliq+Urdu:wght@400;600;700&display=swap" rel="stylesheet" />
   <link rel="preconnect" href="https://cdnjs.cloudflare.com" />
-  <link rel="preconnect" href="https://www.googletagmanager.com" />
   <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css" integrity="sha384-iw3OoTErCYJJB9mCa8LNS2hbsQ7M3C0EpIsO/H5+EGAkPGc6rk+V8i04oW/K5xq0" crossorigin="anonymous" referrerpolicy="no-referrer" media="print" onload="this.media='all'" />
   <noscript><link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css" /></noscript>
   <link rel="stylesheet" href="../assets/style.css?v=22" />
@@ -797,7 +783,7 @@ GUIDE_INDEX_TMPL = """<!DOCTYPE html>
     </div>
 {recommended}  </main>
 {g_footer}
-  <script src="../assets/cookie-consent.js?v=1"></script>
+  <script src="../assets/cookie-consent.js?v=2"></script>
 <script src="../assets/nav-dropdown.js?v=1"></script>
 </body>
 </html>
@@ -1038,7 +1024,7 @@ CITY_FOOTER = """
         </ul>
       </div>
     </div>
-    <div class="footer-bottom">&copy; {year} MrJobs &ndash; Connecting Job Seekers with Pakistan&rsquo;s Pharma Industry<br />Built with ❤️ by <a href="https://sufyanaura.netlify.app/" target="_blank" rel="noopener">Sufyan Aura</a> &middot; A <a href="https://silsilk.com/" target="_blank" rel="noopener">SilSilk</a> project &middot; <a href="../privacy.html">Privacy</a> &middot; <a href="../cookie-policy.html">Cookie Policy</a> &middot; <a href="../terms.html">Terms &amp; Conditions</a> &middot; <a href="../contact.html">Contact</a></div>
+    <div class="footer-bottom">&copy; {year} MrJobs &ndash; Connecting Job Seekers with Pakistan&rsquo;s Pharma Industry<br />Built with ❤️ by <a href="https://sufyanaura.netlify.app/" target="_blank" rel="noopener">Sufyan Aura</a> &middot; A <a href="https://silsilk.com/" target="_blank" rel="noopener">SilSilk</a> project &middot; <a href="../privacy.html">Privacy</a> &middot; <a href="../cookie-policy.html">Cookie Policy</a> &middot; <a href="../terms.html">Terms &amp; Conditions</a> &middot; <a href="../contact.html">Contact</a> &middot; <button type="button" data-cookie-settings style="background:none;border:0;color:inherit;font:inherit;text-decoration:underline;cursor:pointer;padding:0">Cookie settings</button></div>
   </footer>
   <script>
     document.getElementById('navToggle').addEventListener('click', function () {{
@@ -1068,7 +1054,6 @@ CITY_PAGE_TMPL = """<!DOCTYPE html>
   <meta name="theme-color" content="#0d2450" />
   <link rel="icon" href="../assets/logo-icon.svg" type="image/svg+xml" />
   <link rel="preconnect" href="https://cdnjs.cloudflare.com" />
-  <link rel="preconnect" href="https://www.googletagmanager.com" />
   <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css" integrity="sha384-iw3OoTErCYJJB9mCa8LNS2hbsQ7M3C0EpIsO/H5+EGAkPGc6rk+V8i04oW/K5xq0" crossorigin="anonymous" referrerpolicy="no-referrer" media="print" onload="this.media='all'" />
   <noscript><link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css" /></noscript>
   <link rel="stylesheet" href="../assets/style.css?v=22" />
@@ -1095,7 +1080,7 @@ CITY_PAGE_TMPL = """<!DOCTYPE html>
 {nearby_block}
   </main>
 {c_footer}
-  <script src="../assets/cookie-consent.js?v=1"></script>
+  <script src="../assets/cookie-consent.js?v=2"></script>
 <script src="../assets/nav-dropdown.js?v=1"></script>
 </body>
 </html>
@@ -1418,7 +1403,6 @@ ROLE_PAGE_TMPL = """<!DOCTYPE html>
   <meta name="theme-color" content="#0d2450" />
   <link rel="icon" href="../assets/logo-icon.svg" type="image/svg+xml" />
   <link rel="preconnect" href="https://cdnjs.cloudflare.com" />
-  <link rel="preconnect" href="https://www.googletagmanager.com" />
   <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css" integrity="sha384-iw3OoTErCYJJB9mCa8LNS2hbsQ7M3C0EpIsO/H5+EGAkPGc6rk+V8i04oW/K5xq0" crossorigin="anonymous" referrerpolicy="no-referrer" media="print" onload="this.media='all'" />
   <noscript><link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css" /></noscript>
   <link rel="stylesheet" href="../assets/style.css?v=22" />
@@ -1444,7 +1428,7 @@ ROLE_PAGE_TMPL = """<!DOCTYPE html>
 {role_cities_block}
   </main>
 {c_footer}
-  <script src="../assets/cookie-consent.js?v=1"></script>
+  <script src="../assets/cookie-consent.js?v=2"></script>
 <script src="../assets/nav-dropdown.js?v=1"></script>
 </body>
 </html>
