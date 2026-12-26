@@ -52,6 +52,21 @@ def safe_json_ld(obj):
             .replace("&", "\\u0026").replace("<", "\\u003c").replace(">", "\\u003e"))
 
 
+def breadcrumb_ld(items):
+    """BreadcrumbList JSON-LD script block. items: [(name, url or None)]."""
+    els = []
+    for i, (name, url) in enumerate(items, 1):
+        el = {"@type": "ListItem", "position": i, "name": name}
+        if url:
+            el["item"] = url
+        els.append(el)
+    return ('  <script type="application/ld+json">\n'
+            + safe_json_ld({"@context": "https://schema.org",
+                            "@type": "BreadcrumbList",
+                            "itemListElement": els})
+            + "\n  </script>")
+
+
 def write_page(rel, content):
     """Write a generated page, refusing any destination outside ROOT
     (security audit 2026-10-21, finding 3)."""
@@ -237,13 +252,14 @@ PAGE_TMPL = """<!DOCTYPE html>
   <link rel="preconnect" href="https://cdnjs.cloudflare.com" />
   <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css" integrity="sha384-iw3OoTErCYJJB9mCa8LNS2hbsQ7M3C0EpIsO/H5+EGAkPGc6rk+V8i04oW/K5xq0" crossorigin="anonymous" referrerpolicy="no-referrer" media="print" onload="this.media='all'" />
   <noscript><link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css" /></noscript>
-  <link rel="stylesheet" href="../assets/style.css?v=22" />
+  <link rel="stylesheet" href="../assets/style.css?v=23" />
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
   <link href="https://fonts.googleapis.com/css2?family=Archivo+Black&family=Noto+Nastaliq+Urdu:wght@500;700&display=swap" rel="stylesheet" />
   <script type="application/ld+json">
 {json_ld}
   </script>
+{breadcrumb_ld}
 {ga_snippet}
 </head>
 <body>
@@ -278,7 +294,7 @@ PAGE_TMPL = """<!DOCTYPE html>
   </nav>
 
   <main class="wrap">
-    <p class="crumbs"><a href="../">Home</a> &rsaquo; <a href="../all-jobs.html">All Jobs</a> &rsaquo; {crumb}</p>
+    <p class="crumbs">{crumbs}</p>
     <article class="job-detail">
       {badge}
       {poster_img}
@@ -326,7 +342,7 @@ PAGE_TMPL = """<!DOCTYPE html>
         </ul>
       </div>
     </div>
-    <div class="footer-bottom">&copy; {year} MrJobs &ndash; Connecting Job Seekers with Pakistan&rsquo;s Pharma Industry<br />Built with ❤️ by <a href="https://sufyanaura.netlify.app/" target="_blank" rel="noopener">Sufyan Aura</a> &middot; A <a href="https://silsilk.com/" target="_blank" rel="noopener">SilSilk</a> project &middot; <a href="../privacy.html">Privacy</a> &middot; <a href="../cookie-policy.html">Cookie Policy</a> &middot; <a href="../terms.html">Terms &amp; Conditions</a> &middot; <a href="../contact.html">Contact</a> &middot; <button type="button" data-cookie-settings style="background:none;border:0;color:inherit;font:inherit;text-decoration:underline;cursor:pointer;padding:0">Cookie settings</button></div>
+    <div class="footer-bottom">&copy; {year} MrJobs - Connecting Job Seekers with Pakistan&rsquo;s Pharma Industry<br />Built with ❤️ by <a href="https://sufyanaura.netlify.app/" target="_blank" rel="noopener">Sufyan Aura</a> &middot; A <a href="https://silsilk.com/" target="_blank" rel="noopener">SilSilk</a> project &middot; <a href="../privacy.html">Privacy</a> &middot; <a href="../cookie-policy.html">Cookie Policy</a> &middot; <a href="../terms.html">Terms &amp; Conditions</a> &middot; <a href="../contact.html">Contact</a> &middot; <button type="button" data-cookie-settings style="background:none;border:0;color:inherit;font:inherit;text-decoration:underline;cursor:pointer;padding:0">Cookie settings</button></div>
   </footer>
   <script src="../assets/share-card.js?v=1"></script>
   <script src="../assets/cookie-consent.js?v=2"></script>
@@ -495,19 +511,23 @@ def build_job_page(job):
     desc = str(job.get("description", "")).strip()
     apply = apply_href(job)
 
-    page_title = "%s | %s, %s | MrJobs" % (title, company, location)
-    if len(page_title) > 75:
-        short_company = company
-        for suf in (" (Pvt.) Ltd", " (Pvt) Ltd", " Pvt. Ltd",
-                    " (Private) Limited", " Limited", " Ltd"):
-            if short_company.endswith(suf):
-                short_company = short_company[: -len(suf)]
-                break
-        page_title = "%s | %s, %s | MrJobs" % (title, short_company, location)
-    if len(page_title) > 75:
-        page_title = "%s | %s | MrJobs" % (title, short_company)
+    # City always stays in the title (semantic Batch 2, 2026-12-26):
+    # same title+company in two cities must not share one page title.
+    # Length is trimmed from the job title, never from the city.
+    short_company = company
+    for suf in (" (Pvt.) Ltd", " (Pvt) Ltd", " Pvt. Ltd",
+                " (Private) Limited", " Limited", " Ltd"):
+        if short_company.endswith(suf):
+            short_company = short_company[: -len(suf)]
+            break
+    if location and location.lower() != "other":
+        suffix = " in %s | %s | MrJobs" % (location, short_company)
+    else:
+        suffix = " | %s | MrJobs" % short_company
+    page_title = title + suffix
     if len(page_title) > 78:
-        page_title = page_title[:76].rstrip() + "…"
+        keep = max(12, 77 - len(suffix))
+        page_title = title[:keep].rstrip() + "…" + suffix
     desc_snippet = " ".join(desc.split())
     meta_desc = "%s at %s in %s | %s" % (title, company, location, desc_snippet)
     if len(meta_desc) > 157:
@@ -553,6 +573,22 @@ def build_job_page(job):
     paras = "\n".join("        <p>%s</p>" % esc(p)
                       for p in desc.split("\n") if p.strip())
 
+    # Breadcrumb: Home, city hub when the city has one, then the job.
+    city_match = next(((c, sl) for c, sl in CITIES
+                       if c.lower() == location.lower()), None)
+    crumb_items = [("Home", SITE_URL + "/")]
+    crumbs_html = '<a href="../">Home</a> &rsaquo; '
+    if city_match:
+        crumb_items.append(("Pharma Jobs in %s" % city_match[0],
+                            SITE_URL + "/cities/%s.html" % city_match[1]))
+        crumbs_html += ('<a href="../cities/%s.html">Pharma Jobs in %s</a>'
+                        ' &rsaquo; ' % (city_match[1], esc(city_match[0])))
+    else:
+        crumb_items.append(("All Jobs", SITE_URL + "/all-jobs.html"))
+        crumbs_html += '<a href="../all-jobs.html">All Jobs</a> &rsaquo; '
+    crumb_items.append((title, canonical))
+    crumbs_html += esc(title)
+
     return PAGE_TMPL.format(
         ga_snippet=HEAD_SNIPPETS,
         page_title=esc(page_title),
@@ -560,7 +596,8 @@ def build_job_page(job):
         canonical=esc(canonical),
         og_title=esc("%s at %s (%s)" % (title, company, location)),
         json_ld=safe_json_ld(schema),
-        crumb=esc(title),
+        breadcrumb_ld=breadcrumb_ld(crumb_items),
+        crumbs=crumbs_html,
         badge=badge,
         poster_img=poster_img,
         h1=esc(title),
@@ -684,7 +721,7 @@ GUIDE_FOOTER = """
         </ul>
       </div>
     </div>
-    <div class="footer-bottom">&copy; {year} MrJobs &ndash; Connecting Job Seekers with Pakistan&rsquo;s Pharma Industry<br />Built with ❤️ by <a href="https://sufyanaura.netlify.app/" target="_blank" rel="noopener">Sufyan Aura</a> &middot; A <a href="https://silsilk.com/" target="_blank" rel="noopener">SilSilk</a> project &middot; <a href="../privacy.html">Privacy</a> &middot; <a href="../cookie-policy.html">Cookie Policy</a> &middot; <a href="../terms.html">Terms &amp; Conditions</a> &middot; <a href="../contact.html">Contact</a> &middot; <button type="button" data-cookie-settings style="background:none;border:0;color:inherit;font:inherit;text-decoration:underline;cursor:pointer;padding:0">Cookie settings</button></div>
+    <div class="footer-bottom">&copy; {year} MrJobs - Connecting Job Seekers with Pakistan&rsquo;s Pharma Industry<br />Built with ❤️ by <a href="https://sufyanaura.netlify.app/" target="_blank" rel="noopener">Sufyan Aura</a> &middot; A <a href="https://silsilk.com/" target="_blank" rel="noopener">SilSilk</a> project &middot; <a href="../privacy.html">Privacy</a> &middot; <a href="../cookie-policy.html">Cookie Policy</a> &middot; <a href="../terms.html">Terms &amp; Conditions</a> &middot; <a href="../contact.html">Contact</a> &middot; <button type="button" data-cookie-settings style="background:none;border:0;color:inherit;font:inherit;text-decoration:underline;cursor:pointer;padding:0">Cookie settings</button></div>
   </footer>
   <script>
     document.getElementById('navToggle').addEventListener('click', function () {{
@@ -712,13 +749,14 @@ ARTICLE_TMPL = """<!DOCTYPE html>
   <link rel="preconnect" href="https://cdnjs.cloudflare.com" />
 {font_link}  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css" integrity="sha384-iw3OoTErCYJJB9mCa8LNS2hbsQ7M3C0EpIsO/H5+EGAkPGc6rk+V8i04oW/K5xq0" crossorigin="anonymous" referrerpolicy="no-referrer" media="print" onload="this.media='all'" />
   <noscript><link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css" /></noscript>
-  <link rel="stylesheet" href="../assets/style.css?v=22" />
+  <link rel="stylesheet" href="../assets/style.css?v=23" />
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
   <link href="https://fonts.googleapis.com/css2?family=Archivo+Black&family=Noto+Nastaliq+Urdu:wght@500;700&display=swap" rel="stylesheet" />
   <script type="application/ld+json">
 {json_ld}
   </script>
+{breadcrumb_ld}
 {ga_snippet}
 </head>
 <body>
@@ -764,10 +802,11 @@ GUIDE_INDEX_TMPL = """<!DOCTYPE html>
   <link rel="preconnect" href="https://cdnjs.cloudflare.com" />
   <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css" integrity="sha384-iw3OoTErCYJJB9mCa8LNS2hbsQ7M3C0EpIsO/H5+EGAkPGc6rk+V8i04oW/K5xq0" crossorigin="anonymous" referrerpolicy="no-referrer" media="print" onload="this.media='all'" />
   <noscript><link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css" /></noscript>
-  <link rel="stylesheet" href="../assets/style.css?v=22" />
+  <link rel="stylesheet" href="../assets/style.css?v=23" />
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
   <link href="https://fonts.googleapis.com/css2?family=Archivo+Black&family=Noto+Nastaliq+Urdu:wght@500;700&display=swap" rel="stylesheet" />
+{breadcrumb_ld}
 {ga_snippet}
 </head>
 <body>
@@ -827,6 +866,12 @@ def build_article_page(art, lang):
     for before, anchor, after, href in art.get("body_links", []):
         links.append('      <p>%s<a href="%s">%s</a>%s</p>'
                      % (esc(before), esc(href), esc(anchor), esc(after)))
+    if lang == "en":
+        links.append(
+            '      <p>Ready to apply? See <a href="../cities/faisalabad.html">'
+            'pharma jobs in Faisalabad</a>, <a href="../cities/lahore.html">'
+            'pharma jobs in Lahore</a> and <a href="../roles/'
+            'medical-sales-jobs.html">medical sales jobs across Pakistan</a>.</p>')
     font_link = ('  <link rel="preconnect" href="https://fonts.googleapis.com" />\n'
                  '  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />\n'
                  '  <link href="https://fonts.googleapis.com/css2?family=Noto+Nastaliq+Urdu:wght@400;600;700&display=swap" rel="stylesheet" />\n') if is_ur else ""
@@ -843,6 +888,10 @@ def build_article_page(art, lang):
         og_title=esc(c["title"]),
         font_link=font_link,
         json_ld=safe_json_ld(schema),
+        breadcrumb_ld=breadcrumb_ld([
+            ("Home", SITE_URL + "/"),
+            ("Career Guide", SITE_URL + "/guide/"),
+            (c["title"], canonical)]),
         g_nav=GUIDE_NAV,
         crumb_guide=esc("Career Guide" if lang == "en" else "کیریئر گائیڈ"),
         crumb=esc(c["title"]),
@@ -926,6 +975,9 @@ def build_guide_index():
             % (esc(en["title"]), esc(ur["title"]), esc(en["desc"]),
                esc(art["slug"] + ".html"), esc(art["slug"] + "-urdu.html")))
     return GUIDE_INDEX_TMPL.format(
+        breadcrumb_ld=breadcrumb_ld([
+            ("Home", SITE_URL + "/"),
+            ("Career Guide", SITE_URL + "/guide/")]),
         ga_snippet=HEAD_SNIPPETS,
         site=SITE_URL,
         g_nav=GUIDE_NAV,
@@ -1024,7 +1076,7 @@ CITY_FOOTER = """
         </ul>
       </div>
     </div>
-    <div class="footer-bottom">&copy; {year} MrJobs &ndash; Connecting Job Seekers with Pakistan&rsquo;s Pharma Industry<br />Built with ❤️ by <a href="https://sufyanaura.netlify.app/" target="_blank" rel="noopener">Sufyan Aura</a> &middot; A <a href="https://silsilk.com/" target="_blank" rel="noopener">SilSilk</a> project &middot; <a href="../privacy.html">Privacy</a> &middot; <a href="../cookie-policy.html">Cookie Policy</a> &middot; <a href="../terms.html">Terms &amp; Conditions</a> &middot; <a href="../contact.html">Contact</a> &middot; <button type="button" data-cookie-settings style="background:none;border:0;color:inherit;font:inherit;text-decoration:underline;cursor:pointer;padding:0">Cookie settings</button></div>
+    <div class="footer-bottom">&copy; {year} MrJobs - Connecting Job Seekers with Pakistan&rsquo;s Pharma Industry<br />Built with ❤️ by <a href="https://sufyanaura.netlify.app/" target="_blank" rel="noopener">Sufyan Aura</a> &middot; A <a href="https://silsilk.com/" target="_blank" rel="noopener">SilSilk</a> project &middot; <a href="../privacy.html">Privacy</a> &middot; <a href="../cookie-policy.html">Cookie Policy</a> &middot; <a href="../terms.html">Terms &amp; Conditions</a> &middot; <a href="../contact.html">Contact</a> &middot; <button type="button" data-cookie-settings style="background:none;border:0;color:inherit;font:inherit;text-decoration:underline;cursor:pointer;padding:0">Cookie settings</button></div>
   </footer>
   <script>
     document.getElementById('navToggle').addEventListener('click', function () {{
@@ -1056,13 +1108,14 @@ CITY_PAGE_TMPL = """<!DOCTYPE html>
   <link rel="preconnect" href="https://cdnjs.cloudflare.com" />
   <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css" integrity="sha384-iw3OoTErCYJJB9mCa8LNS2hbsQ7M3C0EpIsO/H5+EGAkPGc6rk+V8i04oW/K5xq0" crossorigin="anonymous" referrerpolicy="no-referrer" media="print" onload="this.media='all'" />
   <noscript><link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css" /></noscript>
-  <link rel="stylesheet" href="../assets/style.css?v=22" />
+  <link rel="stylesheet" href="../assets/style.css?v=23" />
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
   <link href="https://fonts.googleapis.com/css2?family=Archivo+Black&family=Noto+Nastaliq+Urdu:wght@500;700&display=swap" rel="stylesheet" />
   <script type="application/ld+json">
 {json_ld}
   </script>
+{breadcrumb_ld}
 {ga_snippet}
 </head>
 <body>
@@ -1071,6 +1124,7 @@ CITY_PAGE_TMPL = """<!DOCTYPE html>
     <p class="crumbs"><a href="../">Home</a> &rsaquo; {h1}</p>
     <h1>{h1}</h1>
     {intro_block}
+    <h2>Latest pharma jobs in {city}</h2>
     <div class="city-jobs">
 {job_rows}
     </div>
@@ -1092,12 +1146,12 @@ CITY_PAGE_TMPL = """<!DOCTYPE html>
 CITY_INTROS = {
     "lahore": [
         "Lahore is the largest pharma market in Punjab. Many national companies and distribution networks have their head offices here. Big teaching hospitals, such as Mayo Hospital, Services Hospital, Jinnah Hospital and Shaikh Zayed Hospital, anchor large territories. Most specialty segments, like cardiology, gynae, neuro and diabetes, run their own teams here.",
-        "Territories in Lahore are drawn by zones, not by the whole city. A rep may cover the Gulberg–Model Town belt, the old city and its hospital clusters, or the fast-growing housing societies on the edge of the city. Head offices sit here, so Lahore also sees the most senior-level openings and the fastest interview cycles.",
+        "Territories in Lahore are drawn by zones, not by the whole city. A rep may cover the Gulberg-Model Town belt, the old city and its hospital clusters, or the fast-growing housing societies on the edge of the city. Head offices sit here, so Lahore also sees the most senior-level openings and the fastest interview cycles.",
         "Competition for good Lahore territories is real. Companies hiring here can pick from experienced candidates. Fresh candidates do get in, mostly through trainee openings and smaller territories first.",
     ],
     "karachi": [
         "Karachi is the largest city of Pakistan and its business capital. Many pharma companies keep their head offices and main distribution here. Aga Khan University Hospital, Jinnah Postgraduate Medical Centre, Civil Hospital and a large private sector give the city some of the biggest prescription volumes in the country.",
-        "Karachi territories are drawn by district and corridor. A rep might cover the Saddar–Clifton belt, the Gulshan and North Nazimabad corridors, or the industrial Korangi side. Travel time is a real factor in this city. Managers value reps who plan their routes well and know their areas street by street.",
+        "Karachi territories are drawn by district and corridor. A rep might cover the Saddar-Clifton belt, the Gulshan and North Nazimabad corridors, or the industrial Korangi side. Travel time is a real factor in this city. Managers value reps who plan their routes well and know their areas street by street.",
         "Many companies have their head offices here, so Karachi has openings at every level, from trainee MR to national roles. Specialty and hospital portfolios are stronger here than in most cities.",
     ],
     "faisalabad": [
@@ -1273,7 +1327,7 @@ def nearby_block(slug):
 
 def build_city_page(city, slug, city_jobs_list):
     canonical = SITE_URL + "/cities/%s.html" % slug
-    og_title = "Pharma Jobs in %s – MrJobs" % city
+    og_title = "Pharma Jobs in %s | MrJobs" % city
     meta_desc = ("Latest pharma jobs in %s: Medical Representative, TM, AM "
                  "& more at Pakistan's top pharma companies. Apply via "
                  "WhatsApp on MrJobs." % city)
@@ -1286,7 +1340,7 @@ def build_city_page(city, slug, city_jobs_list):
         rows.append(
             '      <div class="city-job">'
             + ('<span class="badge new">NEW</span>' if is_new else "")
-            + '<h2><a href="../%s">%s</a></h2>' % (esc(job_url_path(job)),
+            + '<h3><a href="../%s">%s</a></h3>' % (esc(job_url_path(job)),
                                                   esc(job.get("title", "")))
             + '<div class="job-meta"><i class="fas fa-building"></i><span>%s</span></div>'
               % esc(job.get("company", ""))
@@ -1331,6 +1385,9 @@ def build_city_page(city, slug, city_jobs_list):
         canonical=esc(canonical),
         og_title=esc(og_title),
         json_ld=json_ld,
+        breadcrumb_ld=breadcrumb_ld([
+            ("Home", SITE_URL + "/"),
+            ("Pharma Jobs in %s" % city, canonical)]),
         c_nav=CITY_NAV,
         h1=esc("Pharma Jobs in %s" % city),
         intro_block=city_intro_block(city, slug),
@@ -1405,13 +1462,14 @@ ROLE_PAGE_TMPL = """<!DOCTYPE html>
   <link rel="preconnect" href="https://cdnjs.cloudflare.com" />
   <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css" integrity="sha384-iw3OoTErCYJJB9mCa8LNS2hbsQ7M3C0EpIsO/H5+EGAkPGc6rk+V8i04oW/K5xq0" crossorigin="anonymous" referrerpolicy="no-referrer" media="print" onload="this.media='all'" />
   <noscript><link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css" /></noscript>
-  <link rel="stylesheet" href="../assets/style.css?v=22" />
+  <link rel="stylesheet" href="../assets/style.css?v=23" />
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
   <link href="https://fonts.googleapis.com/css2?family=Archivo+Black&family=Noto+Nastaliq+Urdu:wght@500;700&display=swap" rel="stylesheet" />
   <script type="application/ld+json">
 {json_ld}
   </script>
+{breadcrumb_ld}
 {ga_snippet}
 </head>
 <body>
@@ -1420,6 +1478,7 @@ ROLE_PAGE_TMPL = """<!DOCTYPE html>
     <p class="crumbs"><a href="../">Home</a> &rsaquo; {h1}</p>
     <h1>{h1}</h1>
 {intro_block}
+    <h2>Live openings</h2>
     <div class="city-jobs">
 {job_rows}
     </div>
@@ -1459,7 +1518,7 @@ def build_role_page(role_jobs, cfg):
         rows.append(
             '      <div class="city-job">'
             + ('<span class="badge new">NEW</span>' if is_new else "")
-            + '<h2><a href="../%s">%s</a></h2>' % (esc(job_url_path(job)),
+            + '<h3><a href="../%s">%s</a></h3>' % (esc(job_url_path(job)),
                                                   esc(job.get("title", "")))
             + '<div class="job-meta"><i class="fas fa-building"></i><span>%s</span></div>'
               % esc(job.get("company", ""))
@@ -1500,6 +1559,9 @@ def build_role_page(role_jobs, cfg):
         canonical=esc(canonical),
         og_title=esc(og_title),
         json_ld=json_ld,
+        breadcrumb_ld=breadcrumb_ld([
+            ("Home", SITE_URL + "/"),
+            (cfg["h1"], canonical)]),
         c_nav=CITY_NAV,
         h1=esc(cfg["h1"]),
         intro_block=intro,
@@ -1565,7 +1627,7 @@ ROLE_PAGES = [
     {
         "path": "roles/medical-sales-jobs.html",
         "page_title": "Medical Sales Jobs in Pakistan | MrJobs",
-        "og_title": "Medical Sales Jobs in Pakistan \u2013 MrJobs",
+        "og_title": "Medical Sales Jobs in Pakistan | MrJobs",
         "meta_desc": ("Live medical sales jobs and medical representative "
                       "jobs in Pakistan: openings at top pharma companies, "
                       "with the role, requirements and how to apply. "
@@ -1582,7 +1644,7 @@ ROLE_PAGES = [
     {
         "path": "roles/territory-manager-jobs.html",
         "page_title": "Territory Manager Jobs in Pakistan | MrJobs",
-        "og_title": "Territory Manager Jobs in Pakistan \u2013 MrJobs",
+        "og_title": "Territory Manager Jobs in Pakistan | MrJobs",
         "meta_desc": ("Live territory manager jobs in Pakistan: TM, STM and "
                       "territory sales manager openings at pharma companies, "
                       "with requirements and how to apply. Updated daily on "
@@ -1635,8 +1697,8 @@ def build_roles(active_jobs, pages):
 # The committed files keep the empty markers; the fill is regenerated
 # on every deploy, exactly like jobs/, cities/ and the sitemap.
 BOARD_PAGES = [
-    ("index.html", "Jobs in Pakistan – MrJobs", SITE_URL + "/"),
-    ("all-jobs.html", "All Jobs in Pakistan – MrJobs",
+    ("index.html", "Jobs in Pakistan | MrJobs", SITE_URL + "/"),
+    ("all-jobs.html", "All Jobs in Pakistan | MrJobs",
      SITE_URL + "/all-jobs.html"),
 ]
 ITEMLIST_START = "<!-- BUILD:ITEMLIST -->"
@@ -1679,7 +1741,7 @@ def board_card_html(job, idx):
     else:
         badge = ""
     parts = ['<article class="job-card">' + badge]
-    parts.append("<h2>%s</h2>" % esc(job.get("title", "")))
+    parts.append("<h3>%s</h3>" % esc(job.get("title", "")))
     parts.append('<div class="job-meta"><i class="fas fa-building"></i>'
                  "<span>%s</span></div>" % esc(job.get("company", "")))
     if is_top20(job):

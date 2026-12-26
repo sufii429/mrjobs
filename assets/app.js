@@ -254,7 +254,7 @@
     }
     return '' +
       '<article class="job-card">' + badge +
-      '<h2>' + escapeHtml(job.title) + '</h2>' +
+      '<h3>' + escapeHtml(job.title) + '</h3>' +
       '<div class="job-meta"><i class="fas fa-building"></i><span>' + escapeHtml(job.company) + '</span></div>' +
       (job._top20 ? '<div class="job-meta topco"><i class="fas fa-award"></i><span>Top 20 Pharma Company</span></div>' : '') +
       '<div class="job-meta"><i class="fas fa-map-marker-alt"></i><span>' + escapeHtml(job.location) + '</span>' + cityUrduSpan(job.location) + '</div>' +
