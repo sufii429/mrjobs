@@ -2243,7 +2243,7 @@
   },
   {
     "id": "job-203",
-    "timestamp": "2026-12-10T15:59:29+05:00",
+    "timestamp": "2026-12-27T16:00:00+05:00",
     "company": "Genix Pharma",
     "title": "TM / STM",
     "location": "FAISALABAD",
@@ -4932,5 +4932,61 @@
     "featured": false,
     "applyLink": "https://wa.me/923219667014",
     "salary": "Rs. 40,000+ Gross"
+  },
+  {
+    "id": "job-448",
+    "timestamp": "2026-12-27T16:00:00+05:00",
+    "company": "M&P Pharma (Bayer Division)",
+    "title": "Product Specialist (Derma Group)",
+    "location": "FAISALABAD",
+    "description": "M&P Pharma (Bayer Division) requires a Product Specialist (Derma Group) based at Faisalabad. Bases: FSD 1, Samundri and Jaranwala. Products: Berocca, Redoxon, Canesten Range, Priorin Shampoo and Priorin Capsules.\n\nRequirements: Graduate; minimum 1 year experience; good communication skills; territory knowledge.\n\nOffers: Attractive gross salary Rs. 45,000 to 50,000; Provident fund; Medical insurance; Annual bonus; Gratuity.\n\nContact: SM - send your CV on WhatsApp to apply.",
+    "contact": "923017345250",
+    "featured": false,
+    "applyLink": "https://wa.me/923017345250",
+    "salary": "Rs. 45,000 - 50,000 Gross"
+  },
+  {
+    "id": "job-449",
+    "timestamp": "2026-12-27T16:00:00+05:00",
+    "company": "ATCO Laboratories",
+    "title": "DSM",
+    "location": "LAHORE",
+    "description": "ATCO Laboratories requires a DSM based at Lahore. Male candidates only.\n\nRequirements: Minimum 2 years experience; Paeds experience will be an additional advantage; age limit 35 years.\n\nOffers: Attractive salary package; Monthly incentive; Provident fund on confirmation; Annual increment; Future growth; Learning environment.\n\nSend your CV on WhatsApp to apply.",
+    "contact": "923314188890",
+    "featured": false,
+    "applyLink": "https://wa.me/923314188890"
+  },
+  {
+    "id": "job-450",
+    "timestamp": "2026-12-27T16:00:00+05:00",
+    "company": "CKIN International Ltd",
+    "title": "Field Manager",
+    "location": "RAWALPINDI",
+    "description": "CKIN International Ltd requires a Field Manager (individual working) based at Rawalpindi. The company markets imported products of Poland's international brands Pharmaceris and Lirene. Portfolio: Dermatology / Aesthetic.\n\nRequirements: BSc / BA; 2 to 3 years experience in Aesthetic and Dermatology.\n\nOffers: Attractive salary package (negotiable according to experience); Lucrative incentive; Career growth; Friendly environment.\n\nSend your CV on WhatsApp only to apply.",
+    "contact": "923027307274",
+    "featured": false,
+    "applyLink": "https://wa.me/923027307274"
+  },
+  {
+    "id": "job-451",
+    "timestamp": "2026-12-27T16:00:00+05:00",
+    "company": "OBS Pharma (Private) Limited",
+    "title": "Sales Manager",
+    "location": "LAHORE",
+    "description": "OBS Pharma (Private) Limited requires a Sales Manager based at Lahore.\n\nEducation: Bachelor's degree in Business Administration, Marketing, Science or a related field.\n\nExperience: 8 to 9 years pharmaceutical industry experience in Gyne, Derma or General Medicines.\n\nKey responsibilities: Develop regional sales strategies; prepare sales forecasts and market analysis; identify new business opportunities; lead and manage the sales team; plan and execute marketing campaigns; monitor industry trends and competitor activities; ensure compliance with regulations and policies.\n\nApply by email to career@obs.com.pk.",
+    "contact": "career@obs.com.pk",
+    "featured": false,
+    "applyLink": "mailto:career@obs.com.pk"
+  },
+  {
+    "id": "job-452",
+    "timestamp": "2026-12-27T16:00:00+05:00",
+    "company": "OBS Pharma (Private) Limited",
+    "title": "Sales Manager",
+    "location": "ISLAMABAD",
+    "description": "OBS Pharma (Private) Limited requires a Sales Manager based at Islamabad.\n\nEducation: Bachelor's degree in Business Administration, Marketing, Science or a related field.\n\nExperience: 8 to 9 years pharmaceutical industry experience in Gyne, Derma or General Medicines.\n\nKey responsibilities: Develop regional sales strategies; prepare sales forecasts and market analysis; identify new business opportunities; lead and manage the sales team; plan and execute marketing campaigns; monitor industry trends and competitor activities; ensure compliance with regulations and policies.\n\nApply by email to career@obs.com.pk.",
+    "contact": "career@obs.com.pk",
+    "featured": false,
+    "applyLink": "mailto:career@obs.com.pk"
   }
 ]
