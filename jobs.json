@@ -435,7 +435,7 @@
   },
   {
     "id": "job-39",
-    "timestamp": "2026-11-25T16:00:29+05:00",
+    "timestamp": "2026-12-28T16:00:00+05:00",
     "company": "CCL Pharmaceuticals",
     "title": "Medical Information and Relationships Officer",
     "location": "FAISALABAD",
@@ -3905,7 +3905,7 @@
   },
   {
     "id": "job-355",
-    "timestamp": "2026-12-16T16:05:00+05:00",
+    "timestamp": "2026-12-28T16:00:00+05:00",
     "company": "Standpharm Pvt Ltd",
     "title": "MSO (General Group)",
     "location": "FAISALABAD",
@@ -4988,5 +4988,60 @@
     "contact": "career@obs.com.pk",
     "featured": false,
     "applyLink": "mailto:career@obs.com.pk"
+  },
+  {
+    "id": "job-453",
+    "timestamp": "2026-12-28T16:00:00+05:00",
+    "company": "OBS Pharma (Private) Limited",
+    "title": "Sales Manager",
+    "location": "KARACHI",
+    "description": "OBS Pharma (Private) Limited requires a Sales Manager based at Karachi.\n\nEducation: Bachelor's degree in Business Administration, Marketing, Science or a related field.\n\nExperience: 8 to 9 years pharmaceutical industry experience in Gyne, Derma or General Medicines.\n\nKey responsibilities: Develop regional sales strategies; prepare sales forecasts and market analysis; identify new business opportunities; lead and manage the sales team; plan and execute marketing campaigns; monitor industry trends and competitor activities; ensure compliance with regulations and policies.\n\nApply by email to career@obs.com.pk.",
+    "contact": "career@obs.com.pk",
+    "featured": false,
+    "applyLink": "mailto:career@obs.com.pk"
+  },
+  {
+    "id": "job-454",
+    "timestamp": "2026-12-28T16:00:00+05:00",
+    "company": "PDH Pharma",
+    "title": "MIO",
+    "location": "FAISALABAD",
+    "description": "PDH Pharma requires MIOs based at Faisalabad (2 vacancies: Satiana Road Belt and Sargodha Road Belt). Products: Calcium P, Alkacitron.\n\nRequirements: Graduate (BA / B.Com / BSc); minimum 1 year experience in a reputable company; young, energetic and self-motivated candidate.\n\nOffers: Attractive Salary Package; Annual Increment; Learning Environment; Fast Career Growth; Internal Promotions; Monthly Incentive Policy.\n\nSend your CV on WhatsApp to apply.",
+    "contact": "923226258186",
+    "featured": false,
+    "applyLink": "https://wa.me/923226258186"
+  },
+  {
+    "id": "job-455",
+    "timestamp": "2026-12-28T16:00:00+05:00",
+    "company": "OBS AGP Pharmaceuticals",
+    "title": "Zonal Sales Manager",
+    "location": "FAISALABAD",
+    "description": "OBS AGP Pharmaceuticals, a leading pharmaceutical manufacturing company, requires a Zonal Sales Manager based at Faisalabad.\n\nEducation: BSc / MBA Marketing.\n\nExperience: 4 years as Manager.\n\nSkills: Team Coordination; Sales Management; Leadership; Communication Skills; Planning and Reporting; strong MS Excel and PowerPoint skills.\n\nSalary and benefits: Handsome Salary Package; Medical; Car on joining; PF.\n\nContact: Javaid Iqbal - share your CV on WhatsApp to apply.",
+    "contact": "923336600994",
+    "featured": false,
+    "applyLink": "https://wa.me/923336600994"
+  },
+  {
+    "id": "job-456",
+    "timestamp": "2026-12-28T16:00:00+05:00",
+    "company": "NOVAPEX Pharmaceuticals",
+    "title": "SSPO / SE (Gyne Group)",
+    "location": "FAISALABAD",
+    "description": "NOVAPEX Pharmaceuticals requires an SSPO / SE for the Gyne Group, based at Faisalabad. Area: Satiana Road PC1, PC2.\n\nRequirements: Graduation (BA / BSc / B.Com); minimum 6 months to 1 year experience.\n\nOffers: Attractive Salary Package; Friendly Environment; Learning Atmosphere; Internal Promotion; Bike Policy.\n\nContact: Abdul Wahab (ASM) - send your CV on WhatsApp to apply.",
+    "contact": "923246896146",
+    "featured": false,
+    "applyLink": "https://wa.me/923246896146"
+  },
+  {
+    "id": "job-457",
+    "timestamp": "2026-12-28T16:00:00+05:00",
+    "company": "Pacific Pharmaceutical",
+    "title": "SPO (Gastro Group)",
+    "location": "FAISALABAD",
+    "description": "Pacific Pharmaceutical requires an SPO for the Gastro Group (seat extension), based at Satiana Road, Madina Town and Canal Road Belt, Faisalabad.\n\nRequirements: Graduate; minimum 1 year experience.\n\nOffers: Attractive Salary Package; Monthly Incentive; Internal Promotion; Annual Increments; Career Growth; Learning Environment; Dedicated Area; International Tours.\n\nSend your CV on WhatsApp to apply. RSM Usman can also be contacted on 923000702793.",
+    "contact": "923018557739",
+    "featured": false,
+    "applyLink": "https://wa.me/923018557739"
   }
 ]
