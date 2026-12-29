@@ -424,7 +424,7 @@
   },
   {
     "id": "job-38",
-    "timestamp": "2026-10-20",
+    "timestamp": "2026-12-29T16:00:00+05:00",
     "company": "Helix Pharmaceuticals",
     "title": "TM, STM, FE",
     "location": "FAISALABAD",
@@ -3178,7 +3178,7 @@
   },
   {
     "id": "job-288",
-    "timestamp": "2026-12-23T16:00:00+05:00",
+    "timestamp": "2026-12-29T16:00:00+05:00",
     "company": "confidential",
     "title": "Female Territory Manager (Gyn/Peeds Group)",
     "location": "FAISALABAD",
@@ -3762,7 +3762,7 @@
   },
   {
     "id": "job-342",
-    "timestamp": "2026-12-17T16:06:00+05:00",
+    "timestamp": "2026-12-29T16:00:00+05:00",
     "company": "Pharmedic Laboratory (Pvt) Ltd.",
     "title": "SPO / Sr. SPO",
     "location": "FAISALABAD",
@@ -5043,5 +5043,60 @@
     "contact": "923018557739",
     "featured": false,
     "applyLink": "https://wa.me/923018557739"
+  },
+  {
+    "id": "job-458",
+    "timestamp": "2026-12-29T16:00:00+05:00",
+    "company": "Raazee Therapeutics",
+    "title": "Order Booker",
+    "location": "LAHORE",
+    "description": "Raazee Therapeutics requires an Order Booker for Lahore (all areas).\n\nResponsibilities: Visit assigned medical stores to generate orders and achieve daily and monthly sales targets.\n\nRequirements: 1 to 2 years experience in a pharmaceutical company or pharmaceutical distribution company; must have own bike.\n\nSend your CV on WhatsApp to apply.",
+    "contact": "923114494150",
+    "featured": false,
+    "applyLink": "https://wa.me/923114494150"
+  },
+  {
+    "id": "job-459",
+    "timestamp": "2026-12-29T16:00:00+05:00",
+    "company": "Martin Dow Ltd",
+    "title": "TM, STM & AFM (Cardio Metabolic Group)",
+    "location": "JHANG",
+    "description": "Martin Dow Ltd urgently requires an energetic and hardworking candidate for TM, STM & AFM, Jhang base, Cardio Metabolic Group.\n\nRequirements: Minimum graduation; minimum 1 year or more experience.\n\nOffers: Attractive salary package; fast career growth; internal promotions; handsome monthly incentives and other benefits.\n\nSend your CV on WhatsApp to the FM to apply.",
+    "contact": "923458654047",
+    "featured": false,
+    "applyLink": "https://wa.me/923458654047"
+  },
+  {
+    "id": "job-460",
+    "timestamp": "2026-12-29T16:00:00+05:00",
+    "company": "Davis Pharmaceuticals",
+    "title": "SPO",
+    "location": "FAISALABAD",
+    "description": "Davis Pharmaceuticals is hiring SPOs for Faisalabad.\n\nOffers: Promoting the trade trading; training & development; growth opportunities; internal promotion; attractive salary package & incentive.\n\nContact Adeel Ahmed, RSM Faisalabad, on WhatsApp only to apply.",
+    "contact": "923137032051",
+    "featured": false,
+    "applyLink": "https://wa.me/923137032051"
+  },
+  {
+    "id": "job-461",
+    "timestamp": "2026-12-29T16:00:00+05:00",
+    "company": "Scilife Pharma",
+    "title": "Medical Representative (S.I.M, Lochol Brand Group)",
+    "location": "FAISALABAD",
+    "description": "Scilife Pharma urgently requires an energetic and hardworking Medical Representative (S.I.M) for Faisalabad base, DHQ + PC2 + Samnabad belt, Lochol Brand Group. Seat vacant.\n\nRequirements: Must be graduate (B.A, BSc or B.Com); experienced and fresh candidates can apply.\n\nOffers: Attractive salary package; learning atmosphere; fast career growth; internal promotions; handsome monthly incentive; medical insurance from day first; foreign tour on achievement.\n\nSend your CV on WhatsApp to Muhammad Usama Akhtar, ASM, to apply.",
+    "contact": "923064646716",
+    "featured": false,
+    "applyLink": "https://wa.me/923064646716"
+  },
+  {
+    "id": "job-462",
+    "timestamp": "2026-12-29T16:00:00+05:00",
+    "company": "Herbion Pakistan (Pvt.) Ltd",
+    "title": "Assistant Manager / Executive, Warehouse",
+    "location": "ISLAMABAD",
+    "description": "Herbion Pakistan (Pvt.) Ltd requires an Assistant Manager / Executive, Warehouse for its Islamabad Plant.\n\nRequirements: Pharm-D; 5 to 6 years relevant experience in the pharmaceutical industry.\n\nResponsibilities: Daily warehouse operations including receiving, storage, issuance, inventory control and stock reconciliation; compliance with GMP, warehouse SOPs, safety standards and regulatory requirements; accurate inventory records and appropriate storage conditions.\n\nApply by email at careers.pk@herbion.com with the subject \"Assistant Manager / Executive (Warehouse) - Islamabad\".",
+    "contact": "careers.pk@herbion.com",
+    "featured": false,
+    "applyLink": "mailto:careers.pk@herbion.com"
   }
 ]
