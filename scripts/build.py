@@ -248,6 +248,7 @@ PAGE_TMPL = """<!DOCTYPE html>
   <meta name="twitter:description" content="{meta_desc}" />
   <meta name="twitter:image" content="https://mrjobs.top/og-image-poster.webp" />
   <meta name="theme-color" content="#0d2450" />
+  <link rel="manifest" href="/site.webmanifest" />
   <link rel="icon" href="../assets/logo-icon.svg" type="image/svg+xml" />
   <link rel="preconnect" href="https://cdnjs.cloudflare.com" />
   <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css" integrity="sha384-iw3OoTErCYJJB9mCa8LNS2hbsQ7M3C0EpIsO/H5+EGAkPGc6rk+V8i04oW/K5xq0" crossorigin="anonymous" referrerpolicy="no-referrer" media="print" onload="this.media='all'" />
@@ -649,6 +650,7 @@ def minimal_sitemap():
         (SITE_URL + "/cities/islamabad.html", None, "daily", "0.9"),
         (SITE_URL + "/roles/medical-sales-jobs.html", None, "daily", "0.9"),
         (SITE_URL + "/roles/territory-manager-jobs.html", None, "daily", "0.9"),
+        (SITE_URL + "/roles/product-specialist-jobs.html", None, "daily", "0.9"),
         (SITE_URL + "/about.html", None, "monthly", "0.5"),
         (SITE_URL + "/privacy.html", None, "monthly", "0.3"),
         (SITE_URL + "/cookie-policy.html", None, "monthly", "0.3"),
@@ -745,6 +747,7 @@ ARTICLE_TMPL = """<!DOCTYPE html>
   <meta property="og:url" content="{canonical}" />
   <meta property="og:site_name" content="MrJobs" />
   <meta name="theme-color" content="#0d2450" />
+  <link rel="manifest" href="/site.webmanifest" />
   <link rel="icon" href="../assets/logo-icon.svg" type="image/svg+xml" />
   <link rel="preconnect" href="https://cdnjs.cloudflare.com" />
 {font_link}  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css" integrity="sha384-iw3OoTErCYJJB9mCa8LNS2hbsQ7M3C0EpIsO/H5+EGAkPGc6rk+V8i04oW/K5xq0" crossorigin="anonymous" referrerpolicy="no-referrer" media="print" onload="this.media='all'" />
@@ -797,6 +800,7 @@ GUIDE_INDEX_TMPL = """<!DOCTYPE html>
   <meta property="og:url" content="{site}/guide/" />
   <meta property="og:site_name" content="MrJobs" />
   <meta name="theme-color" content="#0d2450" />
+  <link rel="manifest" href="/site.webmanifest" />
   <link rel="icon" href="../assets/logo-icon.svg" type="image/svg+xml" />
   <link href="https://fonts.googleapis.com/css2?family=Noto+Nastaliq+Urdu:wght@400;600;700&display=swap" rel="stylesheet" />
   <link rel="preconnect" href="https://cdnjs.cloudflare.com" />
@@ -1104,6 +1108,7 @@ CITY_PAGE_TMPL = """<!DOCTYPE html>
   <meta name="twitter:description" content="{meta_desc}" />
   <meta name="twitter:image" content="https://mrjobs.top/og-image-poster.webp" />
   <meta name="theme-color" content="#0d2450" />
+  <link rel="manifest" href="/site.webmanifest" />
   <link rel="icon" href="../assets/logo-icon.svg" type="image/svg+xml" />
   <link rel="preconnect" href="https://cdnjs.cloudflare.com" />
   <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css" integrity="sha384-iw3OoTErCYJJB9mCa8LNS2hbsQ7M3C0EpIsO/H5+EGAkPGc6rk+V8i04oW/K5xq0" crossorigin="anonymous" referrerpolicy="no-referrer" media="print" onload="this.media='all'" />
@@ -1296,8 +1301,9 @@ def roles_block():
     return ('    <div class="guide-card">\n'
             '      <h2>Browse by role</h2>\n'
             '      <p>Looking for a specific role? See '
-            '<a href="../roles/medical-sales-jobs.html">medical sales jobs in Pakistan</a> '
-            'and <a href="../roles/territory-manager-jobs.html">territory manager jobs in Pakistan</a>, '
+            '<a href="../roles/medical-sales-jobs.html">medical sales jobs in Pakistan</a>, '
+            '<a href="../roles/territory-manager-jobs.html">territory manager jobs in Pakistan</a> '
+            'and <a href="../roles/product-specialist-jobs.html">product specialist jobs in Pakistan</a>, '
             'with live openings across all cities.</p>\n'
             '    </div>')
 
@@ -1426,7 +1432,7 @@ def build_cities(active_jobs, pages):
 
 
 ROLE_INTRO = [
-    "A medical sales rep for a pharmaceutical company is known by many names. Companies call the same job Medical Representative, Medical Sales Officer (MSO), Territory Manager (TM), Sales Promotion Officer (SPO), Senior Sales Promotion Officer (SSPO), Medical Information Officer (MIO) or Sales Officer. SPO and SSPO differ only in seniority. The rep visits doctors, clinics and chemists in an assigned territory every day. The work is to present the company's medicines, take orders and meet monthly sales targets. Job seekers search for this same work as medical representative jobs, medical rep jobs, medical rep vacancies, pharma sales jobs and pharma field jobs. The name changes from company to company; the field work does not.",
+    "A medical sales rep for a pharmaceutical company is known by many names. Companies call the same job Medical Representative, Medical Sales Officer (MSO), Territory Manager (TM), Sales Promotion Officer (SPO), Senior Sales Promotion Officer (SSPO), Medical Information Officer (MIO) or Sales Officer. SPO and SSPO differ only in seniority. The rep visits doctors, clinics and chemists in an assigned territory every day. The work is to present the company's medicines, take orders and meet monthly sales targets. Job seekers search for this same work as medical representative jobs, medical rep jobs, medical rep vacancies, pharma sales jobs and pharma field jobs. The name changes from company to company; the field work does not. This page keeps to rep-level seats; manager seats such as ASM and DSM are listed on the board and the city pages.",
     "Many openings ask for graduation, and BSc graduates are preferred for some seats. Many listings ask for six months to two years of pharma sales experience. Some seats welcome fresh candidates too.",
     "Pay is usually described as a salary package plus incentives. A few listings state a starting figure. Monthly incentives, annual bonuses and provident fund appear in many listings. Pay varies by company, territory and experience.",
     "Below are the {n} live medical sales openings on MrJobs. Each card shows the company, the city and how to apply. Apply directly with a single WhatsApp click, free for job seekers.",
@@ -1437,6 +1443,13 @@ TM_ROLE_INTRO = [
     "Most TM openings ask for a graduate degree and one to three years of pharma field experience, often in the same territory or therapy area. Companies prefer candidates who already know the doctors and chemists of the area.",
     "Pay is usually a salary package with monthly incentives, and many listings add annual increments, provident fund and internal promotion paths. A TM seat is the normal step up from a medical representative or SPO role.",
     "Below are the {n} live territory manager openings on MrJobs. Each card shows the company, the city and how to apply. Apply directly with a single WhatsApp click, free for job seekers.",
+]
+
+PS_ROLE_INTRO = [
+    "A Product Specialist (PS) is the specialty seat of pharma field sales. Companies also advertise it as Senior Product Specialist (SPS) or Product Specialist PSP, and the seat is tied to one therapy area instead of a general product list. Diabetes, gynae, psychiatry, dermatology, cardiology and urology groups hire product specialists who know that specialty in depth. The work is still field work: visiting the specialists and hospitals of that therapy area, presenting one focused product range and meeting its monthly target.",
+    "Most product specialist openings ask for a graduate degree, and science graduates or pharmacists are preferred for many seats. One to two years of pharma field experience is common, and experience in the same specialty carries weight.",
+    "Pay is usually a salary package with monthly incentives, and listings often add provident fund, medical insurance and annual bonus. A product specialist seat is a step sideways from a general medical representative role into one specialty.",
+    "Below are the {n} live product specialist openings on MrJobs. Each card shows the company, the city and how to apply. Apply directly with a single WhatsApp click, free for job seekers.",
 ]
 
 ROLE_PAGE_TMPL = """<!DOCTYPE html>
@@ -1458,6 +1471,7 @@ ROLE_PAGE_TMPL = """<!DOCTYPE html>
   <meta name="twitter:description" content="{meta_desc}" />
   <meta name="twitter:image" content="https://mrjobs.top/og-image-poster.webp" />
   <meta name="theme-color" content="#0d2450" />
+  <link rel="manifest" href="/site.webmanifest" />
   <link rel="icon" href="../assets/logo-icon.svg" type="image/svg+xml" />
   <link rel="preconnect" href="https://cdnjs.cloudflare.com" />
   <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css" integrity="sha384-iw3OoTErCYJJB9mCa8LNS2hbsQ7M3C0EpIsO/H5+EGAkPGc6rk+V8i04oW/K5xq0" crossorigin="anonymous" referrerpolicy="no-referrer" media="print" onload="this.media='all'" />
@@ -1602,9 +1616,47 @@ ROLE_TITLE_RE = re.compile(r"""
     """, re.IGNORECASE | re.VERBOSE)
 
 
+# Manager grades (Sufyan, 2026-12-29): the medical sales page is
+# rep-level only. Team-manager seats (ASM, DSM, RSM, NSM, ZSM, AFM,
+# FM, sales manager and similar) stay on the board and city pages
+# but leave this role page. TM/STM stay: in Pakistan pharma the
+# territory manager seat is a rep-level field seat, not a team
+# manager seat, and it has its own role page as well.
+MANAGER_TITLE_RE = re.compile(r"""
+    \b(ASM|DSM|RSM|NSM|ZSM|AFM|FM|SM|BUH)\b
+    |(area|regional|zonal|district|field|national\s+sales|business\s+unit)
+        \s+(sales\s+)?(manager|head)
+    |sales\s+manager
+    |zonal\s+sales
+    """, re.IGNORECASE | re.VERBOSE)
+
+
+def is_manager_job(job):
+    """True when the listing's title is a team-manager grade."""
+    return bool(MANAGER_TITLE_RE.search(str(job.get("title", ""))))
+
+
 def is_medical_sales_job(job):
-    """True when the listing's title is a pharma field-sales role."""
-    return bool(ROLE_TITLE_RE.search(str(job.get("title", ""))))
+    """True for rep-level pharma field-sales roles (manager grades
+    excluded since 2026-12-29)."""
+    return (bool(ROLE_TITLE_RE.search(str(job.get("title", ""))))
+            and not is_manager_job(job))
+
+
+# Product specialist role set (2026-12-29): PS, SPS and PSP titles
+# plus the spelled-out product specialist. Specialty seat, kept
+# apart from the general medical sales page by its therapy-area
+# angle. Combined manager ads (ASM/AFM and PS) stay out.
+PS_TITLE_RE = re.compile(r"""
+    \b(PS|SPS|PSP)\b
+    |product\s+specialist
+    """, re.IGNORECASE | re.VERBOSE)
+
+
+def is_product_specialist_job(job):
+    """True when the listing's title is a product specialist seat."""
+    return (bool(PS_TITLE_RE.search(str(job.get("title", ""))))
+            and not is_manager_job(job))
 
 
 # Territory manager role set (2026-12-08): TM, STM, ETM, TSM and TBM
@@ -1637,7 +1689,9 @@ ROLE_PAGES = [
         "empty_text": ("No open medical sales positions right now, "
                        "check back soon."),
         "other_role_link": ('<a href="../roles/territory-manager-jobs.html">'
-                            'territory manager jobs in Pakistan</a>'),
+                            'territory manager jobs in Pakistan</a> or '
+                            '<a href="../roles/product-specialist-jobs.html">'
+                            'product specialist jobs in Pakistan</a>'),
         "match": is_medical_sales_job,
         "label": "medical-sales-jobs",
     },
@@ -1654,9 +1708,30 @@ ROLE_PAGES = [
         "empty_text": ("No open territory manager positions right now, "
                        "check back soon."),
         "other_role_link": ('<a href="../roles/medical-sales-jobs.html">'
-                            'medical sales jobs in Pakistan</a>'),
+                            'medical sales jobs in Pakistan</a> or '
+                            '<a href="../roles/product-specialist-jobs.html">'
+                            'product specialist jobs in Pakistan</a>'),
         "match": is_territory_manager_job,
         "label": "territory-manager-jobs",
+    },
+    {
+        "path": "roles/product-specialist-jobs.html",
+        "page_title": "Product Specialist Jobs in Pakistan | MrJobs",
+        "og_title": "Product Specialist Jobs in Pakistan | MrJobs",
+        "meta_desc": ("Live product specialist jobs in Pakistan: PS and SPS "
+                      "specialty seats in diabetes, gynae, psychiatry, "
+                      "derma and cardio groups at pharma companies. "
+                      "Updated daily on MrJobs."),
+        "h1": "Product Specialist Jobs in Pakistan",
+        "intro": PS_ROLE_INTRO,
+        "empty_text": ("No open product specialist positions right now, "
+                       "check back soon."),
+        "other_role_link": ('<a href="../roles/medical-sales-jobs.html">'
+                            'medical sales jobs in Pakistan</a> or '
+                            '<a href="../roles/territory-manager-jobs.html">'
+                            'territory manager jobs in Pakistan</a>'),
+        "match": is_product_specialist_job,
+        "label": "product-specialist-jobs",
     },
 ]
 
