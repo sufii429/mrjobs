@@ -251,7 +251,7 @@ ARTICLES = [
         "en": {
             "title": "Medical Representative Interview Questions & Tips",
             "desc": "The questions pharma managers actually ask in MR interviews in Pakistan, how to prepare, what to wear, and what to ask them.",
-            "intro": "Pharma interviews in Pakistan follow a predictable pattern. Prepare for these questions and you will walk in ahead of most candidates.",
+            "intro": "Pharma interviews in Pakistan follow a predictable pattern. Prepare for these questions and you will walk in ahead of most candidates. Freshers applying for their first MR job can use these questions and answers to prepare before meeting the manager.",
             "sections": [
                 [
                     "Before the interview",
