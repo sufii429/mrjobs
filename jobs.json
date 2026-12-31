@@ -390,7 +390,7 @@
   },
   {
     "id": "job-35",
-    "timestamp": "2026-12-21T16:00:00+05:00",
+    "timestamp": "2026-12-31T16:00:00+05:00",
     "company": "AGP Limited",
     "title": "STM | PAEDS / ENT",
     "location": "FAISALABAD",
@@ -5153,5 +5153,60 @@
     "contact": "923045149676",
     "featured": false,
     "applyLink": "https://wa.me/923045149676"
+  },
+  {
+    "id": "job-468",
+    "timestamp": "2026-12-31T16:00:00+05:00",
+    "company": "Genix Pharma (Pvt) Ltd.",
+    "title": "Territory Manager (TM) / Senior Territory Manager (STM) (Gastro and Hepatology Group)",
+    "location": "JHANG",
+    "description": "Genix Pharma requires 2 male candidates for Territory Manager (TM) / Senior Territory Manager (STM), Gastro and Hepatology Group, for stations Jhang 1 and Jhang 2.\n\nRequirements: BSc, BA or equivalent; age maximum 28 years; minimum 6 months pharma experience (1 year preferred).\n\nOffers: Handsome salary package; monthly incentive policy; health insurance; provident fund; career growth and professional trainings; internal promotions; international tour on achievement basis.\n\nContact ASM M Umar Farooq on WhatsApp to apply.",
+    "contact": "923206560118",
+    "featured": false,
+    "applyLink": "https://wa.me/923206560118"
+  },
+  {
+    "id": "job-469",
+    "timestamp": "2026-12-31T16:00:00+05:00",
+    "company": "Martin Dow Pharma",
+    "title": "STM / TM / AFM (Cardio Metabolic Group, Extension)",
+    "location": "FAISALABAD",
+    "description": "Martin Dow Pharma urgently requires an energetic and hardworking candidate for STM / TM / AFM, Faisalabad base, G.M Abad belt, Cardio Metabolic Group (Extension).\n\nRequirements: Minimum graduation; minimum 1 year experience or more.\n\nOffers: Attractive salary package; monthly incentive; quarterly incentive; health insurance; friendly and learning environment; internal promotion; annual international tour and other benefits.\n\nContact on WhatsApp to apply.",
+    "contact": "923006058843",
+    "featured": false,
+    "applyLink": "https://wa.me/923006058843"
+  },
+  {
+    "id": "job-470",
+    "timestamp": "2026-12-31T16:00:00+05:00",
+    "company": "Pacific Pharmaceutical",
+    "title": "SE / SPO (Aqua IV Infusion Group)",
+    "location": "FAISALABAD",
+    "description": "Pacific Pharmaceutical requires an SE / SPO for Faisalabad, Aqua IV Infusion Group. Areas: GM Abad, Jinnah Colony and Sargodha Road, Faisalabad.\n\nRequirements: Minimum 1 year experience in the IV infusion group.\n\nOffers: Handsome salary package; internal promotions; career growth; excellent environment.\n\nContact Muhammad Adnan, ASM, on WhatsApp to apply.",
+    "contact": "923012315436",
+    "featured": false,
+    "applyLink": "https://wa.me/923012315436"
+  },
+  {
+    "id": "job-471",
+    "timestamp": "2026-12-31T16:00:00+05:00",
+    "company": "Metier, Brookes Pharma Pvt. Ltd",
+    "title": "SM / Sr. SM (Hospital Care Group, Pyodine + Injectable)",
+    "location": "MULTAN",
+    "description": "Metier, Brookes Pharma requires an SM / Sr. SM for Multan base, Hospital Care (Pyodine + Injectable) Group.\n\nRequirements: Graduation; minimum 2 years experience in the same capacity; Ortho/Surg experience preferred.\n\nOffers: Friendly and learning environment; competitive salary; quarterly incentive; provident fund; internal promotion; company maintained car; health insurance.\n\nSend your resume on WhatsApp only to SCSM to apply.",
+    "contact": "923006011624",
+    "featured": false,
+    "applyLink": "https://wa.me/923006011624"
+  },
+  {
+    "id": "job-472",
+    "timestamp": "2026-12-31T16:00:00+05:00",
+    "company": "Macter Pharma Pvt. Ltd",
+    "title": "SM / Sr. SM (Cardio Diabetes Group)",
+    "location": "MULTAN",
+    "description": "Macter Pharma requires an SM / Sr. SM for Multan base, Cardio Diabetes Group.\n\nRequirements: Graduation; minimum 2 years experience in the same capacity; Cardio Diabetes experience preferred.\n\nOffers: Friendly and learning environment; competitive salary; quarterly incentive; provident fund; internal promotion; company maintained car; health insurance.\n\nSend your resume on WhatsApp to apply.",
+    "contact": "923421114329",
+    "featured": false,
+    "applyLink": "https://wa.me/923421114329"
   }
 ]
