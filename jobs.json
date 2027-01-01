@@ -424,7 +424,7 @@
   },
   {
     "id": "job-38",
-    "timestamp": "2026-12-29T16:00:00+05:00",
+    "timestamp": "2027-01-01T16:00:00+05:00",
     "company": "Helix Pharmaceuticals",
     "title": "TM, STM, FE",
     "location": "FAISALABAD",
@@ -5208,5 +5208,60 @@
     "contact": "923421114329",
     "featured": false,
     "applyLink": "https://wa.me/923421114329"
+  },
+  {
+    "id": "job-473",
+    "timestamp": "2027-01-01T16:00:00+05:00",
+    "company": "I and R Pharmaceutical",
+    "title": "ASM / RSM (I and R Pharma Trading Group)",
+    "location": "MULTAN",
+    "description": "I and R Pharmaceutical requires a young, energetic and self motivated candidate for ASM / RSM, Multan base, I and R Pharma Trading Group. The company is based in Rawalpindi and this seat is for Multan.\n\nRequirements: Graduate; minimum 1 to 2 years experience.\n\nOffers: Attractive salary package; monthly incentives; friendly and learning environment; career growth; monthly and annual reward.\n\nContact Zafar Kharal on WhatsApp to apply.",
+    "contact": "923036640141",
+    "featured": false,
+    "applyLink": "https://wa.me/923036640141"
+  },
+  {
+    "id": "job-474",
+    "timestamp": "2027-01-01T16:00:00+05:00",
+    "company": "M&P Pharma (Bayer Division)",
+    "title": "Product Specialist (Derma Group)",
+    "location": "JHANG",
+    "description": "M&P Pharma (Bayer Division) requires a young, energetic and self motivated candidate for Product Specialist, Derma Group, Jhang base, covering Jhang, Toba and Bhakkar. Products: Berocca, Redoxon, Canesten Range, Priorin Shampoo and Priorin Capsules.\n\nRequirements: Graduate; at least 1 year experience; good communication skills; territory knowledge.\n\nOffers: Attractive gross salary 45K to 50K; provident fund; medical insurance; annual bonus; gratuity.\n\nContact SM on WhatsApp to apply.",
+    "contact": "923017345250",
+    "featured": false,
+    "applyLink": "https://wa.me/923017345250"
+  },
+  {
+    "id": "job-475",
+    "timestamp": "2027-01-01T16:00:00+05:00",
+    "company": "Shaigan Pharmaceutical",
+    "title": "FE & STM (Gynae Group)",
+    "location": "FAISALABAD",
+    "description": "Shaigan Pharmaceutical requires an FE & STM based at DHQ Satiana Road, Faisalabad, Gynae Group.\n\nRequirements: Qualification B.A, B.Com, BSc, B.S; experience preferred, at least 6 months in the Gynae Group.\n\nOffers: Attractive salary package; attractive allowances; career growth; friendly and learning environment; internal promotion.\n\nContact ASM Muhammad Haroon on WhatsApp to apply.",
+    "contact": "923205693879",
+    "featured": false,
+    "applyLink": "https://wa.me/923205693879"
+  },
+  {
+    "id": "job-476",
+    "timestamp": "2027-01-01T16:00:00+05:00",
+    "company": "Saffron Pharmaceutical",
+    "title": "TM",
+    "location": "FAISALABAD",
+    "description": "Saffron Pharmaceutical requires a young and hard working candidate for TM, Faisalabad base, G M Abad and Jinnah Colony areas.\n\nRequirements: Graduation; experience at least 1 year preferred.\n\nOffers: Handsome salary package; monthly incentives; internal promotion; learning environment.\n\nContact District Sales Manager on WhatsApp to apply.",
+    "contact": "923356573510",
+    "featured": false,
+    "applyLink": "https://wa.me/923356573510"
+  },
+  {
+    "id": "job-477",
+    "timestamp": "2027-01-01T16:00:00+05:00",
+    "company": "Biocare Pharmaceutica",
+    "title": "ZSM / First Line Manager (Injectable + GP Group)",
+    "location": "MULTAN",
+    "description": "Biocare Pharmaceutica urgently requires a ZSM / First Line Manager, Multan base, Injectable + GP Group.\n\nRequirements: Graduation BA, BSc or B.Com; minimum 2 years experience in the same portfolio.\n\nOffers: Attractive salary; attractive incentive; internal promotion; car policy; medical OPD and indoor.\n\nContact NSM on WhatsApp to apply.",
+    "contact": "923018205099",
+    "featured": false,
+    "applyLink": "https://wa.me/923018205099"
   }
 ]
